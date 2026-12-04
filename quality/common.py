@@ -57,16 +57,24 @@ def files(root):
             yield Path(base)/name
 
 
+def _published(root, path):
+    # Vendored snapshots are upstream source, not this repository's skills or servers.
+    rel = path.relative_to(root).as_posix()
+    return rel != 'third_party' and not rel.startswith('third_party/')
+
+
 def workspace_files(root):
     if (root/'.git').exists():
         result = subprocess.run(['git', 'ls-files', '-co', '--exclude-standard', '-z'], cwd=root,
                                 stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=True)
         for name in sorted(set(result.stdout.split(b'\0'))-{b''}):
             path = safe_path(root, name.decode('utf-8'))
-            if path.is_file():
+            if path.is_file() and _published(root, path):
                 yield path
     else:
-        yield from files(root)
+        for path in files(root):
+            if _published(root, path):
+                yield path
 
 
 def module(path, name):

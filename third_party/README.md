@@ -8,4 +8,4 @@ Snapshot de terceiros, copiado para dentro deste repositório. Não é submodule
 
 O commit está na branch `main` e é o merge do PR 4052 (`repair/combined-postmerge-20261119`), datado de 19 nov 2026, 22:13 America/Sao_Paulo. A cópia foi feita em 3 dez 2026 (America/Sao_Paulo). Os arquivos em `ecc/` não foram editados. A licença permanece em `ecc/LICENSE`.
 
-O portão `quality/prepush` ignora `third_party/`. O snapshot declara faixas de dependência e um `engines.node` que não são o código publicado por este repositório.
+O portão `quality/prepush` ignora `third_party/`. `quality/common.py` também não entrega essa árvore ao validador de skills. O snapshot declara faixas de dependência e um `engines.node` que não são o código publicado por este repositório.
