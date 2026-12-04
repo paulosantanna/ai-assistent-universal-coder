@@ -1,3 +1,13 @@
+## ECC — snapshot vendorizado — 2026-12-03
+
+Updated: 2026-12-03. Entry point: `third_party/ecc/AGENTS.md`. Evidence: `.notebook/ecc-vendor.md`.
+
+- `affaan-m/ECC` `4adeee6732a12d1540f49a4d50a38ce8c97f9a53` (2.2.3, MIT) está em `third_party/ecc/`, sem `.git` e sem edição dos arquivos upstream.
+- O prepush ignora `third_party/`. Nada do ECC foi copiado para `00_skills/` ou para o harness.
+- Próximo: ler o mapa e só então decidir um item. Não instalar o catálogo inteiro.
+
+---
+
 ## always-on agents — encaixe na master — 2026-11-25
 
 Updated: 2026-11-25. Entry point: `00_skills/(tooling)/always-on-agents/SKILL.md`. Evidence: `python3 scripts/run_tests.py` (27 OK); `python3 quality/validate.py` PASS (373 skills).

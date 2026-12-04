@@ -43,6 +43,6 @@ Cada um consulta a fonte na hora. Exceção permanente não existe: `exceptions.
 
 `security` confere o que está no arquivo. Não invade serviço, não envia payload e não substitui um pentest autorizado.
 
-`00_skills/`, `02_repositorios/`, `07_mapeamentos/`, `.work/`, `.tools/`, `.venv/`, `venv/` e `.state/` ficam de fora: são catálogo, espelho, ambiente ou runtime local, não o código que este portão publica. Arquivo maior que 1 MB não entra na busca de segredo.
+`00_skills/`, `02_repositorios/`, `07_mapeamentos/`, `third_party/`, `.work/`, `.tools/`, `.venv/`, `venv/` e `.state/` ficam de fora: são catálogo, espelho, snapshot de terceiro, ambiente ou runtime local, não o código que este portão publica. Arquivo maior que 1 MB não entra na busca de segredo.
 
 Para apontar outro clone: `python quality/prepush/prepush.py --repo E:\Github\MyDigitalBuddy`.

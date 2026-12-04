@@ -1,3 +1,12 @@
+## ECC — snapshot vendorizado — 2026-12-03
+
+Updated: 2026-12-03. Entry point: `.notebook/ecc-vendor.md`.
+
+- Fact: a cópia canônica de ECC neste repositório é `third_party/ecc/` no commit `4adeee6732a12d1540f49a4d50a38ce8c97f9a53` (versão 2.2.3, licença MIT, Copyright (c) 2026 Affaan Mustafa). Não há segunda cópia.
+- Decision: o snapshot não entra no portão de dependências, linguagem, SAST ou segredo. Adaptação para o harness CodENavi fica fora deste commit.
+
+---
+
 ## Remotion best practices — fatos da reescrita — 2026-11-25
 
 Updated: 2026-11-25. Entry point: `.notebook/remotion-best-practices.md`.

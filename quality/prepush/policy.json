@@ -6,6 +6,7 @@
     "00_skills/",
     "02_repositorios/",
     "07_mapeamentos/",
+    "third_party/",
     ".work/",
     "node_modules/",
     ".git/",

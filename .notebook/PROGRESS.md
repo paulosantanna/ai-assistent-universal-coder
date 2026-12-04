@@ -1,3 +1,13 @@
+# ECC — snapshot em third_party — 2026-12-03
+
+Updated: 2026-12-03. Entry point: `third_party/README.md`.
+
+- [x] RECON: ECC não estava no repositório. `main` upstream `4adeee6732a12d1540f49a4d50a38ce8c97f9a53`, 4951 arquivos, 81 MB sem `.git`.
+- [x] EXECUTE: cópia em `third_party/ecc/` com `LICENSE` intacto. `third_party/` entrou em `quality/prepush/policy.json`.
+- [x] VERIFY: `python3 -m unittest discover -s quality/prepush/tests -v`, 16 testes, exit 0. O teste de árvore excluída cobre `third_party/ecc`.
+
+---
+
 # Prepush 403 na API do GitHub — 2026-11-25
 
 Updated: 2026-11-25. Entry point: `quality/prepush/backends/common.py`. Evidence: https://github.com/paulosantanna/ai-assistent-universal-coder/actions/runs/45673468579

@@ -218,6 +218,12 @@ class PrepushTests(unittest.TestCase):
     def test_excluded_tree_is_not_scanned(self):
         self.green_files()
         write(self.root, "00_skills/evil.py", "eval('x')\n")
+        write(self.root, "third_party/ecc/evil.py", "eval('x')\n")
+        write(
+            self.root,
+            "third_party/ecc/package.json",
+            '{"engines":{"node":">=18"},"dependencies":{"left-pad":"*"}}\n',
+        )
         write(self.root, ".venv/Lib/site-packages/evil.py", "eval('x')\n")
         write(self.root, ".state/runtime/java/bin/java.exe", "")
         (self.root / ".state/runtime/java/bin/java.exe").write_bytes(b"MZ-not-a-real-pe")
