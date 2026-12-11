@@ -9,6 +9,15 @@ Updated: 2026-12-11. Entry point: `00_skills/(development)/si-language-surfaces/
 
 ---
 
+## Noul abaixo de 0,9 não apaga página primária lida no mesmo dia — 2026-12-10
+
+Updated: 2026-12-10. Entry point: `00_skills/(security)/security-failure-map/references/provenance.md`. Evidence: especificação CVSS v4.0 em first.org lida em 2026-12-10; Noul "FIRST publica CVSS v4.0" = 0.46.
+
+- Trigger: triagem JEV de um fato cujo documento oficial acabou de ser lido.
+- Root cause: o Noul estima probabilidade. Não recupera a página. Uma pergunta verdadeira pode ficar abaixo de 0,9.
+- Fix/prevention: a página lida permanece a autoridade. O Noul entra como corroboração quando passa de 0,9 e como controle quando a frase é perigosa e a probabilidade fica baixa. Não usar o score para apagar a citação.
+- Reuse scope: qualquer skill que cite padrão externo e consulte o JEV no mesmo dia.
+
 ## API do GitHub sem token toma 403 no Actions — 2026-11-25
 
 Updated: 2026-11-25. Entry point: `quality/prepush/backends/common.py` (`github_api_token`). Evidence: run `45673468579`; limite anônimo observado em 60.

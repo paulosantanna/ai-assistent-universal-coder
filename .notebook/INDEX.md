@@ -46,6 +46,13 @@ Last updated: 2026-12-11
 - [remotion-best-practices](remotion-best-practices.md) — skill Remotion reescrita em TLC, sem cópia do texto sem licença | patterns | remotion, video, tlc
 - [nvidia-skills-tlc](nvidia-skills-tlc.md) — 45 skills NVIDIA refeitas em TLC e agrupadas por tema | patterns | nvidia, skills, tlc
 - [always-on-agents](always-on-agents.md) — workers do mesmo modelo: nascem, escrevem, morrem; pago pergunta | patterns | agents, cursor, opencode
+- [HANDOFF](HANDOFF.md) — last verified transfer state and exact next actions | continuity | handoff, state, execution
+- [MEMORY](MEMORY.md) — durable evidence-backed project facts and decisions | continuity | memory, decisions, evidence
+- [PROGRESS](PROGRESS.md) — live mission checklist, gates and factual execution log | continuity | progress, verification, execution
+- [LEARNING](LEARNING.md) — verified reusable root-cause lessons | continuity | learning, root-cause, prevention
+- [security-playbooks](../playbooks/security/CONTRACT.md) — varredura, correção por spec, CVE/CVSS e revisão de IA | domain | security, playbook, owasp
+- [security-failure-map](../00_skills/(security)/security-failure-map/SKILL.md) — mapa defensivo de CVE/CVSS, Git, AWS e teste autorizado | domain | security, cve, aws
+- [owasp-control-map](../00_skills/(security)/owasp-control-map/SKILL.md) — OWASP para backend, frontend, DevOps, IA e AWS | domain | owasp, asvs, aws
 - [tlc-spec-versions](tlc-spec-versions.md) — driven 4.0.0 / lean 2.0.0, source pins and Windows helpers | patterns | tlc, skills, verification
 - [capability-ci](capability-ci.md) — gates TLC, auto-update diária e contratos MCP/LSP com estados reais | patterns | tlc, ci, capabilities
 - [repositorios-skills](repositorios-skills.md) — mapa estático dos 11 projetos × skills, fontes e relatório offline | graph | repositorios, skills, mapping

@@ -342,6 +342,20 @@
       "sha256": "e34fb9c8b1a5bd64cbcf7be5c384d10c7a5d0b0e2562db26243fc82d5cad850a"
     },
     {
+      "id": "authorized-security-test-map",
+      "aliases": [],
+      "path": "00_skills/(security)/authorized-security-test-map/SKILL.md",
+      "category": "security",
+      "description": "Map an authorized security test to evidence, CVSS and five whys. Use for pentest findings. Do NOT use for exploits, payloads or unauthorized access.",
+      "owner_agent": "codenavi-agent",
+      "risk_level": "medium",
+      "runtime_binding": "instruction_only",
+      "source": "workspace",
+      "lines": 36,
+      "sha256": "ef7ede818147caffc0843e14870acb62f3e0e9f2190710f35c505ecc184ecbcf",
+      "updated": "2026-12-10"
+    },
+    {
       "id": "automation-orchestrator",
       "aliases": [],
       "path": "00_skills/(tooling)/automation-orchestrator/SKILL.md",
@@ -366,6 +380,20 @@
       "source": "tlc",
       "lines": 46,
       "sha256": "d6defdf021ba37de03576adca0e7ab61827f8cdf726c8d7e2e1c433570655309"
+    },
+    {
+      "id": "aws-security-posture-map",
+      "aliases": [],
+      "path": "00_skills/(security)/aws-security-posture-map/SKILL.md",
+      "category": "security",
+      "description": "Map IAM, network exposure and Security Hub evidence to AWS controls. Use for AWS posture. Do NOT use for architecture design or exploit writing.",
+      "owner_agent": "codenavi-agent",
+      "risk_level": "medium",
+      "runtime_binding": "instruction_only",
+      "source": "workspace",
+      "lines": 36,
+      "sha256": "65f7cf442a6659d503d4a8aadb0066d4b1672848a3054e46e647d405db798ee0",
+      "updated": "2026-12-10"
     },
     {
       "id": "blueprint-generator",
@@ -784,6 +812,20 @@
       "source": "photographic",
       "lines": 45,
       "sha256": "624e057788d43fd802a73a7e1bd14b7043cdce34f3bd299a1eceba6fbba6d542"
+    },
+    {
+      "id": "cve-cvss-exposure-map",
+      "aliases": [],
+      "path": "00_skills/(security)/cve-cvss-exposure-map/SKILL.md",
+      "category": "security",
+      "description": "Prioritize a known CVE using CVSS, EPSS, KEV and reachability. Use for exposure priority. Do NOT use for advisory sync, patching or exploit writing.",
+      "owner_agent": "codenavi-agent",
+      "risk_level": "medium",
+      "runtime_binding": "instruction_only",
+      "source": "workspace",
+      "lines": 36,
+      "sha256": "053c86511cd6b8133c50d1e777183bd5268a2502858f92d0d7959eff9bb67874",
+      "updated": "2026-12-10"
     },
     {
       "id": "cve-remediation",
@@ -1597,6 +1639,20 @@
       "source": "workspace",
       "lines": 55,
       "sha256": "b2df83ae7ae37d611cfd8c029dcc9fbe55565619d4a81308af43bd758f28b733"
+    },
+    {
+      "id": "git-appsec-quality",
+      "aliases": [],
+      "path": "00_skills/(security)/git-appsec-quality/SKILL.md",
+      "category": "security",
+      "description": "Review Git and application security quality, including AI-written code. Use for repo security quality. Do NOT use for exploit writing or AWS review.",
+      "owner_agent": "codenavi-agent",
+      "risk_level": "medium",
+      "runtime_binding": "instruction_only",
+      "source": "workspace",
+      "lines": 36,
+      "sha256": "577cf1bdaa0f6a67d80dd8de0419ab5fdf015cef3ea9a542f73b23e2a42d3eee",
+      "updated": "2026-12-10"
     },
     {
       "id": "github-operations",
@@ -3094,6 +3150,90 @@
       "sha256": "566ce116952cb3e66abd2cae9788f061e46bf9681464df372e43e2de386269d6"
     },
     {
+      "id": "owasp-ai",
+      "aliases": [],
+      "path": "00_skills/(security)/owasp-ai/SKILL.md",
+      "category": "security",
+      "description": "Map an LLM feature to OWASP LLM Top 10 2025. Use for OWASP de IA. Do NOT use for jailbreaks or exploits.",
+      "owner_agent": "codenavi-agent",
+      "risk_level": "medium",
+      "runtime_binding": "instruction_only",
+      "source": "workspace",
+      "lines": 36,
+      "sha256": "463443cecf053f478e8fc9c19c2869d6e9cbe1c567b02beff50d5d700ccd8387",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "owasp-aws",
+      "aliases": [],
+      "path": "00_skills/(security)/owasp-aws/SKILL.md",
+      "category": "security",
+      "description": "Map IAM and Security Hub evidence to OWASP Top 10 2025. Use for OWASP na AWS. Do NOT use for exploit writing.",
+      "owner_agent": "codenavi-agent",
+      "risk_level": "medium",
+      "runtime_binding": "instruction_only",
+      "source": "workspace",
+      "lines": 36,
+      "sha256": "977fdc6ca83755202cd5ec7312ef248de068ce1124b9e880cea1e0b8b6487331",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "owasp-backend",
+      "aliases": [],
+      "path": "00_skills/(security)/owasp-backend/SKILL.md",
+      "category": "security",
+      "description": "Map a service to OWASP API Top 10 2023 and ASVS 5. Use for OWASP backend. Do NOT use for exploit writing.",
+      "owner_agent": "codenavi-agent",
+      "risk_level": "medium",
+      "runtime_binding": "instruction_only",
+      "source": "workspace",
+      "lines": 36,
+      "sha256": "1afbca62be21e00084c7dae0c23a4de45702da3413940d49c567615538896955",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "owasp-control-map",
+      "aliases": [],
+      "path": "00_skills/(security)/owasp-control-map/SKILL.md",
+      "category": "security",
+      "description": "Route an OWASP review to backend, frontend, DevOps, AI or AWS. Use for revisão OWASP. Do NOT use for exploit writing.",
+      "owner_agent": "codenavi-agent",
+      "risk_level": "medium",
+      "runtime_binding": "instruction_only",
+      "source": "workspace",
+      "lines": 36,
+      "sha256": "e6d19678f4892ba3d1511a6247a794c69b5f0b2822382afc49fe540d9ebad56b",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "owasp-devops",
+      "aliases": [],
+      "path": "00_skills/(security)/owasp-devops/SKILL.md",
+      "category": "security",
+      "description": "Map a pipeline to OWASP Top 10 2025 supply chain and integrity. Use for OWASP DevOps. Do NOT use for exploit writing.",
+      "owner_agent": "codenavi-agent",
+      "risk_level": "medium",
+      "runtime_binding": "instruction_only",
+      "source": "workspace",
+      "lines": 36,
+      "sha256": "26957a7dcdeca2763a433ef4c37ff2b9a1b59eb04244eb887d045c4b758f70b3",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "owasp-frontend",
+      "aliases": [],
+      "path": "00_skills/(security)/owasp-frontend/SKILL.md",
+      "category": "security",
+      "description": "Map a web UI to ASVS 5 frontend sections and Top 10 2025. Use for OWASP frontend. Do NOT use for exploit writing.",
+      "owner_agent": "codenavi-agent",
+      "risk_level": "medium",
+      "runtime_binding": "instruction_only",
+      "source": "workspace",
+      "lines": 36,
+      "sha256": "87bdf8faefa33b5aabb96b03deab15c084e03ed090ab4cafb5db0d87eac9e572",
+      "updated": "2026-12-10"
+    },
+    {
       "id": "pack-marketplace-auditor",
       "aliases": [],
       "path": "00_skills/(tooling)/pack-marketplace-auditor/SKILL.md",
@@ -3950,6 +4090,20 @@
       "source": "tlc",
       "lines": 57,
       "sha256": "d825a58b5199b0ba86bf7c022dabe50daa768331a54a40f0444dcecae473925d"
+    },
+    {
+      "id": "security-failure-map",
+      "aliases": [],
+      "path": "00_skills/(security)/security-failure-map/SKILL.md",
+      "category": "security",
+      "description": "Map a security failure across CVE, Git, AWS and an authorized test. Use for mapear falhas de segurança. Do NOT use for exploit writing or payloads.",
+      "owner_agent": "codenavi-agent",
+      "risk_level": "medium",
+      "runtime_binding": "instruction_only",
+      "source": "workspace",
+      "lines": 36,
+      "sha256": "df7c9276f828c47936f013cd9bfb53061320b14800271e7abd608420b25b0def",
+      "updated": "2026-12-10"
     },
     {
       "id": "security-ownership-map",

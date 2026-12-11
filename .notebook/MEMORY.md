@@ -47,6 +47,33 @@ Updated: 2026-11-24. Entry point: `00_skills/(tooling)/always-on-agents/SKILL.md
 
 ---
 
+## Playbooks de segurança — 2026-12-10
+
+Updated: 2026-12-10. Entry point: `playbooks/security/CONTRACT.md`.
+
+- Decision: os quatro playbooks ficam em `playbooks/security/` e não entram no catálogo de skills. O tree não tem PlaybookEngine; quem executa é o `codenavi-agent` lendo o markdown.
+- Fact: `totalSecurity_v1` cobre as onze skills em `00_skills/(security)/` espelhadas em `E:\Github\ECC\skills\`. A faixa de teste autorizado grava classe, ponteiro, impacto e correção segura.
+- Decision: `secReview_v1` executa somente `cve-cvss-exposure-map`. `AiSec_v1` acrescenta `ai-architecture-expert`, `python-rag-audit`, o passo de inspeção de `rag-expert` e `security-threat-model`.
+- Decision: `secFix_v1` abre uma spec por defeito. Lacuna não vira patch. A mesma fingerprint depois de dois patches, ou a quinta rodada, para e volta ao operador.
+- Limit: nenhum bundle foi produzido contra um alvo nesta sessão.
+
+## OWASP por superfície — 2026-12-10
+
+Updated: 2026-12-10. Entry point: `00_skills/(security)/owasp-control-map/SKILL.md`.
+
+- Decision: cobertura OWASP não é certificação nem nível ASVS. O campo `certification` do script permanece false.
+- Fact: ASVS 5.0.0 não dita o CI/CD. A skill `owasp-devops` fica ao lado do ASVS e cita Top 10 2025.
+- Fact: não há um Top 10 de nuvem da OWASP citado aqui. `owasp-aws` aplica A01, A02, A03 e A09 à evidência já exportada.
+
+## Mapa de falhas de segurança — 2026-12-10
+
+Updated: 2026-12-10. Entry point: `00_skills/(security)/security-failure-map/SKILL.md`.
+
+- Decision: cinco skills de `codenavi-agent`, sem identidade nova: `security-failure-map`, `cve-cvss-exposure-map`, `git-appsec-quality`, `aws-security-posture-map`, `authorized-security-test-map`. A cópia operacional do ECC está em `E:\Github\ECC\skills\` e no módulo `security` de `manifests/install-modules.json`.
+- Fact: `local-triage-v1` copia CVSS, EPSS e KEV. Não recalcula o vetor. KEV true não cai para baixo de P1. EPSS 0.10 é constante local, impressa no resultado, não mandato do FIRST.
+- Fact: definição de zero-day do NIST CSRC (vulnerabilidade antes desconhecida) e a de NIST IR 8011-4 (divulgada e ainda sem mitigação) não são a mesma frase. Ausência de CVE não satisfaz nenhuma das duas.
+- Limit: JEV é probabilidade. Não substitui a página primária quando discorda dela.
+
 ## Arquitetura cloud AWS e Azure — fatos verificados — 2026-11-14
 
 Updated: 2026-11-14. Entry point: `cloud-architecture/README.md`. Evidence: `cloud-architecture-mcp/evidence/claims.json`, `cloud-architecture-mcp/providers/*/prices.json`, `02_repositorios/AIHealthResearch/infra/*`.

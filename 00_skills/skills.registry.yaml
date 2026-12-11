@@ -2261,6 +2261,71 @@ skills:
   risk_level: medium
   mission: "Code-only same-model workers. Use for always-on agents or agentes always-on. Do NOT use for Ollama, paid unlimited spawn, or new agent identities."
   capabilities: []
+- id: cve-cvss-exposure-map
+  path: 00_skills/(security)/cve-cvss-exposure-map/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Prioritize a known CVE using CVSS, EPSS, KEV and reachability. Use for exposure priority. Do NOT use for advisory sync, patching or exploit writing.'
+  capabilities: []
+- id: git-appsec-quality
+  path: 00_skills/(security)/git-appsec-quality/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Review Git and application security quality, including AI-written code. Use for repo security quality. Do NOT use for exploit writing or AWS review.'
+  capabilities: []
+- id: aws-security-posture-map
+  path: 00_skills/(security)/aws-security-posture-map/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Map IAM, network exposure and Security Hub evidence to AWS controls. Use for AWS posture. Do NOT use for architecture design or exploit writing.'
+  capabilities: []
+- id: authorized-security-test-map
+  path: 00_skills/(security)/authorized-security-test-map/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Map an authorized security test to evidence, CVSS and five whys. Use for pentest findings. Do NOT use for exploits, payloads or unauthorized access.'
+  capabilities: []
+- id: owasp-control-map
+  path: 00_skills/(security)/owasp-control-map/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Route an OWASP review to backend, frontend, DevOps, AI or AWS. Use for revisão OWASP. Do NOT use for exploit writing.'
+  capabilities: []
+- id: owasp-backend
+  path: 00_skills/(security)/owasp-backend/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Map a service to OWASP API Top 10 2023 and ASVS 5. Use for OWASP backend. Do NOT use for exploit writing.'
+  capabilities: []
+- id: owasp-frontend
+  path: 00_skills/(security)/owasp-frontend/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Map a web UI to ASVS 5 frontend sections and Top 10 2025. Use for OWASP frontend. Do NOT use for exploit writing.'
+  capabilities: []
+- id: owasp-devops
+  path: 00_skills/(security)/owasp-devops/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Map a pipeline to OWASP Top 10 2025 supply chain and integrity. Use for OWASP DevOps. Do NOT use for exploit writing.'
+  capabilities: []
+- id: owasp-ai
+  path: 00_skills/(security)/owasp-ai/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Map an LLM feature to OWASP LLM Top 10 2025. Use for OWASP de IA. Do NOT use for jailbreaks or exploits.'
+  capabilities: []
+- id: owasp-aws
+  path: 00_skills/(security)/owasp-aws/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Map IAM and Security Hub evidence to OWASP Top 10 2025. Use for OWASP na AWS. Do NOT use for exploit writing.'
+  capabilities: []
+- id: security-failure-map
+  path: 00_skills/(security)/security-failure-map/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Map a security failure across CVE, Git, AWS and an authorized test. Use for mapear falhas de segurança. Do NOT use for exploit writing or payloads.'
 - id: si-agent-graphs
   path: 00_skills/(development)/si-agent-graphs/SKILL.md
   owner_agent: codenavi-agent

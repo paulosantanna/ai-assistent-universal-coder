@@ -1,0 +1,25 @@
+{
+  "skill": "owasp-aws",
+  "package_hash": "9ac828a07ac6dcf918e1bf41ecdda6655d26132d6b0b919f08205e767eb33664",
+  "positive_triggers": [
+    "Map IAM and Security Hub",
+    "Use for OWASP na AWS",
+    "Do NOT use for exploit writing"
+  ],
+  "negative_scope": [
+    "exploit procedure",
+    "unauthorized target",
+    "invented OWASP level"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-10",
+    "path": "00_skills/(security)/owasp-aws"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": true,
+    "routing": "Static wording assessment; no measured trigger accuracy. Helper behavior tests were executed where a script exists."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

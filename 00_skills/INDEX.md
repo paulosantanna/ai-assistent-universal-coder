@@ -393,6 +393,17 @@ Entry point: [contrato](STANDARD.md), [catálogo](catalog.json), [esteira](../qu
 - [threat-modeler]((security)/threat-modeler/SKILL.md) — Produce AEOS threat models for prompt injection, tool poisoning and secret leakage. Use for AEOS threat models. Do NOT use outside authorized scope.
 - [vuln-obsol-recon]((security)/vuln-obsol-recon/SKILL.md) — Assess CVE and EOL risk. Use for CVE checks. Do NOT use for base sync, patching or invented versions without manifests/runtime evidence.
 
+- [authorized-security-test-map]((security)/authorized-security-test-map/SKILL.md) — Map an authorized security test to evidence, CVSS and five whys.
+- [aws-security-posture-map]((security)/aws-security-posture-map/SKILL.md) — Map IAM, network exposure and Security Hub evidence to AWS controls.
+- [cve-cvss-exposure-map]((security)/cve-cvss-exposure-map/SKILL.md) — Prioritize a known CVE using CVSS, EPSS, KEV and reachability.
+- [git-appsec-quality]((security)/git-appsec-quality/SKILL.md) — Review Git and application security quality, including AI-written code.
+- [owasp-ai]((security)/owasp-ai/SKILL.md) — Map an LLM feature to OWASP LLM Top 10 2025.
+- [owasp-aws]((security)/owasp-aws/SKILL.md) — Map IAM and Security Hub evidence to OWASP Top 10 2025.
+- [owasp-backend]((security)/owasp-backend/SKILL.md) — Map a service to OWASP API Top 10 2023 and ASVS 5.
+- [owasp-control-map]((security)/owasp-control-map/SKILL.md) — Route an OWASP review to backend, frontend, DevOps, AI or AWS.
+- [owasp-devops]((security)/owasp-devops/SKILL.md) — Map a pipeline to OWASP Top 10 2025 supply chain and integrity.
+- [owasp-frontend]((security)/owasp-frontend/SKILL.md) — Map a web UI to ASVS 5 frontend sections and Top 10 2025.
+- [security-failure-map]((security)/security-failure-map/SKILL.md) — Map a security failure across CVE, Git, AWS and an authorized test.
 ## synthetic-data
 
 - [data-designer]((synthetic-data)/data-designer/SKILL.md) — Build a synthetic dataset with Data Designer. Use for synthetic data or a data-designer pipeline. Do NOT use for real PHI.

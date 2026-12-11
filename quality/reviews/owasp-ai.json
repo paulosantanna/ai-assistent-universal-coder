@@ -1,0 +1,25 @@
+{
+  "skill": "owasp-ai",
+  "package_hash": "14e54e9e1fb3b39a4935edf9250115ebd34b8df74052d393ed0e9c7c7ef8e732",
+  "positive_triggers": [
+    "Map an LLM feature",
+    "Use for OWASP de IA",
+    "Do NOT use for jailbreaks"
+  ],
+  "negative_scope": [
+    "exploit procedure",
+    "unauthorized target",
+    "invented OWASP level"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-10",
+    "path": "00_skills/(security)/owasp-ai"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": true,
+    "routing": "Static wording assessment; no measured trigger accuracy. Helper behavior tests were executed where a script exists."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

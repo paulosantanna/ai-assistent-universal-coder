@@ -1,0 +1,25 @@
+{
+  "skill": "owasp-backend",
+  "package_hash": "c1e46a8b83ba2fcc377aa6c97699d78cb70a25b8b262bbcb2c3b202049274143",
+  "positive_triggers": [
+    "Map a service to OWASP",
+    "Use for OWASP backend",
+    "Do NOT use for exploit writing"
+  ],
+  "negative_scope": [
+    "exploit procedure",
+    "unauthorized target",
+    "invented OWASP level"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-10",
+    "path": "00_skills/(security)/owasp-backend"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": true,
+    "routing": "Static wording assessment; no measured trigger accuracy. Helper behavior tests were executed where a script exists."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

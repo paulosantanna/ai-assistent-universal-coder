@@ -7,7 +7,66 @@ Updated: 2026-12-11. Entry point: `00_skills/(development)/si-curriculum-index/r
 - [x] Pinos lidos em 2026-12-11: Python 3.15.3, Rust publicado 1.100.1, LangChain 1.6.0, LangGraph 1.3.2, vLLM 0.35.0 e o restante em `si-language-surfaces/references/pins.json`.
 - [x] EXECUTE: doze skills, cinco playbooks, helpers Python e `pair_merge.rs`.
 - [x] VERIFY: unittest 26 ok; `rustc --test` 2 ok no rustc local 1.99.1; `validate-workspace.py` PASS.
-- [x] Commit: branch cursor/staff-ai-curriculum, sem push.
+- [x] Commit: origin/master.
+
+---
+
+# secFix_v1 — ibunny e Auto_Candidate — 2026-12-10
+
+Updated: 2026-12-10. Entry point: `playbooks/security/secFix_v1.playbook.md`.
+
+- [x] F0: 16 defeitos com safe_direction. Lacunas fora do laço.
+- [x] Specs em `.specs/features/secfix-*`. `validate_plan`, `validate_checks`, `validate_spec` e `validate_tasks` exit 0.
+- [x] Fool: SEGUIR ou SEGUIR COM AJUSTE antes do código. Ajustes: bearer em vez de header spoofável; SHA-256 em vez de KDF de senha; origens só de loopback.
+- [x] Provas de comportamento: API Go exit 0; pytest do RAG exit 0; sinais `unpinned_token_permissions`, `weak_md5` e `ai_written_code` ausentes no código do produto.
+- [x] Round 2 `defects` vazio. `check_proofs.py` sai 1 só porque o worktree está dirty.
+- [x] Commit: master.
+
+---
+
+# totalSecurity_v1 — ibunny e Auto_Candidate — 2026-12-10
+
+Updated: 2026-12-10. Entry point: `playbooks/security/totalSecurity_v1.playbook.md`.
+
+- [x] S0: autorização do operador nos dois diretórios nomeados.
+- [x] Git: `review_git_signals.py` exit 0 nos dois. Auto_Candidate raiz `truncated: true`.
+- [x] OWASP: scripts exit 0. ibunny backend/devops `fail`, frontend `incomplete`. Auto_Candidate devops/ai `fail`.
+- [x] Bundles gravados. Sem segredo no JSON (`akia` / chave privada ausentes).
+- [ ] secFix_v1: não pedido nesta execução.
+
+---
+
+# Playbooks de segurança — 2026-12-10
+
+Updated: 2026-12-10. Entry point: `playbooks/security/CONTRACT.md`.
+
+- [x] RECON: onze skills do chat `b58eefdf`, contratos de `spec-driven` 4.0.0, `spec-driven-lean` 2.0.0, `the-fool`, `the-judge`, `owasp-ai` e skills de arquitetura/RAG. PlaybookEngine ausente no tree.
+- [x] EXECUTE: `CONTRACT.md`, `totalSecurity_v1`, `secFix_v1`, `secReview_v1`, `AiSec_v1`.
+- [x] VERIFY: scripts citados existem; `secReview_v1` não referencia as outras faixas de varredura; 0 faltas.
+- [ ] Executar contra um alvo: fora desta missão. Exige `authorization_id` e escopo nomeados por Paulo.
+
+---
+
+# OWASP por superfície — 2026-12-10
+
+Updated: 2026-12-10. Entry point: `00_skills/(security)/owasp-control-map/SKILL.md`.
+
+- [x] Listas lidas: Top 10 2025, API Top 10 2023, ASVS 5.0.0, LLM Top 10 2025.
+- [x] Seis skills, scripts e testes. Node 6/6. `validate_skill.py` PASS. Reviews aceitas.
+- [x] ECC: `skills/owasp-*` e o módulo `security` do manifesto.
+
+---
+
+# Mapa de falhas de segurança — 2026-12-10
+
+Updated: 2026-12-10. Entry point: `00_skills/(security)/security-failure-map/SKILL.md`.
+
+- [x] BRIEFING: cinco skills TLC, Git e AWS, cinco porquês, sem exploit.
+- [x] RECON: skills vizinhas (`cve-advisory-sync`, `cve-remediation`, `vuln-obsol-recon`, `aws-advisor`) e páginas FIRST, CISA, NIST, OWASP, GitHub, AWS e Cloudflare.
+- [x] PLAN: roteador mais quatro skills com script determinístico. Política local nomeada, não um score FIRST.
+- [x] EXECUTE: pacotes em `00_skills/(security)/`, descoberta, reviews e cópia no ECC.
+- [x] VERIFY: unittest Python; `node tests/skills/security-failure-map.test.js` 10/10; `validate_skill.py` PASS; `distribution()` 0 erros; reviews aceitas.
+- [ ] `scripts/ci/validate-skills.js` no ECC: bloqueado por `js-yaml` ausente neste Node.
 
 # Prepush 403 na API do GitHub — 2026-11-25
 

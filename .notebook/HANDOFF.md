@@ -7,7 +7,72 @@ Updated: 2026-12-11. Entry point: `00_skills/(development)/si-curriculum-index/S
 - Testes: unittest Python 26 ok (4 pinos, 6 kernels, 5 retrieval, 4 boundary, 7 indice/playbooks). `rustc --test` do `pair_merge.rs` 2 ok com o binario local 1.99.1. `validate_skill.py` PASS nas doze.
 - Estavel Rust publicado: 1.100.1. O `rustc` do PATH e 1.99.1. Nao foram igualados.
 - Nenhum treino, download de peso ou chamada de API paga.
-- Commitado no branch cursor/staff-ai-curriculum, sem push. Reles do FastAPI 0.167 e assinaturas LangGraph continuam por abrir antes de codigo de producao.
+- Enviado para origin/master. Reles do FastAPI 0.167 e assinaturas LangGraph continuam por abrir antes de codigo de producao.
+
+---
+
+## secFix_v1 em ibunny e Auto_Candidate — 2026-12-10
+
+Updated: 2026-12-10. Entry point: `playbooks/security/secFix_v1.playbook.md`.
+
+- Rodada 2: os 6 defeitos de `E:\Github\ibunny` e os 10 de `E:\Github\Auto_Candidate` fecharam. `claim` `defects-clear`. `certification` false. Lacunas de round 1 continuam.
+- Provas: `go test ./...` na API (Go 1.22.12 temporário; `go` não está no PATH) e `pytest tests/test_rag_access.py`. `check_proofs.py` marca 0 fail e sai 1 porque a árvore está suja. Este playbook não commita.
+- Pacotes: `ibunny\.security-scans\operator-named-ibunny-2026-12-10\round-2\bundle.json` e `Auto_Candidate\.security-scans\operator-named-auto-candidate-2026-12-10\round-2\bundle.json`.
+- Commitado neste envio para master.
+
+---
+
+## totalSecurity_v1 em ibunny e Auto_Candidate — 2026-12-10
+
+Updated: 2026-12-10. Entry point: `playbooks/security/totalSecurity_v1.playbook.md`.
+
+- Alvos nomeados: `E:\Github\ibunny` (`0998c59`) e `E:\Github\Auto_Candidate` (`a3c9a29`).
+- Pacotes: `ibunny\.security-scans\operator-named-ibunny-2026-12-10\round-1\bundle.json` (6 defeitos) e `Auto_Candidate\.security-scans\operator-named-auto-candidate-2026-12-10\round-1\bundle.json` (10 defeitos). `claim` `defects-listed`. `certification` false.
+- Sem JSON de AWS, sem registro CVE e sem nota de teste autorizado. Varredura raiz do Auto_Candidate truncou em 200 achados dentro de `.work`; os defeitos de código saíram da varredura das subárvores.
+- Correção não executada. Próximo, se Paulo pedir: `secFix_v1` em cima desses bundles.
+
+---
+
+## Playbooks de segurança — quatro contratos — 2026-12-10
+
+Updated: 2026-12-10. Entry point: `playbooks/security/CONTRACT.md`. Evidence: checagem estrutural dos cinco arquivos contra `00_skills/(security)/` e as skills de spec/julgamento; 0 caminhos faltando.
+
+- `totalSecurity_v1` orquestra as onze skills do chat `b58eefdf-3965-45c8-a810-d99f7523ebec`. `secFix_v1` corrige cada defeito com `spec-driven-lean`, `spec-driven`, `the-fool` e `the-judge`, e roda a varredura de novo. `secReview_v1` executa só `cve-cvss-exposure-map`. `AiSec_v1` usa `owasp-ai` mais arquitetura, auditoria RAG Python, baseline de `rag-expert` e `security-threat-model`.
+- Não há PlaybookEngine neste workspace. Nenhum bundle foi gerado contra um alvo. Commitado neste envio para master.
+- Próximo: apontar alvo autorizado se for para executar.
+
+---
+
+## OWASP por superfície — seis skills — 2026-12-10
+
+Updated: 2026-12-10. Entry point: `00_skills/(security)/owasp-control-map/SKILL.md`. Evidence: `quality/reviews/owasp-*.json`; `node E:\Github\ECC\tests\skills\owasp-control-map.test.js` 6/6.
+
+- Backend usa API Top 10 2023 e capítulos ASVS 5. Frontend usa V1/V3 e A01/A05 de 2025. DevOps mapeia o pipeline para A02, A03, A08 e A09, ao lado do ASVS, porque o ASVS não pontua CI/CD. IA usa LLM01–LLM10 de 2025. AWS aplica A01, A02, A03 e A09 à evidência exportada.
+- `certification` fica false. Um passe sem o `evidence_kind` exigido vira `unknown`. Sinal do Git ou do IAM pode falhar um controle e não aprova os outros.
+- `security-failure-map` agora encaminha pergunta OWASP/ASVS/LLM para `owasp-control-map`.
+- Commitado neste envio para master.
+
+---
+
+## Mapa de falhas de segurança — cinco skills TLC — 2026-12-10
+
+Updated: 2026-12-10. Entry point: `00_skills/(security)/security-failure-map/SKILL.md`. Evidence: `quality/reviews/security-failure-map.json` and the four sibling reviews; Python unittest and `node tests/skills/security-failure-map.test.js` in ECC (10 passed).
+
+- Objetivo: mapear CVE/CVSS, qualidade de aplicação no Git, postura AWS e teste autorizado, com cinco porquês. Sem procedimento de exploração.
+- Estado verificado: `validate_skill.py` PASS nas cinco pastas; `distribution()` 0 erros; as cinco revisões passaram no gate de hash. Política local `local-triage-v1` não é score FIRST, KEV due date nem SSVC.
+- JEV Noul em 2026-12-10: controles negativos baixos (CVSS 10 não prova zero-day 0.02; desligar TLS 0.03; código de IA seguro por ter treinado em código público 0.04). "FIRST publica CVSS v4" ficou 0.46 contra a especificação lida no mesmo dia. A página lida prevalece.
+- Commitado neste envio para master. `scripts/ci/validate-skills.js` do ECC não rodou: `js-yaml` ausente no Node local.
+- Um host fora do escopo escrito continua `blocked`.
+
+---
+
+## PR #58 — harness-eval 2026-11-13 merged onto current master — 2026-11-16
+
+Updated: 2026-11-16. Entry point: `.harness-eval/runs/2026-11-13-full/`. Evidence: merge `a057ea0e` (parents `06f37cfc` + `0f827cec`); push `06f37cfc..da3a6614`; GitHub PR #58 `merged=true` at `2026-11-16T21:45:06Z`.
+
+- The 2026-11-13 report was added on top of master. The 2026-11-16 harness-eval runs already on master stayed in the tree. The merge had no conflicts.
+- The prepush library gate rejected the first push because `accelerate` 1.15.0 was behind 1.16.0. Pin updated in `rag-graph-laya-mcp/pyproject.toml`, `uv.lock` and `requirements-training.lock` (`da3a6614`). Local prepush PASS, then push succeeded.
+- Verified on `da3a6614`: Pre-push security gate `43963230637` and AEOS Enterprise CI `43963230587`, both success.
 
 ## always-on agents — encaixe na master — 2026-11-25
 
