@@ -2261,3 +2261,74 @@ skills:
   risk_level: medium
   mission: "Code-only same-model workers. Use for always-on agents or agentes always-on. Do NOT use for Ollama, paid unlimited spawn, or new agent identities."
   capabilities: []
+- id: si-agent-graphs
+  path: 00_skills/(development)/si-agent-graphs/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Compose LangGraph nodes, LangChain, tools and MCP. Use for agent graphs. Do NOT use for unscoped tools.'
+  capabilities: []
+- id: si-ai-security
+  path: 00_skills/(development)/si-ai-security/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: high
+  mission: 'Gate AI work on totalSecurity_v1 and refusal boundaries. Use for safeguards. Do NOT use to bypass them.'
+  capabilities: []
+- id: si-curriculum-index
+  path: 00_skills/(development)/si-curriculum-index/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Map the iceberg curriculum onto si- skills and reject gaps. Use for the staff AI index. Do NOT use to train a model.'
+  capabilities: []
+- id: si-data-training
+  path: 00_skills/(development)/si-data-training/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Specify data, pretraining, post-training and LoRA. Use for a training strategy. Do NOT use to download weights or train.'
+  capabilities: []
+- id: si-evals-observability
+  path: 00_skills/(development)/si-evals-observability/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Freeze RAGAS, Langfuse and regression evals before a change. Use for AI evals. Do NOT use to fake a metric.'
+  capabilities: []
+- id: si-inference-serving
+  path: 00_skills/(development)/si-inference-serving/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Specify vLLM, KV cache, quantization and streams. Use for inference serving. Do NOT use to attack a host.'
+  capabilities: []
+- id: si-language-surfaces
+  path: 00_skills/(development)/si-language-surfaces/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Pin Python, Rust and libraries from sources read today. Use for stack pins. Do NOT use unverified APIs.'
+  capabilities: []
+- id: si-llm-algorithms
+  path: 00_skills/(development)/si-llm-algorithms/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Specify Transformer math and verified 2026 variants. Use for from-scratch LLM algorithms. Do NOT use to launch training.'
+  capabilities: []
+- id: si-model-surface
+  path: 00_skills/(development)/si-model-surface/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Contract prompts, tokens, temperature and provider APIs. Use for ChatGPT, Claude or Gemini calls. Do NOT use for jailbreaks.'
+  capabilities: []
+- id: si-rag-stack
+  path: 00_skills/(development)/si-rag-stack/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Specify ingestion, indexes, hybrid search and citations. Use for RAG or GraphRAG. Do NOT use for injection payloads.'
+  capabilities: []
+- id: si-sdd
+  path: 00_skills/(development)/si-sdd/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Run spec-driven, lean, fool, judge and evals before a build. Use for SDD. Do NOT use to skip a failing test.'
+  capabilities: []
+- id: si-system-composition
+  path: 00_skills/(development)/si-system-composition/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Split, embed or extend an AI system on a written contract. Use for integration or rollout. Do NOT use for drive-by rewrites.'

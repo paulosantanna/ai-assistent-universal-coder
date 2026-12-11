@@ -1,3 +1,14 @@
+## Curriculo si- de engenharia de IA — 2026-12-11
+
+Updated: 2026-12-11. Entry point: `00_skills/(development)/si-curriculum-index/SKILL.md`.
+
+- Doze skills `si-` em `00_skills/(development)/`, descoberta em `skills/`, `.agents/skills/` e `.codex/skills/`. Catalogo deste commit: 336, `updated` 2026-12-11. Nao ha copia no ECC.
+- Cinco playbooks em `playbooks/staff-ai/`. O portao de seguranca e `totalSecurity_v1`. Nao existe skill `totalSecurity_V1`.
+- Testes: unittest Python 26 ok (4 pinos, 6 kernels, 5 retrieval, 4 boundary, 7 indice/playbooks). `rustc --test` do `pair_merge.rs` 2 ok com o binario local 1.99.1. `validate_skill.py` PASS nas doze.
+- Estavel Rust publicado: 1.100.1. O `rustc` do PATH e 1.99.1. Nao foram igualados.
+- Nenhum treino, download de peso ou chamada de API paga.
+- Commitado no branch cursor/staff-ai-curriculum, sem push. Reles do FastAPI 0.167 e assinaturas LangGraph continuam por abrir antes de codigo de producao.
+
 ## always-on agents — encaixe na master — 2026-11-25
 
 Updated: 2026-11-25. Entry point: `00_skills/(tooling)/always-on-agents/SKILL.md`. Evidence: `python3 scripts/run_tests.py` (27 OK); `python3 quality/validate.py` PASS (373 skills).

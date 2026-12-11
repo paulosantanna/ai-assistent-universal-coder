@@ -176,6 +176,18 @@ Entry point: [contrato](STANDARD.md), [catálogo](catalog.json), [esteira](../qu
 - [runtime-troubleshooting]((development)/runtime-troubleshooting/SKILL.md) — Diagnose apps from read-only logs. Use for runtime failures. Do NOT use to restart, scale, deploy, redesign or invent inaccessible broker state.
 - [rust-expert]((development)/rust-expert/SKILL.md) — Implement, diagnose, modernize and migrate Rust projects with version-correct APIs. Use for Rust work. Do NOT use for other languages or deployment.
 - [shopify-developer]((development)/shopify-developer/SKILL.md) — Shopify reference: Liquid, themes, GraphQL, Hydrogen, Functions. Use for .liquid files or Shopify apps. Do NOT use for other e-commerce platforms.
+- [si-agent-graphs]((development)/si-agent-graphs/SKILL.md) — Compose LangGraph nodes, LangChain, tools and MCP. Use for agent graphs. Do NOT use for unscoped tools.
+- [si-ai-security]((development)/si-ai-security/SKILL.md) — Gate AI work on totalSecurity_v1 and refusal boundaries. Use for safeguards. Do NOT use to bypass them.
+- [si-curriculum-index]((development)/si-curriculum-index/SKILL.md) — Map the iceberg curriculum onto si- skills and reject gaps. Use for the staff AI index. Do NOT use to train a model.
+- [si-data-training]((development)/si-data-training/SKILL.md) — Specify data, pretraining, post-training and LoRA. Use for a training strategy. Do NOT use to download weights or train.
+- [si-evals-observability]((development)/si-evals-observability/SKILL.md) — Freeze RAGAS, Langfuse and regression evals before a change. Use for AI evals. Do NOT use to fake a metric.
+- [si-inference-serving]((development)/si-inference-serving/SKILL.md) — Specify vLLM, KV cache, quantization and streams. Use for inference serving. Do NOT use to attack a host.
+- [si-language-surfaces]((development)/si-language-surfaces/SKILL.md) — Pin Python, Rust and libraries from sources read today. Use for stack pins. Do NOT use unverified APIs.
+- [si-llm-algorithms]((development)/si-llm-algorithms/SKILL.md) — Specify Transformer math and verified 2026 variants. Use for from-scratch LLM algorithms. Do NOT use to launch training.
+- [si-model-surface]((development)/si-model-surface/SKILL.md) — Contract prompts, tokens, temperature and provider APIs. Use for ChatGPT, Claude or Gemini calls. Do NOT use for jailbreaks.
+- [si-rag-stack]((development)/si-rag-stack/SKILL.md) — Specify ingestion, indexes, hybrid search and citations. Use for RAG or GraphRAG. Do NOT use for injection payloads.
+- [si-sdd]((development)/si-sdd/SKILL.md) — Run spec-driven, lean, fool, judge and evals before a build. Use for SDD. Do NOT use to skip a failing test.
+- [si-system-composition]((development)/si-system-composition/SKILL.md) — Split, embed or extend an AI system on a written contract. Use for integration or rollout. Do NOT use for drive-by rewrites.
 - [simulator-ai]((development)/simulator-ai/SKILL.md) — Build a governed AI medical simulator. Use for simulator construction. Never hallucinates or invents results; do NOT use for unrelated stacks.
 - [solve-problems]((development)/solve-problems/SKILL.md) — Fix defects across any language without changing project architecture. Use for defect fixes. Do NOT use for unrelated stacks or deployment.
 - [spec-driven]((development)/spec-driven/SKILL.md) — Tech Lead Club spec-driven 4.0.0: Specify, Design, Tasks, Execute with EARS criteria, proof commands, mutation checks and capture-based screen verification. Use for "spec-driven", "specify feature", "implement", "verify work", design and atomic tasks. Do NOT use for pure architecture decomposition or standalone technical design documents.

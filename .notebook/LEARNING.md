@@ -1,3 +1,14 @@
+## Pino publicado e binario local sao fatos diferentes — 2026-12-11
+
+Updated: 2026-12-11. Entry point: `00_skills/(development)/si-language-surfaces/references/pins.json`. Evidence: `https://doc.rust-lang.org/stable/releases.html` (1.100.1 em 2026-11-27); `rustc --version` local 1.99.1; release vLLM 0.35.0 cita CUDA 13.2.1 e o blog do PyTorch 2.15 cita toolkit 13.2.2.
+
+- Trigger: pin de linguagem ou de CUDA no mesmo dia em que a maquina tem outro binario, ou duas paginas oficiais divergem no patch.
+- Root cause: a pagina publica o estavel; o PATH pode estar atras. Dois produtos podem pinar o mesmo componente com patches diferentes.
+- Fix/prevention: gravar a URL do estavel e, a parte, a versao do binario que compilou. Nao unificar 13.2.1 com 13.2.2.
+- Reuse scope: qualquer skill que pine compilador, runtime ou toolkit.
+
+---
+
 ## API do GitHub sem token toma 403 no Actions — 2026-11-25
 
 Updated: 2026-11-25. Entry point: `quality/prepush/backends/common.py` (`github_api_token`). Evidence: run `45673468579`; limite anônimo observado em 60.

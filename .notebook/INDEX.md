@@ -36,8 +36,9 @@ Last updated: 2026-11-09
 
 - [electron-visual-rights](../.work/electron-factory-90min/evidence/CORRECAO-DIREITOS-E-VISUAIS.md) — sourcing ledger + The-Fool critique for animated electron documentary | domain | electron, video, rights
 
-Last updated: 2026-11-13
+Last updated: 2026-12-11
 
+- [si-staff-curriculum](../00_skills/(development)/si-curriculum-index/SKILL.md) — curriculo staff do iceberg, doze skills si- e cinco playbooks | domain | ai, skills, curriculum
 - [HANDOFF](HANDOFF.md) — last verified transfer state and exact next actions | continuity | handoff, state, execution
 - [MEMORY](MEMORY.md) — durable evidence-backed project facts and decisions | continuity | memory, decisions, evidence
 - [PROGRESS](PROGRESS.md) — live mission checklist, gates and factual execution log | continuity | progress, verification, execution

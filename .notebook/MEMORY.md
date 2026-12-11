@@ -1,3 +1,14 @@
+## Curriculo staff de IA — 2026-12-11
+
+Updated: 2026-12-11. Entry point: `00_skills/(development)/si-curriculum-index/SKILL.md`.
+
+- Decision: as skills `si-` ficam em `00_skills/(development)/`. A fabrica espelha so o `SKILL.md` de descoberta em `skills/`, `.agents/skills/` e `.codex/skills/`. O ECC nao recebe este curriculo.
+- Fact: o portao de seguranca continua `playbooks/security/totalSecurity_v1.playbook.md`. Nao ha arquivo `totalSecurity_V1`.
+- Fact: `chromatic-mega-brain` nao nomeia quatro pilares de delegacao. As quatro camadas estao em `references/instructions/10-9-four-learning-layers.md`. Os quatro eixos policy, scope, capabilities e risk sao a missao de `delegation-auditor`. Papeis sao lentes de `codenavi-agent`.
+- Fact: EDD, neste curriculo, significa evaluation-driven development. O catalogo nao tinha outra definicao em 2026-12-11.
+- Fact: CPython publicado 3.15.3 (2026-12-08). Imagens vLLM 0.35.0 usam Python 3.14. rustc publicado 1.100.1; o binario local verificado no PATH era 1.99.1.
+- Limit: arquitetura do DeepSeek-V4.1, status de SSM/Mamba, `trl`, `candle-nn`, PyO3, `faiss-gpu` e o pacote GraphRAG ficaram `uncertain`.
+
 ## Remotion best practices — fatos da reescrita — 2026-11-25
 
 Updated: 2026-11-25. Entry point: `.notebook/remotion-best-practices.md`.
