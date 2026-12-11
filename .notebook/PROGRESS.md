@@ -7,7 +7,7 @@ Updated: 2026-12-11. Entry point: `00_skills/(development)/si-curriculum-index/r
 - [x] Pinos lidos em 2026-12-11: Python 3.15.3, Rust publicado 1.100.1, LangChain 1.6.0, LangGraph 1.3.2, vLLM 0.35.0 e o restante em `si-language-surfaces/references/pins.json`.
 - [x] EXECUTE: doze skills, cinco playbooks, helpers Python e `pair_merge.rs`.
 - [x] VERIFY: unittest 26 ok; `rustc --test` 2 ok no rustc local 1.99.1; `validate-workspace.py` PASS.
-- [x] Commit: origin/master.
+- [x] Commit local em master. Push para origin/master recusado pelo prepush.
 
 ---
 
