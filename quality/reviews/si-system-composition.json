@@ -1,0 +1,25 @@
+{
+  "skill": "si-system-composition",
+  "package_hash": "c1d82d8bd59dc99a9b1323f558f10dc706b37863d55c6da53fa9110ceb621797",
+  "positive_triggers": [
+    "integration",
+    "rollout",
+    "written contract"
+  ],
+  "negative_scope": [
+    "outside the stated scope",
+    "missing authorization",
+    "missing evidence"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-12",
+    "path": "00_skills/(development)/si-system-composition"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy"
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

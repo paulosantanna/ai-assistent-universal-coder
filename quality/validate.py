@@ -205,6 +205,19 @@ def security_and_syntax(root):
     return errors, dict(counts)
 
 
+def tlc_catalog_coverage(root, catalog):
+    """Every skill in the locked TLC snapshot must be installed by id or alias."""
+    snapshot = root/'quality/tlc-snapshot.json'
+    if not snapshot.is_file():
+        return []
+    names = {s['id'] for s in catalog['skills']} | {a for s in catalog['skills'] for a in s.get('aliases', [])}
+    errors = []
+    for skill in read_json(snapshot).get('skills', []):
+        if skill.get('name') not in names:
+            errors.append({'code': 'tlc-skill-not-installed', 'path': skill.get('path', skill.get('name', ''))})
+    return errors
+
+
 def executable_resources(root):
     errors=[]
     for source in read_json(root/'00_skills/upstream.manifest.json')['skills']:
@@ -251,6 +264,7 @@ def validate(root, runtime=False):
     lock = read_json(root/'quality/tlc-upstream.json')
     if not re.fullmatch('[0-9a-f]{40}', lock.get('commit', '')) or lock.get('repository') != 'tech-leads-club/agent-skills':
         errors.append({'code': 'invalid-tlc-source-lock', 'path': 'quality/tlc-upstream.json'})
+    errors += tlc_catalog_coverage(root, catalog)
     return {'status': 'FAIL' if errors else 'PASS', 'scope': 'Structural, integrity, distribution, syntax and declared protocol gates; not a certification of enterprise effectiveness',
             'counts': {**base['counts'], **syntax, 'changed_skills_assessed': reviewed}, 'capabilities': states,
             'categories':dict(sorted(collections.Counter(s['category'] for s in catalog['skills']).items())),

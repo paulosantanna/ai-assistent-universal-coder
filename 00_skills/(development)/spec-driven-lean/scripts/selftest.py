@@ -21,7 +21,6 @@ Usage:
 Exit codes: 0 all mutants killed and the baseline is clean, 1 otherwise.
 """
 
-import base64
 import json
 import os
 import re
@@ -56,12 +55,18 @@ CASES = [
     ("validate_checks", "checks.md", "bare n/a with no reason",
      lambda s: re.sub(r"- data lifecycle: n/a[^\n]*", "- data lifecycle: n/a", s),
      1, "`n/a` with no reason"),
-    ("validate_checks", "checks.md", "remove the Mutations line",
-     lambda s: s.replace("Mutations: 3\n", ""),
-     1, "no `Mutations:` line"),
-    ("validate_checks", "checks.md", "a mutation count above the cap",
-     lambda s: s.replace("Mutations: 3\n", "Mutations: 9\n"),
-     1, "exceeds the cap of 5"),
+    ("validate_checks", "checks.md", "a run proof with no Run line",
+     lambda s: re.sub(r"^Run billing: [^\n]*\n", "", s, flags=re.M),
+     1, "no `Run billing: <command>` line defines it"),
+    ("validate_checks", "checks.md", "a run proof with no expected line",
+     lambda s: s.replace("Proof: run billing | test_failed_charge_suspends = .", "Proof: run billing"),
+     1, "names no line after `|`"),
+    ("validate_checks", "checks.md", "a run proof with an empty expected line",
+     lambda s: s.replace("Proof: run billing | test_failed_charge_suspends = .", "Proof: run billing |"),
+     1, "names no line after `|`"),
+    ("validate_checks", "checks.md", "a Run line no proof reads (warn)",
+     lambda s: s.replace("Build: `bin/rubocop app/billing`\n", "Build: `bin/rubocop app/billing`\nRun e2e: `npx playwright test`\n"),
+     0, "`Run e2e` is read by no proof"),
     ("validate_checks", "checks.md", "reference an undefined check",
      lambda s: s.replace("into it C1 ·", "into it C99 ·"),
      1, "C99 is referenced in Coverage"),
@@ -78,6 +83,10 @@ CASES = [
     ("validate_checks", "checks.md", "vague claim (warn)",
      lambda s: s.replace("denies access to paid access groups", "handles access gracefully"),
      0, "instead of a concrete value"),
+
+    ("validate_plan", "plan.md", "a y assumption with no quoted reply in Answers",
+     lambda s: s.replace('- Q1 replayed delivery: "Suspend once; a replay changes nothing." - criteria 3, 4', "- none"),
+     1, "Confirmed y and ## Answers quotes no reply"),
 
     ("validate_plan", "plan.md", "missing Shape section",
      lambda s: s.replace("## Shape", "## How it hangs together"),
@@ -111,7 +120,7 @@ CASES = [
      1, "names no status code"),
     ("validate_plan", "plan.md", "check ids written into Surface before checks exist",
      lambda s: s.replace("anything else gets `401` |", "anything else gets `401` | C7, C8, C9 |"),
-     1, "does not exist yet"),
+     1, "Surface names a check id"),
     ("validate_plan", "plan.md", "a restricted Surface route with no status for the callers it refuses",
      lambda s: s.replace("| `200`, `401`, `409`, `422` |", "| `200`, `409`, `422` |"),
      1, "names no code for the rest"),
@@ -173,6 +182,64 @@ CASES = [
                          "**Open questions:** what happens on a chargeback?"),
      0, "do not read as resolved"),
 
+    ("validate_plan", "plan.md", "no Must never section",
+     lambda s: s.replace("## Must never", "## Harms"),
+     1, "missing required section: ## Must never"),
+    ("validate_plan", "plan.md", "a Must never row with no mechanism",
+     lambda s: s.replace('| change a subscription on a request the provider did not sign | `Webhooks::Verifier` runs before `Webhooks::Ingest` | 7 |', "| change a subscription on a request the provider did not sign |  | 7 |"),
+     1, "no mechanism"),
+    ("validate_plan", "plan.md", "a Must never row citing no criterion",
+     lambda s: s.replace('| change a subscription on a request the provider did not sign | `Webhooks::Verifier` runs before `Webhooks::Ingest` | 7 |', "| change a subscription on a request the provider did not sign | `Webhooks::Verifier` runs first | tested |"),
+     1, "cites no criterion"),
+    ("validate_plan", "plan.md", "a Must never row citing a criterion the plan does not have",
+     lambda s: s.replace('| change a subscription on a request the provider did not sign | `Webhooks::Verifier` runs before `Webhooks::Ingest` | 7 |', "| change a subscription on a request the provider did not sign | `Webhooks::Verifier` runs first | 99 |"),
+     1, "which Criteria does not hold"),
+    ("validate_plan", "plan.md", "Must never answered None by the planner, not the user",
+     lambda s: re.sub(r"## Must never\n.*?\n## External", "## Must never\n\nNone - nothing can go wrong\n\n## External", s, flags=re.S),
+     1, "ask the user what must never happen"),
+    ("validate_plan", "plan.md", "no External behavior section",
+     lambda s: s.replace("## External behavior", "## Vendor notes"),
+     1, "missing required section: ## External behavior"),
+    ("validate_plan", "plan.md", "an External behavior row verified by nothing recognised",
+     lambda s: s.replace('| the provider retries a delivery until it gets a 2xx | doc | provider webhook reference, "Retries" |', "| the provider retries a delivery until it gets a 2xx | obviously | everyone knows |"),
+     1, "Verified by is 'obviously'"),
+    ("validate_plan", "plan.md", "an External behavior row with no evidence",
+     lambda s: s.replace('| the provider retries a delivery until it gets a 2xx | doc | provider webhook reference, "Retries" |', "| the provider retries a delivery until it gets a 2xx | doc |  |"),
+     1, "no evidence"),
+    ("validate_plan", "plan.md", "an assumed External behavior row and no blocks question",
+     lambda s: s.replace('| the provider retries a delivery until it gets a 2xx | doc | provider webhook reference, "Retries" |', "| the provider retries a delivery until it gets a 2xx | assumed | nobody checked |"),
+     1, "is assumed and no open question is marked `blocks`"),
+    ("validate_plan", "plan.md", "External behavior with no rows and no None",
+     lambda s: re.sub(r"## External behavior\n.*?\n## Shape", "## External behavior\n\nsee the provider docs\n\n## Shape", s, flags=re.S),
+     1, "External behavior has no rows"),
+    ("validate_plan", "plan.md", "a Changes underneath table with no shared code row",
+     lambda s: re.sub(r"^\| shared code \|[^\n]*\n", "", s, flags=re.M),
+     1, "no `shared code` row"),
+    ("validate_plan", "plan.md", "no Break the plan line",
+     lambda s: s.replace('**Break the plan:** round 1 - critical: 1 - a replay racing the first delivery suspends twice; the unique index became door 2\n', ""),
+     1, "no `**Break the plan:**` line"),
+    ("validate_plan", "plan.md", "an Answers line that paraphrases instead of quoting",
+     lambda s: s.replace('- Q1 replayed delivery: "Suspend once; a replay changes nothing." - criteria 3, 4', "- Q1 replayed delivery: suspend once - criteria 3, 4"),
+     1, "no quoted reply"),
+    ("validate_plan", "plan.md", "an Answers line that names nothing carrying it",
+     lambda s: s.replace('"Suspend once; a replay changes nothing." - criteria 3, 4', '"Suspend once; a replay changes nothing."'),
+     1, "names nothing that carries it"),
+    ("validate_plan", "plan.md", "an unconfirmed assumption left in an approved plan",
+     lambda s: s.replace("| the provider already retried 3 times before it reports a failure | y |", "| the provider already retried 3 times before it reports a failure | n |"),
+     1, "Confirmed n"),
+    ("validate_plan", "plan.md", "a Break the plan line with a second round",
+     lambda s: s.replace("the unique index became door 2", "the unique index became door 2; round 2 - no critical"),
+     1, "records 2 rounds"),
+    ("validate_plan", "plan.md", "a Break the plan line that names no round",
+     lambda s: s.replace('**Break the plan:** round 1 - critical: 1 - a replay racing the first delivery suspends twice; the unique index became door 2\n', "**Break the plan:** looked fine to me\n"),
+     1, "names no round"),
+    ("validate_plan", "plan.md", "the break round marked not owed while Landing has a door",
+     lambda s: s.replace('**Break the plan:** round 1 - critical: 1 - a replay racing the first delivery suspends twice; the unique index became door 2\n', "**Break the plan:** not owed - small change\n"),
+     1, "a door owes the break round"),
+    ("validate_plan", "plan.md", "External behavior rows and no states drawn (warn)",
+     lambda s: s.replace('```mermaid\nstateDiagram-v2\n    [*] --> Active\n    Active --> Suspended : provider reports a failed charge\n    Suspended --> Active : provider reports a paid charge\n```\n', ""),
+     0, "Shape draws no states"),
+
     ("validate_verification", "verification.md", "self-verified report (warn)",
      lambda s: s.replace("independent sub-agent (author != verifier)", "self-verified (degraded - no sub-agent)"),
      0, "self-verified"),
@@ -190,6 +257,14 @@ def write_artifact(path, content):
     else:
         with open(path, "w", encoding="utf-8") as f:
             f.write(content)
+
+
+def read_artifact(path):
+    """The artifact's text, or "" when it does not exist."""
+    if not os.path.exists(path):
+        return ""
+    with open(path, encoding="utf-8", errors="replace") as f:
+        return f.read()
 
 
 def png(width, height):
@@ -242,11 +317,20 @@ def with_diff(old, new):
 RUNNING = "screens/billing.running.png"
 
 
-def screens_md(verdict):
+JUDGED = "**Round**: 1\n**HEAD**: 0a1b2c3\n"
+
+
+def screens_md(verdict, judged=JUDGED):
     return lambda s: (
-        "# Billing screens\n\n**Verifier**: independent sub-agent (author != verifier)\n\n"
+        "# Billing screens\n\n**Verifier**: independent sub-agent (author != verifier)\n" + judged + "\n"
         "| Screen | Compared with | Verdict | Finding |\n| --- | --- | --- | --- |\n"
         f"| `{RUNNING}` | AC 9 | {verdict} | - |\n")
+
+
+def judged_capture(judged=JUDGED):
+    """A binding capture with the author's picture, judged in screens.md."""
+    return {"plan.md": with_binding, "screens.md": screens_md("matches", judged),
+            "captures/billing--card-form.running.png": lambda s: "png"}
 
 
 def with_browser_shot(rel):
@@ -297,17 +381,23 @@ MULTI_CASES = [
       "captures/billing--card-form.running.png": lambda s: png(1440, 1200)},
      1, "take the picture at the capture's size"),
     ("validate_verification", "proofs.md with a failing proof",
-     {"proofs.md": lambda s: s.replace("| C5 | `bin/rails test -n /c5/` | 1 | 1 | pass |", "| C5 | `bin/rails test -n /c5/` | 0 | 0 | **no test ran** |")},
+     {"proofs.md": lambda s: re.sub(r"^(\| C5 \|.*\| )pass \|$", r"\1**no test ran** |", s, flags=re.M)},
      1, "C5 reads"),
     ("validate_verification", "proofs.md with no row for a check",
-     {"proofs.md": lambda s: s.replace("| C12 | `bin/rails test -n /c12/` | 1 | 1 | pass |\n", "")},
+     {"proofs.md": lambda s: re.sub(r"^\| C12 \|[^\n]*\n", "", s, flags=re.M)},
      1, "has no row for C12"),
-    ("validate_verification", "proofs.md with a surviving mutation",
-     {"proofs.md": lambda s: s.replace("| `app/webhooks/ingest.rb:31` | yes |", "| `app/webhooks/ingest.rb:31` | no |")},
-     1, "reads 'no'"),
-    ("validate_verification", "proofs.md with fewer mutations than checks.md owes",
-     {"proofs.md": lambda s: s.replace("| retry bound off by one | `app/models/billing/dunning.rb:22` | yes |\n", "")},
-     1, "owes 3 mutation rows"),
+    ("validate_verification", "proofs.md where a run group failed",
+     {"proofs.md": lambda s: s.replace("| Build |", "| Run billing | `bin/rails test test/billing -v` | **fail** - exit 1 |\n| Build |")},
+     1, "Run billing reads"),
+    ("validate_verification", "a report with no Checks table",
+     {"verification.md": lambda s: re.sub(r"## Checks\n.*?\n## Findings", "## Findings", s, flags=re.S)},
+     1, "no `## Checks` table"),
+    ("validate_verification", "a Checks table with no row for a check",
+     {"verification.md": lambda s: re.sub(r"^\| C7 \|[^\n]*\n", "", s, flags=re.M)},
+     1, "`## Checks` has no row for C7"),
+    ("validate_verification", "a Checks row that names no test",
+     {"verification.md": lambda s: s.replace("| C9 | `test/webhooks/ingest_test.rb` `test_missing_subscription_id_is_422` |", "| C9 | - |")},
+     1, "row C9 names no test"),
     ("validate_verification", "a finding with no commit in Closed",
      {"verification.md": lambda s: s.replace("| e4f5a6b C4 |", "|  |")},
      1, "is not closed"),
@@ -315,10 +405,10 @@ MULTI_CASES = [
      {"verification.md": lambda s: s.split("## Findings")[0]},
      1, "no `## Findings` section"),
     ("validate_verification", "proofs.md where the build failed",
-     {"proofs.md": lambda s: s.replace("| Build | `bin/rubocop app/billing` | - | - | pass |", "| Build | `bin/rubocop app/billing` | - | - | **fail** - 2 offenses |")},
+     {"proofs.md": lambda s: s.replace("| Build | `bin/rubocop app/billing` | pass |", "| Build | `bin/rubocop app/billing` | **fail** - 2 offenses |")},
      1, "Build reads"),
     ("validate_verification", "proofs.md with no Build row while checks.md names a build",
-     {"proofs.md": lambda s: s.replace("| Build | `bin/rubocop app/billing` | - | - | pass |\n", "")},
+     {"proofs.md": lambda s: s.replace("| Build | `bin/rubocop app/billing` | pass |\n", "")},
      1, "has no Build row"),
     ("validate_verification", "proofs.md written over uncommitted changes",
      {"proofs.md": lambda s: s.replace("**Tree**: clean", "**Tree**: dirty - apps/x.ts")},
@@ -330,6 +420,27 @@ MULTI_CASES = [
     ("validate_verification", "a walk proof with no Walked line in the Handoff",
      {"checks.md": with_walk_proof},
      1, "no `**Walked:**` line"),
+    ("validate_verification", "screens.md with no Round line",
+     judged_capture("**HEAD**: 0a1b2c3\n"),
+     1, "no `**Round**:` line"),
+    ("validate_verification", "screens.md in a third round",
+     judged_capture("**Round**: 3\n**HEAD**: 0a1b2c3\n"),
+     1, "there is no third round"),
+    ("validate_verification", "screens.md that names no judged HEAD",
+     judged_capture("**Round**: 1\n"),
+     1, "names no `**HEAD**`"),
+    ("validate_verification", "a plan with no approval line",
+     {"plan.md": lambda s: s.replace('**Approved**: 2026-10-23 - user: "approved, go ahead"\n', "")},
+     1, "plan.md has no `**Approved**"),
+    ("validate_checks", "checks written from a plan nobody approved",
+     {"plan.md": lambda s: s.replace('**Approved**: 2026-10-23 - user: "approved, go ahead"\n', "")},
+     1, "plan.md has no `**Approved**"),
+    ("validate_checks", "an approval without the user's words",
+     {"plan.md": lambda s: s.replace('user: "approved, go ahead"', "the plan is complete")},
+     1, "plan.md has no `**Approved**"),
+    ("validate_checks", "an approval with no date",
+     {"plan.md": lambda s: s.replace("**Approved**: 2026-10-23 -", "**Approved**: yes -")},
+     1, "plan.md has no `**Approved**"),
     ("validate_plan", "a binding source with no Differences section",
      {"plan.md": lambda s: with_binding(s).replace(DIFFERENCES, "")},
      1, "no `## Differences from the source` section"),
@@ -375,15 +486,15 @@ MULTI_CASES = [
 ]
 
 # Negative controls: a gate that fires where it should not is the same bug as one that never
-# fires - it just fails loudly instead of silently, and it would make `Mutations: 0` unusable.
+# fires - it just fails loudly instead of silently.
 NEGATIVE_CONTROLS = [
-    ("validate_verification", "Mutations: 0 with no mutation rows in proofs.md is accepted",
-     {"checks.md": lambda s: s.replace("Mutations: 3", "Mutations: 0"),
-      "proofs.md": lambda s: s.split("## Mutations")[0]}),
-    ("validate_checks", "Mutations: 0 is accepted when the plan has no screen",
-     {"checks.md": lambda s: s.replace("Mutations: 3", "Mutations: 0")}),
-    ("validate_checks", "Mutations: 0 over a screen is accepted - screens take no mutation",
-     {"plan.md": with_screen, "checks.md": lambda s: s.replace("Mutations: 3", "Mutations: 0")}),
+    ("validate_checks", "a run proof needs no test selector - its expected line is one",
+     {"checks.md": lambda s: s.replace("test_failed_charge_suspends = .", "test_failed_charge_suspends PASS")},
+     "names no test selector"),
+    ("validate_checks", "an old checks.md with a Mutations line is still read",
+     {"checks.md": lambda s: s.replace("Build: `bin/rubocop", "Mutations: 3\nBuild: `bin/rubocop")}),
+    ("validate_verification", "an old checks.md with a Mutations line owes nothing",
+     {"checks.md": lambda s: s.replace("Build: `bin/rubocop", "Mutations: 3\nBuild: `bin/rubocop")}),
     ("validate_plan", "a binding source with confirmed differences is accepted",
      {"plan.md": with_binding}),
     ("validate_plan", "a binding source that matches with no differences is accepted",
@@ -400,9 +511,9 @@ NEGATIVE_CONTROLS = [
     ("validate_checks", "a screen check citing the criterion's capture is accepted",
      {"plan.md": with_binding, "checks.md": with_screen_check}),
     ("validate_verification", "a plan with a binding source and matching pictures is accepted",
-     {"plan.md": with_binding,
-      "screens.md": screens_md("matches"),
-      "captures/billing--card-form.running.png": lambda s: "png"}),
+     judged_capture()),
+    ("validate_verification", "a capture judged again in round 2 is accepted",
+     judged_capture("**Round**: 2\n**HEAD**: 0a1b2c3\n")),
     ("validate_verification", "a picture at twice its capture's size is the same layout",
      {"plan.md": lambda s: with_screen(with_binding(s)), "screens.md": screens_md("matches"),
       "captures/billing--card-form.png": lambda s: png(1024, 839),
@@ -421,6 +532,21 @@ NEGATIVE_CONTROLS = [
      {"checks.md": with_walk_proof}, "names no test selector"),
     ("validate_verification", "a walk proof with its visit in the Walked line is accepted",
      {"checks.md": lambda s: with_walked(with_walk_proof(s))}),
+    ("validate_plan", "an assumed External behavior row with a blocks question is accepted",
+     {"plan.md": lambda s: s.replace('| the provider retries a delivery until it gets a 2xx | doc | provider webhook reference, "Retries" |', "| the provider retries a delivery until it gets a 2xx | assumed | asked below |")
+                           .replace('**Open questions:** none - all resolved or logged above.', "**Open questions:** does the provider retry on a 409? - blocks")},
+     "is assumed"),
+    ("validate_plan", "Must never None in the user's words is accepted",
+     {"plan.md": lambda s: re.sub(r"## Must never\n.*?\n## External",
+                                  "## Must never\n\nNone - user: \"nothing here can hurt anyone\"\n\n## External", s, flags=re.S)}),
+    ("validate_plan", "a lettered criterion cited by Must never is accepted",
+     {"plan.md": lambda s: s.replace("7. IF a delivery carries no valid provider signature", "6a. IF a delivery carries no valid provider signature")
+                           .replace("`Webhooks::Ingest` | 7 |", "`Webhooks::Ingest` | 6a |")}),
+    ("validate_plan", "not owed is accepted when Landing has no door",
+     {"plan.md": lambda s: re.sub(r"## Landing\n.*?\n## Criteria", "## Landing\n\nNone - fixture with no door\n\n## Criteria", s, flags=re.S)
+                           .replace('**Break the plan:** round 1 - critical: 1 - a replay racing the first delivery suspends twice; the unique index became door 2\n', "**Break the plan:** not owed - no third-party write and no door\n")}),
+    ("validate_plan", "States: none stands in for a drawing",
+     {"plan.md": lambda s: s.replace('```mermaid\nstateDiagram-v2\n    [*] --> Active\n    Active --> Suspended : provider reports a failed charge\n    Suspended --> Active : provider reports a paid charge\n```\n', "States: none - fixture\n")}, "draws no states"),
 ]
 
 
@@ -442,16 +568,17 @@ def scaffold():
 def run(validator, root):
     p = subprocess.run(
         [sys.executable, os.path.join(HERE, f"{validator}.py"), FEATURE, "--root", root],
-        capture_output=True, text=True,
+        capture_output=True, encoding="utf-8", errors="replace",
     )
     return p.returncode, p.stdout + p.stderr
 
 
-def run_script(name, *args, cwd=None):
+def run_script(name, *args, cwd=None, env=None, here=HERE):
     """Run a shipped script directly and return (exit code, combined output)."""
     proc = subprocess.run(
-        [sys.executable, os.path.join(HERE, name), *args],
-        capture_output=True, text=True, cwd=cwd,
+        [sys.executable, os.path.join(here, name), *args],
+        capture_output=True, encoding="utf-8", errors="replace", cwd=cwd,
+        env=None if env is None else {**os.environ, **env},
     )
     return proc.returncode, proc.stdout + proc.stderr
 
@@ -466,10 +593,87 @@ TOOLING = [
      ["feat: Suspend the subscription"], 1, "start lowercase"),
     ("check_commit.py", "an unknown type fails",
      ["wip: suspend the subscription"], 1, "is not one of"),
+    ("check_commit.py", "a description ending in a period fails",
+     ["fix: stop the double charge."], 1, "end with a period"),
+    ("check_commit.py", "a breaking marker without its footer fails",
+     ["feat!: drop the legacy plan ids"], 1, "BREAKING CHANGE"),
+    ("check_commit.py", "an agent trailer fails",
+     ["fix: stop the double charge\n\nCo-Authored-By: An Agent <agent@example.com>"], 1, "agent trailer"),
+    ("check_commit.py", "an agent trailer the repo asks for passes with --allow-trailers",
+     ["fix: stop the double charge\n\nCo-Authored-By: An Agent <agent@example.com>", "--allow-trailers"],
+     0, "OK"),
+    ("check_commit.py", "the message as --message passes",
+     ["--message", "docs(billing): note the grace period"], 0, "OK"),
     ("lessons.py", "normalization regressions pass", ["selftest"], 0, "ok"),
     ("lessons.py", "--root before the subcommand is the documented form",
      ["--root", tempfile.gettempdir(), "list", "--status", "confirmed"], 0, ""),
 ]
+
+
+def run_commit_followups():
+    """check_commit.py after an OK: untracked files, and send / wait / fix / report from plan.md."""
+    ok = True
+    root = tempfile.mkdtemp(prefix="commit-")
+
+    def git(*cmd):
+        return subprocess.run(["git", *cmd], cwd=root, capture_output=True, text=True).stdout.strip()
+
+    def commit(message):
+        # .specs/ stays untracked, as in a repo that ignores nothing for it: the filter is under test
+        git("add", "-A", "--", ".", ":(exclude).specs")
+        git("-c", "user.email=s@t", "-c", "user.name=selftest", "commit", "-qm", message)
+        return git("rev-parse", "--short", "HEAD")
+
+    def step(desc, present, absent=()):
+        nonlocal ok
+        code, out = run_script("check_commit.py", "fix: stop the double charge", "--root", root)
+        if code == 0 and all(p in out for p in present) and not any(a in out for a in absent):
+            print(f"  ok      check_commit.py: {desc}")
+        else:
+            ok = False
+            print(f"  BROKEN  check_commit.py: {desc} - want {present!r} and none of {absent!r}, "
+                  f"got exit={code}: {out.strip()[:400]}")
+
+    send, wait, fix, report = "send the review", "wait for it", "one fix pass after review.md", "the report"
+    try:
+        fdir = os.path.join(root, ".specs", "features", FEATURE)
+        os.makedirs(fdir)
+        plan = read_artifact(os.path.join(FIXTURES, "plan.md"))
+        git("init", "-q")
+        write_artifact(os.path.join(root, ".gitignore"), "ignored/\n")
+        write_artifact(os.path.join(root, "app.ts"), "export const charge = 1\n")
+        base = commit("feat: charge once")
+
+        write_artifact(os.path.join(fdir, "plan.md"), plan.replace("**Approved**:", "**Pending**:", 1))
+        step("a plan not yet approved owes no build step", [], [send, wait, fix, report])
+
+        write_artifact(os.path.join(fdir, "plan.md"), plan)
+        step("an approved plan with no Review line is told to send the review", [send], [wait, fix])
+
+        reviewed = plan.replace("\n", f"\n**Review:** sent at {base}\n", 1)
+        write_artifact(os.path.join(fdir, "plan.md"), reviewed)
+        step("a sent review with no review.md is waited for", [wait], [send, fix])
+
+        write_artifact(os.path.join(fdir, "review.md"), "# Billing review\n\nVerdict: approve.\n")
+        step("review.md with no Fix pass line is the fix pass", [fix, "in plan.md"], [send, wait])
+
+        write_artifact(os.path.join(root, "app.ts"), "export const charge = 2\n")
+        commit("fix: charge in cents")
+        step("a code commit alone does not close the fix pass", [fix], [report, send, wait])
+
+        closed = reviewed.replace("\n", "\n**Fix pass:** done - no changes needed\n", 1)
+        write_artifact(os.path.join(fdir, "plan.md"), closed)
+        step("a Fix pass line leaves the report, with no code commit after it", [report], [fix, send, wait])
+
+        os.makedirs(os.path.join(root, ".playwright-mcp"))
+        write_artifact(os.path.join(root, ".playwright-mcp", "page.png"), "x")
+        os.makedirs(os.path.join(root, "ignored"))
+        write_artifact(os.path.join(root, "ignored", "trace.zip"), "x")
+        step("an untracked tool output is named, an ignored one and .specs/ are not",
+             ["Untracked, in no commit: .playwright-mcp/"], ["ignored/", ".specs/"])
+    finally:
+        shutil.rmtree(root, ignore_errors=True)
+    return ok
 
 
 def run_tooling():
@@ -492,6 +696,30 @@ def run_tooling():
               f"got exit={code}")
         print("          " + out.strip().replace("\n", "\n          "))
 
+    # A passing commit names what the run still owes: an untracked file no commit carries, and the
+    # next step the plan's lines show. Each step is a control for the others: one message, not all.
+    if shipped("check_commit") and shutil.which("git"):
+        ok = run_commit_followups() and ok
+
+    # Before building, the Build line runs once: a command red before any change is not the gate.
+    for desc, build, argv, want_code, want_frag in [] if not shipped("validate_checks") else [
+        ("--execute passes a green Build line", "exit 0", ["--execute"], 0, "0 error"),
+        ("--execute fails a Build line red before building", "exit 3", ["--execute"], 1,
+         "Build is red before building: `exit 3` exit 3"),
+        ("without --execute the Build line is not run", "exit 3", [], 0, "0 error"),
+    ]:
+        root = scaffold()
+        path = os.path.join(root, ".specs", "features", FEATURE, "checks.md")
+        write_artifact(path, read_artifact(path).replace("Build: `bin/rubocop app/billing`", f"Build: `{build}`", 1))
+        code, out = run_script("validate_checks.py", FEATURE, "--root", root, *argv)
+        shutil.rmtree(root, ignore_errors=True)
+        if code == want_code and want_frag in out:
+            print(f"  ok      validate_checks.py: {desc}")
+        else:
+            ok = False
+            print(f"  BROKEN  validate_checks.py: {desc} - expected exit={want_code} and {want_frag!r}, "
+                  f"got exit={code}: {out.strip()[:300]}")
+
     # The completion gate must not go green on an empty run. This is a control, not a mutant:
     # "no report found" once exited 0, which reads as a pass to anything checking exit codes.
     empty = tempfile.mkdtemp(prefix="empty-root-")
@@ -511,6 +739,39 @@ def run_tooling():
     finally:
         shutil.rmtree(empty, ignore_errors=True)
 
+    # A verdict holds for the code it judged: a commit to .specs/ keeps it, a commit to code does not.
+    if shipped("validate_verification") and shutil.which("git"):
+        root = scaffold()
+        fdir = os.path.join(root, ".specs", "features", FEATURE)
+        for artifact, edit in judged_capture().items():
+            path = os.path.join(fdir, artifact)
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            write_artifact(path, edit(read_artifact(path)))
+
+        def git(*cmd):
+            return subprocess.run(["git", *cmd], cwd=root, capture_output=True, text=True).stdout.strip()
+
+        def commit(message):
+            git("add", "-A")
+            git("-c", "user.email=s@t", "-c", "user.name=selftest", "commit", "-qm", message)
+            return git("rev-parse", "--short", "HEAD")
+
+        git("init", "-q")
+        judged = commit("feat: the screen")
+        screens = os.path.join(fdir, "screens.md")
+        write_artifact(screens, read_artifact(screens).replace("0a1b2c3", judged))
+        commit("docs: the verdict")
+        _, kept = run("validate_verification", root)
+        write_artifact(os.path.join(root, "app.ts"), "export const late = true\n")
+        commit("fix: a change after the judge")
+        _, stale = run("validate_verification", root)
+        shutil.rmtree(root, ignore_errors=True)
+        if "code changed since" not in kept and "code changed since (app.ts)" in stale:
+            print("  ok      validate_verification.py: a verdict survives a .specs commit and not a code commit")
+        else:
+            ok = False
+            print(f"  BROKEN  validate_verification.py: judged HEAD - kept: {kept.strip()[:200]} | stale: {stale.strip()[:200]}")
+
     # the lessons store has to survive a real round-trip on disk, not only its unit checks
     if not shipped("lessons"):
         return ok
@@ -518,16 +779,17 @@ def run_tooling():
     try:
         steps = [
             (["--root", root, "init"], "Initialized"),
-            (["--root", root, "add", "--feature", FEATURE, "--signal", "surviving_mutant",
+            (["--root", root, "add", "--feature", FEATURE, "--signal", "weak_test",
               "--source", "app/billing/x.rb:31", "--text", "assert the dedup path returns the row"],
              "ADDED"),
             (["--root", root, "status"], "1 total"),
+            (["status", "--root", root], "1 total"),
         ]
         for argv, frag in steps:
             code, out = run_script("lessons.py", *argv)
             if code != 0 or frag.lower() not in out.lower():
                 ok = False
-                print(f"  BROKEN  lessons.py: round-trip step {argv[2]!r} - expected {frag!r}, "
+                print(f"  BROKEN  lessons.py: round-trip step {' '.join(argv)!r} - expected {frag!r}, "
                       f"got exit={code}: {out.strip()}")
                 break
         else:
@@ -540,174 +802,124 @@ def run_tooling():
                 print("  ok      lessons.py: init - add - status round-trip writes both artifacts")
     finally:
         shutil.rmtree(root, ignore_errors=True)
-    return ok
 
-
-PROOFS_TEST = ('import { describe, expect, test } from "bun:test"\n'
-               'describe("billing", () => {\n'
-               '  test("suspends on a failed charge", () => { expect("suspended").toBe("suspended") })\n'
-               '  test("keeps a paid account active", () => { expect("active").toBe("active") })\n'
-               '})\n')
-PROOFS_CHECKS = ("# Billing checks\n\nMutations: 0\nBuild: `bun --version`\n\n## Checks\n\n"
-                 "**C1** - A failed charge suspends (AC 1)\n"
-                 "Proof: `bun test -t \"suspends on a failed charge\" billing.test.ts`\n\n"
-                 "**C2** - A paid account stays active (AC 2)\n"
-                 "Proof: `bun test -t \"keeps a paid account active\" billing.test.ts`\n\n")
-
-
-def run_runner_selection():
-    """Each adapter's reading of a proof and its choice of tests, over canned reports: no runner
-    needs to be installed, and a filter that selects nothing must select nothing."""
-    import runners
-    ok = True
-
-    def expect(desc, cmd, cases, want):
-        nonlocal ok
-        adapter, parsed = runners.parse(cmd)
-        got = adapter.select(cases, parsed) if adapter else None
-        if got == want:
-            print(f"  ok      runners.py: {desc}")
+    # a store written before the signal was renamed reads as the new signal, and its lesson recurs
+    root = tempfile.mkdtemp(prefix="lessons-")
+    try:
+        text = "assert the dedup path returns the row"
+        old = {"schema": 1, "next_id": 2, "lessons": [{
+            "id": "L-001", "key": "surviving_mutant::" + text, "text": text, "signal": "surviving_mutant",
+            "scope": "", "status": "candidate", "features": ["older"], "recurrence": 1, "harmful": 0,
+            "evidence": ["app/billing/x.rb:31"], "created": "2026-10-01", "last_seen": "2099-01-01"}]}
+        os.makedirs(os.path.join(root, ".specs"))
+        write_artifact(os.path.join(root, ".specs", "lessons.json"), json.dumps(old))
+        code, out = run_script("lessons.py", "--root", root, "add", "--feature", FEATURE, "--signal", "weak_test",
+                               "--source", "app/billing/x.rb:31", "--text", text)
+        stored = read_artifact(os.path.join(root, ".specs", "lessons.json"))
+        if code == 0 and "UPDATED L-001" in out and "surviving_mutant" not in stored:
+            print("  ok      lessons.py: a surviving_mutant lesson loads as weak_test and recurs")
         else:
             ok = False
-            print(f"  BROKEN  runners.py: {desc} - expected {want}, got {got} ({adapter and adapter.name})")
-
-    py = [("test_billing", "test_billing test_suspends", "test_suspends", True),
-          ("test_billing.TestAccess", "test_billing.TestAccess test_paid", "test_paid", False)]
-    expect("pytest node id selects one test", "python3 -m pytest test_billing.py::test_suspends", py, [True])
-    expect("pytest class node id", "pytest test_billing.py::TestAccess::test_paid", py, [False])
-    expect("pytest -k with and / not", 'pytest test_billing.py -k "suspends and not paid"', py, [True])
-    expect("pytest -k matching nothing", "pytest test_billing.py -k nosuch", py, [])
-    go = [("example.com/b", "TestSuspends", "TestSuspends", True), ("example.com/b", "TestPaid", "TestPaid", False)]
-    expect("go -run anchored regex", "go test ./... -run '^TestPaid$'", go, [False])
-    js = [("/repo/j/billing.test.js", "billing suspends", "suspends", True),
-          ("/repo/k/other.test.js", "billing suspends", "suspends", True)]
-    expect("jest folder argument keeps to that folder", 'npx jest j -t "suspends"', js, [True])
-    vt = [("v/billing.test.ts", "v/billing.test.ts billing suspends", "billing suspends", True)]
-    expect("vitest -t on describe and test joined", 'npx vitest run v/billing.test.ts -t "billing suspends"', vt, [True])
-    bun = [("src/a.test.ts", "stock map counts", "counts", True)]
-    expect("bun -t matches describe and test", 'bun test src/a.test.ts -t "stock map counts"', bun, [True])
+            print(f"  BROKEN  lessons.py: surviving_mutant migration - exit={code}: {out.strip()}")
+    finally:
+        shutil.rmtree(root, ignore_errors=True)
     return ok
+
+
+# A test runner nothing has to install: prints each argument after the exit code as a line,
+# logs that it ran, and exits with that code. `{esc}` stands for the escape byte of a colour code.
+RUNNER = ('import sys\n'
+          'open("ran.log", "a").write(" ".join(sys.argv[1:]) + "\\n")\n'
+          'for line in sys.argv[2:]:\n'
+          '    print(line.replace("{esc}", "\\x1b"))\n'
+          'sys.exit(int(sys.argv[1]))\n')
+
+
+def proofs_md(runs, proofs, build="none - fixture", head=""):
+    text = f"# Billing checks\n\n{head}Build: {build}\n"
+    text += "".join(f"Run {name}: `{cmd}`\n" for name, cmd in runs.items())
+    text += "\n## Checks\n\n"
+    return text + "".join(f"**C{i}** - claim {i} (AC {i})\nProof: {p}\n\n" for i, p in enumerate(proofs, 1))
+
+
+def result_rows(text):
+    """{first cell: result cell} of proofs.md's table."""
+    rows = {}
+    for line in text.splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if line.startswith("| ") and len(cells) == 3 and cells[0] not in ("Check", "---"):
+            rows[cells[0]] = cells[2]
+    return rows
 
 
 def run_proofs_tooling():
-    """check_proofs.py on a real bun project: one grouped run, each check matched to its tests,
-    and a filter that matches nothing reported as such instead of passing."""
-    import shutil as _sh
-    if _sh.which("bun") is None:
-        print("  skip    check_proofs.py: bun is not installed")
-        return True
+    """check_proofs.py runs the project's own commands, so it is checked with a fake runner: a
+    group runs once, each check reads its line from the group's output, and a line that is not
+    there is never a pass."""
     root = tempfile.mkdtemp(prefix="proofs-")
+    fdir = os.path.join(root, ".specs", "features", FEATURE)
+    os.makedirs(fdir)
+    write_artifact(os.path.join(root, "runner.py"), RUNNER)
+    r = '"' + sys.executable.replace("\\", "/") + '" runner.py'
+    unit = {"unit": f'{r} 0 "PASS billing suspends on a failed charge (3 ms)" "PASS billing keeps a paid account"'}
+    cases = [
+        ("a group runs once and each check reads its line",
+         proofs_md(unit, ["run unit | PASS suspends", "run unit | PASS keeps a paid account"]),
+         0, {"C1": "pass", "C2": "pass"}, 1),
+        ("a line the group never printed is no test ran",
+         proofs_md(unit, ["run unit | PASS renamed test"]), 1, {"C1": "**no test ran**"}, None),
+        ("a failed group: its passing line passes, the missing one fails, the group gets a fail row",
+         proofs_md({"unit": f'{r} 1 "PASS billing suspends" "FAIL billing keeps a paid account"'},
+                   ["run unit | PASS suspends", "run unit | PASS keeps a paid account"]),
+         1, {"C1": "pass", "C2": "**fail**", "Run unit": "**fail** - exit 1"}, None),
+        ("a proof naming a group no Run line defines",
+         proofs_md(unit, ["run unit | PASS suspends", "run e2e | PASS checkout"]),
+         1, {"C2": "**no such run**"}, None),
+        ("a lone proof is judged by its exit code",
+         proofs_md({}, [f"`{r} 0 ok`", f"`{r} 3 boom`"]), 1, {"C1": "pass", "C2": "**fail**"}, None),
+        ("a lone proof two checks name runs once",
+         proofs_md({}, [f"`{r} 0 ok`", f"`{r} 0 ok`"]), 0, {"C1": "pass", "C2": "pass"}, 1),
+        ("a coloured line still matches",
+         proofs_md({"unit": f'{r} 0 "{{esc}}[32mPASS{{esc}}[0m billing suspends"'}, ["run unit | PASS billing suspends"]),
+         0, {"C1": "pass"}, None),
+        ("the expected words must come in order",
+         proofs_md(unit, ["run unit | PASS suspends charge", "run unit | charge suspends PASS"]),
+         1, {"C1": "pass", "C2": "**no test ran**"}, None),
+        ("a POSIX shell proof runs as written, on Windows through Git Bash",
+         proofs_md({}, ["`printf a | tr a b | grep -q b`"]), 0, {"C1": "pass"}, None),
+        ("a failing build command is a fail row",
+         proofs_md(unit, ["run unit | PASS suspends"], build=f'`{r} 2 "error: 2 offenses"`'),
+         1, {"C1": "pass", "Build": "**fail** - error: 2 offenses"}, None),
+        ("an old checks.md with a Mutations line still runs",
+         proofs_md(unit, ["run unit | PASS suspends"], head="Mutations: 3\n"), 0, {"C1": "pass"}, None),
+    ]
     ok = True
     try:
-        fdir = os.path.join(root, ".specs", "features", FEATURE)
-        os.makedirs(fdir)
-        open(os.path.join(root, "billing.test.ts"), "w").write(PROOFS_TEST)
-        unknown = ("# Billing checks\n\nMutations: 0\nBuild: none - fixture\n\n## Checks\n\n"
-                   "**C1** - counted (AC 1)\nProof: `sh -c 'echo \"Ran 2 tests\"'`\n\n"
-                   "**C2** - silent (AC 2)\nProof: `sh -c 'echo ok'`\n\n")
-        for checks, want, frag, desc in [
-            (unknown, 0, "count unknown", "a runner no adapter knows is judged by exit code, with its count when printed"),
-            (unknown.replace("echo ok", "exit 3"), 1, "**fail**", "a runner no adapter knows fails on its exit code"),
-            (PROOFS_CHECKS, 0, "| C2 |", "each check is matched to the test its filter selects"),
-            (PROOFS_CHECKS.replace('"keeps a paid account active" billing', '"no such test" billing'),
-             1, "no test ran", "a filter that matches no test is not a pass"),
-        ]:
-            open(os.path.join(fdir, "checks.md"), "w").write(checks)
+        for desc, checks, want_code, want_rows, want_runs in cases:
+            write_artifact(os.path.join(fdir, "checks.md"), checks)
+            log = os.path.join(root, "ran.log")
+            if os.path.exists(log):
+                os.remove(log)
             code, out = run_script("check_proofs.py", FEATURE, "--root", root)
-            written = open(os.path.join(fdir, "proofs.md")).read() if os.path.exists(os.path.join(fdir, "proofs.md")) else ""
-            if code == want and frag in (out + written):
+            written = read_artifact(os.path.join(fdir, "proofs.md"))
+            rows = result_rows(written)
+            runs = len(read_artifact(log).splitlines())
+            if (code == want_code and all(rows.get(k, "").startswith(v) for k, v in want_rows.items())
+                    and (want_runs is None or runs == want_runs) and "## Output" in written):
                 print(f"  ok      check_proofs.py: {desc}")
             else:
                 ok = False
-                print(f"  BROKEN  check_proofs.py: {desc} - expected exit={want} and {frag!r}, got exit={code}")
+                print(f"  BROKEN  check_proofs.py: {desc} - expected exit={want_code}, rows {want_rows}"
+                      f"{'' if want_runs is None else f', {want_runs} run(s)'}; got exit={code}, {runs} run(s)")
                 print("          " + (out + written).strip().replace("\n", "\n          "))
-    finally:
-        shutil.rmtree(root, ignore_errors=True)
-    return ok
-
-
-APP = 'def status(paid):\n    return "active" if paid else "suspended"\n\n\ndef unused():\n    return 1\n'
-PROOF = 'from app import status\nassert status(False) == "suspended"\n'
-
-
-def run_mutation_tooling():
-    """mutate.py mutates the real tree, so its guarantees are checked on a real git repo.
-
-    The same-size mutation ("suspended" -> "cancelled") is deliberate: written inside the same
-    second it is invisible to a cache keyed on (mtime, size), and Python's bytecode cache is one.
-    A mutate.py that stopped moving the mtime forward would report that mutant as survived.
-    """
-    if not shutil.which("git"):
-        print("  skip    mutate.py: git is not installed")
-        return True
-    ok = True
-    root = tempfile.mkdtemp(prefix="mutation-")
-
-    def sh(*cmd):
-        subprocess.run(cmd, cwd=root, check=True, capture_output=True)
-
-    def report(passed, desc, out=""):
-        nonlocal ok
-        if passed:
-            print(f"  ok      mutate.py: {desc}")
+        code, out = run_script("check_proofs.py", FEATURE, "--root", root, "--mutations", "spec.json")
+        if code == 2:
+            print("  ok      check_proofs.py: --mutations is gone and exits 2")
         else:
             ok = False
-            print(f"  BROKEN  mutate.py: {desc}")
-            if out:
-                print("          " + out.strip().replace("\n", "\n          "))
-
-    def mutation(spec, *extra):
-        path = os.path.join(root, "..", os.path.basename(root) + ".json")
-        with open(path, "w", encoding="utf-8") as f:
-            f.write(spec)
-        return run_script("mutate.py", "--spec", path, "--root", root, *extra)
-
-    def clean():
-        p = subprocess.run(["git", "status", "--porcelain"], cwd=root, capture_output=True, text=True)
-        return p.stdout == ""
-
-    try:
-        for name, body in (("app.py", APP), ("test_app.py", PROOF), (".gitignore", "__pycache__/\n")):
-            with open(os.path.join(root, name), "w", encoding="utf-8") as f:
-                f.write(body)
-        sh("git", "init", "-q")
-        sh("git", "add", ".")
-        sh("git", "-c", "user.email=s@t", "-c", "user.name=selftest", "commit", "-qm", "fixture")
-        py = f'"{sys.executable}" test_app.py'
-
-        code, out = mutation(
-            '[{"file": "app.py", "old": "\\"suspended\\"", "new": "\\"cancelled\\"", "proof": %s},'
-            ' {"file": "app.py", "old": "return 1", "new": "return 2", "proof": %s},'
-            ' {"file": "app.py", "old": "return 1", "new": "return 3", "proof": "exit 1"}]'
-            % (json.dumps(py), json.dumps(py)))
-        report(code == 1 and "| `app.py:2` | yes |" in out and "| `app.py:6` | no |" in out
-               and "| `app.py:6` | blocked |" in out,
-               "kills a same-second same-size mutant, reports a survivor and a blocked proof", out)
-        report(clean(), "the tree is byte-for-byte clean after a run")
-
-        code, out = mutation('[{"file": "app.py", "old": "\\"suspended\\"", "new": "\\"x\\"", "proof": %s}]'
-                          % json.dumps(py))
-        report(code == 0 and "1 killed, 0 survived, 0 blocked" in out, "every mutation killed exits 0", out)
-
-        code, out = mutation('[{"file": "app.py", "old": "return", "new": "pass", "proof": "true"}]')
-        report(code == 2 and "occurs 2 times" in out and clean(),
-               "an ambiguous `old` is refused before anything is mutated", out)
-
-        with open(os.path.join(root, "app.py"), "rb") as f:
-            original = f.read()
-        jpath = os.path.join(root, ".git", "tlc-mutation-journal.json")
-        with open(jpath, "w", encoding="utf-8") as f:
-            json.dump({"app.py": base64.b64encode(original).decode()}, f)
-        with open(os.path.join(root, "app.py"), "w", encoding="utf-8") as f:
-            f.write("mutated by a run that was killed\n")
-        code, out = run_script("mutate.py", "--recover", "--root", root)
-        report(code == 0 and "restored 1 file" in out and clean() and not os.path.exists(jpath),
-               "--recover restores what an interrupted run left behind", out)
+            print(f"  BROKEN  check_proofs.py: --mutations - expected exit=2, got {code}: {out.strip()[:200]}")
     finally:
         shutil.rmtree(root, ignore_errors=True)
-        spec = os.path.join(os.path.dirname(root), os.path.basename(root) + ".json")
-        if os.path.exists(spec):
-            os.remove(spec)
     return ok
 
 
@@ -767,7 +979,7 @@ def main(argv=None):
         for artifact, edit in edits.items():
             path = os.path.join(root, ".specs", "features", FEATURE, artifact)
             os.makedirs(os.path.dirname(path), exist_ok=True)
-            original = open(path, encoding="utf-8", errors="replace").read() if os.path.exists(path) else ""
+            original = read_artifact(path)
             mutated = edit(original)
             if mutated == original:
                 applied = False
@@ -801,7 +1013,7 @@ def main(argv=None):
         for artifact, edit in edits.items():
             path = os.path.join(root, ".specs", "features", FEATURE, artifact)
             os.makedirs(os.path.dirname(path), exist_ok=True)
-            original = open(path, encoding="utf-8", errors="replace").read() if os.path.exists(path) else ""
+            original = read_artifact(path)
             mutated = edit(original)
             if mutated == original:
                 controls_ok = False
@@ -816,10 +1028,10 @@ def main(argv=None):
             print("          " + out.strip().replace("\n", "\n          "))
         shutil.rmtree(root)
 
-    tooling_ok = run_tooling()
-    tooling_ok = ((not shipped("mutate") or run_mutation_tooling())
-                  and (not shipped("runners") or run_runner_selection())
-                  and (not shipped("check_proofs") or run_proofs_tooling()) and tooling_ok)
+    tooling = [run_tooling()]
+    if shipped("check_proofs"):
+        tooling.append(run_proofs_tooling())
+    tooling_ok = all(tooling)
 
     print(f"\nselftest: {killed} killed, {survived} survived, "
           f"controls {'ok' if controls_ok else 'BROKEN'}, "
@@ -829,4 +1041,8 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
+    # Windows writes piped output in the ANSI code page, which cannot encode every character a plan holds.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
     raise SystemExit(main())

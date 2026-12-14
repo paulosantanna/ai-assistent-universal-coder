@@ -1,11 +1,11 @@
 """
 lean_config.py - what a feature's artifacts say the Verifier owes, read the same way by every gate.
 
-Three facts decide it: the `Mutations: N` line in checks.md and verification.md (how many
-mutations are injected, 0 to 5), whether the feature has a screen (the screen comparison), and
-whether plan.md's `## Sources` marks a source binding (the binding-source comparison).
-validate_checks.py and validate_verification.py both act on these, so they live in one place - two
-copies of the same rule drift until one gate demands what the other does not.
+Two facts decide it: whether the feature has a screen (the screen comparison), and whether plan.md's
+`## Sources` marks a source binding (the binding-source comparison). The shape of a `Run` group and
+of a proof that reads one lives here too. validate_checks.py, validate_verification.py and
+check_proofs.py act on these, so they live in one place - two copies of the same rule drift until
+one gate demands what the other does not.
 
 Every function takes lines already stripped of fenced blocks.
 """
@@ -13,15 +13,38 @@ Every function takes lines already stripped of fenced blocks.
 import os
 import re
 
-MAX_MUTATIONS = 5
-
-MUTATIONS_RE = re.compile(r"^\**Mutations\**\s*:\s*\**\s*`?(\d+)`?\**\s*(?:[-–—:]\s*(.*))?$", re.IGNORECASE)
+RUN_RE = re.compile(r"^\**\s*Run\s+([\w-]+)\s*\**\s*:\s*(.+)$", re.IGNORECASE)
+RUN_PROOF_RE = re.compile(r"^run\s+([\w-]+)\s*\|\s*(.*)$", re.IGNORECASE)
 BINDING_RE = re.compile(r"(?<![-\w])binding\b", re.IGNORECASE)
 NOT_BINDING_RE = re.compile(r"\b(non|not)[- ]binding\b", re.IGNORECASE)
 CAPTURE_RE = re.compile(r"`([^`\s]+\.(?:png|jpe?g|webp|gif))`", re.IGNORECASE)
 SCREEN_CRITERION_RE = re.compile(r"\bSHALL\s+(?:NOT\s+)?(?:show|display|render|hide)\b", re.IGNORECASE)
 PROOF_RE = re.compile(r"^\**\s*Proof\s*\**\s*:\s*`?browser\b", re.IGNORECASE)
 CRITERION_RE = re.compile(r"^\s*\d+\.\s+(.*)$")
+APPROVED_RE = re.compile(
+    r"^\**\s*Approved\s*\**\s*:\s*\**\s*\d{4}-\d{2}-\d{2}\b.*\buser\s*:\s*[\"“][^\"”]*\S[^\"”]*[\"”]",
+    re.IGNORECASE)
+APPROVED_FILES = ("spec.md", "tasks.md")
+
+
+def unapproved(fdir):
+    """spec.md and tasks.md each owe `**Approved**: <date> - user: "<their words>"`. The approval is
+    the user's, so it carries their words; the chat that held it does not survive a compaction."""
+    missing = []
+    for name in APPROVED_FILES:
+        path = os.path.join(fdir, name)
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding="utf-8", errors="replace") as f:
+            lines, in_fence = [], False
+            for ln in f.read().splitlines():
+                if ln.strip().startswith("```"):
+                    in_fence = not in_fence
+                elif not in_fence:
+                    lines.append(ln.strip())
+        if not any(APPROVED_RE.match(ln) for ln in lines):
+            missing.append(name)
+    return missing
 
 
 def checks_file(fdir):
@@ -42,13 +65,44 @@ def plan_file(fdir):
     return os.path.join(fdir, "plan.md")
 
 
-def read_mutations(lines):
-    """Return (count, reason) from the first `Mutations:` line, or (None, "") when there is none."""
+REQ_ID_RE = re.compile(r"^\|?\s*`?([A-Z][A-Z0-9]*-\d+)`?\s*\|")
+CRIT_ID_RE = re.compile(r"^[*`\s]*([A-Z][A-Z0-9]*-\d+)\b[*`]*\s*[-:\u2013\u2014]?\s*")
+
+
+def criterion_id(text):
+    """The requirement ID a criterion starts with (`**COUNT-01** WHEN ...`), or None."""
+    m = CRIT_ID_RE.match(text)
+    return m.group(1) if m else None
+
+
+def requirement_ids(spec_lines):
+    """The requirement IDs the spec's criteria start with, in order. A spec written before 4.8 keeps
+    them in a `## Requirement Traceability` table instead; that table is read when present."""
+    out = []
+    for text in plan_criteria(spec_lines):
+        rid = criterion_id(text)
+        if rid and rid not in out:
+            out.append(rid)
+    for s in _section(spec_lines, "Requirement Traceability"):
+        m = REQ_ID_RE.match(s)
+        if m and m.group(1) not in out:
+            out.append(m.group(1))
+    return out
+
+
+def names_id(text, rid):
+    """True when `text` names the requirement `rid` - COUNT-1 is not COUNT-10."""
+    return re.search(r"(?<![\w-])" + re.escape(rid) + r"(?!\d)", text) is not None
+
+
+def read_runs(lines):
+    """{name: command} for every `Run <name>: <command>` line."""
+    runs = {}
     for ln in lines:
-        m = MUTATIONS_RE.match(ln.strip())
+        m = RUN_RE.match(ln.strip())
         if m:
-            return int(m.group(1)), (m.group(2) or "").strip()
-    return None, ""
+            runs[m.group(1)] = m.group(2).strip().strip("`").strip()
+    return runs
 
 
 def _section(lines, name):

@@ -17,6 +17,7 @@ O parser YAML6.0.3 usa hashes oficiais do PyPI, sem dependências transitivas. O
 ## Regras e cobertura
 
 - Guia e validadores oficiais TLC observados no commit fixado em `tlc-upstream.json`; a implementação Python do skill-architect foi comparada com a fonte atual. O limite local de100 linhas físicas é mais estrito que as500 linhas sugeridas pelo TLC.
+- `skill-validator` 2.1.0 estima o TrustScore de um pacote. Ele não bloqueia a esteira: o bloqueio estrutural continua nos gates locais. `tlc_catalog_coverage` falha se uma skill do snapshot TLC não estiver no catálogo por id ou alias.
 - Entradas canônicas seguem `00_skills/(categoria)/slug/SKILL.md`; descrição com resultado, gatilhos e exclusões, licença/autor/versão/dono, procedimento e erros. Links operativos são conferidos recursivamente. Snapshots TLC mantêm origem e recursos completos.
 - Catálogo, categorias, aliases, `.agents/skills` e `skills.registry.yaml` devem concordar. Uma skill publicada fora do catálogo, descoberta ausente ou categoria incorreta falha.
 - `skills-baseline.json` é o baseline estrutural dos pacotes anteriores. Mudança no conteúdo completo de um pacote ou uma skill nova exige `reviews/<id>.json` com hash,3 gatilhos concretos e3 limites. Avaliação estática de wording não é acurácia de roteamento nem avaliação funcional em produção.

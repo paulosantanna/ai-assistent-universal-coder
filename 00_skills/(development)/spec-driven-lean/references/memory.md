@@ -1,8 +1,7 @@
 # Memory
 
-Two things outlive a session under `.specs/`: decisions that constrain future features, and
-lessons distilled from real verification failures. Where a feature stopped is in its `checks.md`
-`## Handoff` and in git.
+Decisions that constrain future features outlive a session in `.specs/STATE.md`. Where a feature
+stopped is in its `plan.md` lines and in git.
 
 ## `.specs/STATE.md`
 
@@ -23,70 +22,26 @@ keeps ADRs or a decision log, append there instead and do not start a second one
 A decision belongs here when a future feature has to conform to it: a convention, a pattern, a
 constraint. Write it when the choice is made. An answer that departs from a binding source is one
 too: the Decision says what the product shows instead, the Rationale quotes the question and the
-option chosen, and the plan's `## Differences from the source` rows cite the id. A `Landing` door that reaches past the feature gets a
-row in each place: the shape in `Landing`, the constraint here.
+option chosen, and the plan's `## Differences from the source` rows cite the id. A `Landing` door
+that reaches past the feature gets a row in each place: the shape in `Landing`, the constraint here.
 
 Every `active` `AD-NNN` constrains the work. Conform, or append an entry that supersedes it (set the
 old row's status to `superseded by AD-NNN`) and say why.
 
-## Resuming work
+## Resuming work - a new session, or after a compaction
 
-Read `.specs/STATE.md` and the feature's `checks.md`, its completion marks and `## Handoff`, then
-reconcile them against git: the commits are fact; a note written before a crash is intent. Propose
-the next step before writing code.
+A compaction is a resume: the summary keeps the task and drops the rules. Re-read `SKILL.md` and the
+reference for the phase the files show, then `.specs/STATE.md` and the feature's `plan.md`, and
+reconcile them against git: the commits are fact; a note written before a crash is intent. After a
+compaction in the middle of a run, continue when the files and git agree, and stop only on a
+conflict. In a new session, propose the next step before writing code.
 
-## Lessons
+Where the files put you - the first row that holds:
 
-You supply the judgement - read the failure, phrase the lesson, cite its grounding - and
-`scripts/lessons.py` does the bookkeeping: IDs, recurrence across distinct features,
-candidate→confirmed promotion, pruning, demotion, rendering.
-
-| File | Owner |
+| The files show | Next |
 | --- | --- |
-| `.specs/lessons.json` | the script - do not hand-edit |
-| `.specs/LESSONS.md` | the script - read it, do not write it |
-
-`confirmed` lessons are the playbook. `candidate` ones need a second distinct feature. `quarantined`
-ones failed when applied and are ignored.
-
-### Write - after the gate passes
-
-For each finding in `verification.md`, record one lesson:
-
-| Finding | `--signal` |
-| --- | --- |
-| A mutation the tests did not kill | `surviving_mutant` |
-| An assertion looser than its criterion, or a rule proven on too few cases | `spec_precision_gap` |
-| An example of the Verifier's own that broke a rule | `ac_gap` |
-| A check or criterion that contradicts a binding capture | `spec_deviation` |
-
-```bash
-python3 <skill-dir>/scripts/lessons.py add \
-  --feature "<feature folder>" \
-  --signal  "surviving_mutant" \
-  --source  "<file:line or check id from the finding>" \
-  --text    "<one general, actionable sentence>" \
-  --scope   "<optional: billing, routes, repo-layer>"
-```
-
-`--source` is required; a lesson with no grounding is an opinion. Deduplication is exact after
-normalization, so write the general rule in canonical, terse words: "Assert the exact persisted
-status value, not just that a status field exists", not "the test on line 88 was too weak". One
-lesson per finding. Lessons about this codebase only, never about how to run the skill. If the
-report had findings and you recorded nothing, say so in chat.
-
-### Read - at Plan and before writing checks
-
-```bash
-python3 <skill-dir>/scripts/lessons.py --root <project> list --status confirmed
-python3 <skill-dir>/scripts/lessons.py --root <project> list --status confirmed --scope billing
-python3 <skill-dir>/scripts/lessons.py --root <project> list --status confirmed --query idempotency
-```
-
-Load `confirmed` only, filtered to the area this feature touches.
-
-### Demotion and turning it off
-
-A confirmed lesson loaded for this feature whose failure recurred anyway: `lessons.py penalize --id
-L-NNN`. Two penalties quarantine it. To disable the layer for a project, delete `.specs/lessons.json`
-and `.specs/LESSONS.md`.
+| `plan.md` whose `**Approved**:` line holds no date and quote yet | the plan: open questions are still the user's - present it and stop |
+| `**Review:**` not yet `sent at <hash>` | Build: the first slice no commit message names yet; the uncommitted changes in the tree belong to it - read them before building on them |
+| `**Review:** sent at <hash>` and no `review.md` | wait for the reviewer; send it again only when it cannot return - a new session - and say so on the line |
+| `review.md` and no `**Fix pass:** done` line | the fix pass |
+| `**Fix pass:** done` | the report |

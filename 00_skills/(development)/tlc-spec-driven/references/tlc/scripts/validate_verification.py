@@ -8,17 +8,22 @@ pass/fail run as the closing step. It reads the artifacts, never the target code
 
 What it checks:
   ERROR  - no verification.md, or no proofs.md (run check_proofs.py)
-  ERROR  - proofs.md written at another commit than HEAD, or over uncommitted changes
+  ERROR  - proofs.md written at a commit with code changed since (only .specs/ may change after it), or over uncommitted changes
   ERROR  - a check in checks.md with no row in proofs.md, or a row that is not `pass`
   ERROR  - checks.md names `Build:` commands and proofs.md has no Build row, or one that failed
-  ERROR  - fewer mutation rows in proofs.md than checks.md's `Mutations:`, or one not killed
-  ERROR  - no `## Findings` section in verification.md, or a finding with no commit in `Closed`
+  ERROR  - no `## Findings` section in verification.md, or a finding whose `Closed` names neither the fix
+           commit nor the user's decision quoted (`user: "<their words>"`)
   ERROR  - pictures owed (a criterion cites a capture, or a check is proven in the browser) and no
-           screens.md, a row in it that does not read `matches`, a cited capture with no
+           screens.md, a row in it that does not read `matches` and carries no `user: "<their words>"`
+           accepting what differs, a cited capture with no
            `<capture>.running.png`, or a picture at another size than its capture (1x, 2x, 3x pass)
   ERROR  - a browser proof that names no `.running.png`, or one that is not on disk
   ERROR  - a `walk` proof and no `**Walked:**` line in the Handoff
+  ERROR  - screens.md with no `**Round**:` line, or a round past 2
+  ERROR  - spec.md or tasks.md with no `**Approved**: <date> - user: "<their words>"` line
   WARN   - the report says self-verified (author == verifier: a degraded gate)
+  WARN   - verification.md's git history names its `**Proofs**` at more than one commit: a second
+           Verifier ran (there is one per feature; a fix is proven by check_proofs.py)
 
 Usage:
   python3 <skill-dir>/scripts/validate_verification.py [feature] [--root DIR] [--strict]
@@ -34,7 +39,7 @@ import re
 import subprocess
 import sys
 
-from lean_config import _section, checks_file, plan_file, plan_marks_binding, plan_owes_pictures, read_mutations
+from lean_config import _section, checks_file, plan_file, plan_owes_pictures, requirement_ids, unapproved
 
 PROOF_RE = re.compile(r"^\**\s*Proof\s*\**\s*:\s*(.+)$", re.IGNORECASE)
 RUNNING_SUFFIX = ".running.png"
@@ -43,6 +48,9 @@ WALK_PROOF_RE = re.compile(r"^`?walk\b", re.IGNORECASE)
 WALKED_RE = re.compile(r"^\s*[-*]?\s*\**walked\**\s*:", re.IGNORECASE)
 SHOT_RE = re.compile(r"[\w./-]+\.running\.png")
 CAPTURE_RE = re.compile(r"`([^`\s]+\.(?:png|jpe?g|webp|gif))`", re.IGNORECASE)
+ROUND_RE = re.compile(r"^\**\s*Round\s*\**\s*:\s*\**\s*(\d+)", re.IGNORECASE)
+MAX_ROUNDS = 2
+USER_QUOTE_RE = re.compile(r'user\s*:\s*["\u201c][^"\u201d]{2,}["\u201d]', re.IGNORECASE)
 
 
 def _feature_dirs(root):
@@ -197,14 +205,24 @@ def _screens_verdicts(fdir, name):
             f"(verify-screens.md)"
         ]
     errors = []
+    rounds = [int(m.group(1)) for m in (ROUND_RE.match(ln.strip()) for ln in strip_fences(_read(path))) if m]
+    if not rounds:
+        errors.append(
+            f"{name}: screens.md has no `**Round**:` line - the screens sub-agent writes 1, and 2 on the "
+            f"second and last round, so a resumed run knows which round it is in")
+    elif rounds[0] > MAX_ROUNDS:
+        errors.append(
+            f"{name}: screens.md reads `**Round**: {rounds[0]}` - there is no third round; what still "
+            f"differs after round 2 goes to the user")
     for header, rows in tables:
         verdict_col = column(header, "verdict")
         for r in rows:
-            if verdict_col < len(r) and not r[verdict_col].lower().startswith("match"):
+            if verdict_col < len(r) and not r[verdict_col].lower().startswith("match") \
+                    and not any(USER_QUOTE_RE.search(c) for c in r):
                 errors.append(
                     f"{name}: PASS but the screen '{r[0][:40]}' reads '{r[verdict_col][:40]}' in screens.md - "
                     f"a missing control, another arrangement, wrong copy or an element drawn differently "
-                    f"fails like a red proof"
+                    f'fails like a red proof, unless the row quotes the user accepting it (`user: "<their words>"`)'
                 )
     return errors
 
@@ -254,15 +272,69 @@ SHA_RE = re.compile(r"\b[0-9a-f]{7,40}\b")
 
 def _git_head(root):
     try:
-        p = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=root, capture_output=True, text=True)
+        p = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=root, capture_output=True, encoding="utf-8", errors="replace")
     except OSError:
         return None
     return p.stdout.strip() if p.returncode == 0 else None
 
 
+def _changed_since(root, sha):
+    """Paths changed from `sha` to HEAD, relative to the project root, which may sit below the repo's
+    top. A path outside the project gets a `../` so it never reads as `.specs/`. None when `sha` is not
+    an ancestor of HEAD: a proof written on another branch proves nothing here."""
+    def git(*args):
+        try:
+            return subprocess.run(["git", "-c", "core.quotePath=false", *args], cwd=root, capture_output=True,
+                                  encoding="utf-8", errors="replace")
+        except OSError:
+            return None
+    ancestor = git("merge-base", "--is-ancestor", sha, "HEAD")
+    p = git("diff", "--name-only", sha, "HEAD")
+    if not ancestor or ancestor.returncode != 0 or not p or p.returncode != 0:
+        return None
+    top = git("rev-parse", "--show-prefix")
+    prefix = top.stdout.strip() if top and top.returncode == 0 else ""
+    return [x[len(prefix):] if x.startswith(prefix) else "../" + x
+            for x in p.stdout.splitlines() if x.strip()]
+
+
+def _proofs_stale(root, fdir, sha):
+    """Why proofs written at `sha` no longer hold at HEAD, or None. Commits after them that touch only
+    .specs/ (the report, a closed finding) change no code the proofs ran on, so they owe no rerun.
+    spec.md and tasks.md do: they hold the requirements and the commands the proofs ran."""
+    owed = {os.path.relpath(f, root).replace(os.sep, "/") for f in (plan_file(fdir), checks_file(fdir))}
+    changed = _changed_since(root, sha)
+    if changed is None:
+        return ", which is not an ancestor of HEAD"
+    rerun = [c for c in changed if not c.startswith(".specs/") or c in owed]
+    return f" and {', '.join(rerun[:3])} changed since" if rerun else None
+
+
+PROOFS_AT_RE = re.compile(r"^\**\s*Proofs\s*\**\s*:.*?\bat\s+`?([0-9a-f]{4,40})", re.IGNORECASE | re.MULTILINE)
+
+
+def _verifiers_run(root, fdir):
+    """The commits each committed version of verification.md says its Verifier judged, oldest first.
+    The `**Proofs**` line is the Verifier's: a new value means another Verifier wrote the report."""
+    # git reads `<commit>:<path>` with forward slashes only; relpath gives backslashes on Windows.
+    rel = os.path.relpath(os.path.join(fdir, "verification.md"), root).replace(os.sep, "/")
+    try:
+        p = subprocess.run(["git", "log", "--reverse", "--format=%H", "--", rel], cwd=root,
+                           capture_output=True, encoding="utf-8", errors="replace")
+    except OSError:
+        return []
+    seen = []
+    for c in p.stdout.split():
+        q = subprocess.run(["git", "show", f"{c}:{rel}"], cwd=root, capture_output=True, encoding="utf-8", errors="replace")
+        m = PROOFS_AT_RE.search(q.stdout) if q.returncode == 0 else None
+        if m and not any(m.group(1).startswith(x) or x.startswith(m.group(1)) for x in seen):
+            seen.append(m.group(1))
+    return seen
+
+
 def _check_with_proofs(fdir, name, lines, checks_lines):
-    """The report format where check_proofs.py ran the proofs and the mutations: proofs.md holds
-    the evidence, verification.md the Verifier's findings, each closed by a commit."""
+    """The report format where check_proofs.py ran the proofs: proofs.md holds the evidence,
+    verification.md the Verifier's judgement of each check and its findings, each closed by a commit."""
     errors, warnings = [], []
     root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(fdir))))
     plines = strip_fences(_read(os.path.join(fdir, "proofs.md")))
@@ -273,39 +345,36 @@ def _check_with_proofs(fdir, name, lines, checks_lines):
     if not m:
         errors.append(f"{name}: proofs.md names no `**HEAD**` - run check_proofs.py again")
     elif head and not (head.startswith(m.group(1)) or m.group(1).startswith(head)):
-        errors.append(f"{name}: proofs.md was written at {m.group(1)} and HEAD is {head} - run check_proofs.py again")
+        why = _proofs_stale(root, fdir, m.group(1))
+        if why:
+            errors.append(f"{name}: proofs.md was written at {m.group(1)}{why} - run check_proofs.py again")
 
     tree = re.search(r"\*\*Tree\*\*\s*:\s*(\S+)", pbody)
     if tree and tree.group(1).lower().startswith("dirty"):
         errors.append(f"{name}: proofs.md ran on uncommitted changes - commit them and run check_proofs.py again")
 
     ids = {mm.group(1) for mm in (CHECK_ID_RE.match(ln.strip()) for ln in checks_lines) if mm}
-    seen, killed_rows = set(), []
+    seen = set()
     for header, rows in find_tables(plines):
-        result, check, killed = column(header, "result"), column(header, "check"), column(header, "killed")
+        result, check = column(header, "result"), column(header, "check")
         if result is not None and check is not None:
             for r in rows:
                 if check < len(r):
                     seen.add(r[check])
                 if result < len(r) and not r[result].lower().startswith("pass"):
                     errors.append(f"{name}: proofs.md - {r[check]} reads '{r[result][:40]}'")
-        if killed is not None:
-            killed_rows += [r for r in rows if killed < len(r)]
-            for r in rows:
-                if killed < len(r) and not r[killed].lower().startswith("yes"):
-                    errors.append(f"{name}: proofs.md - mutation '{r[0][:50]}' reads '{r[killed]}'")
     for cid in sorted(ids - seen, key=lambda c: int(c[1:])):
         errors.append(f"{name}: proofs.md has no row for {cid} - run check_proofs.py again")
+    spec = plan_file(fdir)
+    if os.path.exists(spec):
+        for rid in requirement_ids(strip_fences(_read(spec))):
+            if rid not in seen:
+                errors.append(f"{name}: proofs.md has no row for requirement {rid} - run check_proofs.py again")
     build = next((ln.strip() for ln in checks_lines if re.match(r"^\**\s*Build\s*\**\s*:", ln.strip(), re.IGNORECASE)), "")
     if build and "none" not in build.lower()[:15] and "Build" not in seen:
         errors.append(f"{name}: checks.md names `Build:` commands and proofs.md has no Build row - run check_proofs.py again")
 
-    owed, _ = read_mutations(checks_lines)
-    if owed and len(killed_rows) < owed:
-        errors.append(
-            f"{name}: `Mutations: {owed}` owes {owed} mutation rows and proofs.md has {len(killed_rows)} - run "
-            f"check_proofs.py --mutations with the Verifier's spec"
-        )
+    # The Verifier probes behavior and does not judge each check's test: no `## Checks` table is owed.
 
     findings = _section(lines, "Findings")
     if not findings:
@@ -313,8 +382,9 @@ def _check_with_proofs(fdir, name, lines, checks_lines):
     for header, rows in find_tables(findings):
         closed = column(header, "closed")
         for r in rows:
-            if closed is None or closed >= len(r) or not SHA_RE.search(r[closed]):
-                errors.append(f"{name}: finding '{r[0][:50]}' is not closed - fix it and write the commit in `Closed`")
+            if closed is None or closed >= len(r) or not (SHA_RE.search(r[closed]) or USER_QUOTE_RE.search(r[closed])):
+                errors.append(f"{name}: finding '{r[0][:50]}' is not closed - fix it and write the commit in `Closed`, "
+                              f'or write the user\'s decision on it as `user: "<their words>"`')
     return errors, warnings
 
 
@@ -334,6 +404,13 @@ def _check_feature(fdir, name):
     cpath = checks_file(fdir)
     checks_lines = strip_fences(_read(cpath)) if os.path.exists(cpath) else []
     errors, warnings = _check_with_proofs(fdir, name, lines, checks_lines)
+    root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(fdir))))
+    judged = _verifiers_run(root, fdir)
+    if len(judged) > 1:
+        warnings.append(
+            f"{name}: verification.md was written by {len(judged)} Verifiers (proofs at {', '.join(judged)}) - "
+            f"there is one Verifier per feature; a fix, the user's decision on a finding included, is proven "
+            f"by check_proofs.py, and what still fails goes to the user")
     if "self-verified" in "\n".join(lines).lower():
         warnings.append(f"{name}: verification.md says self-verified - author == verifier, a degraded gate")
     plan = _plan_lines(fdir)
@@ -341,6 +418,10 @@ def _check_feature(fdir, name):
         errors += _screens_verdicts(fdir, name)
         errors += _screen_evidence(fdir, plan, name)
     errors += _walk_logged(checks_lines, name)
+    for doc in unapproved(fdir):
+        errors.append(
+            f"{name}: {doc} has no `**Approved**: <YYYY-MM-DD> - user: \"<their words>\"` line - the spec and "
+            f"the tasks are approved by the user, in their words, before Execute")
     return errors, warnings
 
 
@@ -351,7 +432,7 @@ def _appears_complete(fdir):
     if not os.path.exists(checks):
         return False
     body = _read(checks)
-    if not re.search(r"^\**\s*C\d+\s*\**\s*[-–—:]", body, re.MULTILINE):
+    if not re.search(r"^\**\s*C\d+\s*\**\s*[-–—:]|^#{2,4}\s+S\d+\s*:|^\s*-\s*\[[ xX]\]\s*\**S\d+", body, re.MULTILINE):
         return False
     if re.search(r"^\s*-\s*\[\s\]", body, re.MULTILINE):
         return False

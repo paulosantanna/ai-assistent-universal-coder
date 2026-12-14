@@ -1,0 +1,25 @@
+{
+  "skill": "si-agent-graphs",
+  "package_hash": "18c5f2084bd707b6345170059d87131f7447f71a38ce71fc376af9ca0e3fb7aa",
+  "positive_triggers": [
+    "agent graphs",
+    "LangGraph",
+    "LangChain"
+  ],
+  "negative_scope": [
+    "outside the stated scope",
+    "missing authorization",
+    "missing evidence"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-12",
+    "path": "00_skills/(development)/si-agent-graphs"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy"
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

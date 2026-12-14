@@ -1,6 +1,6 @@
 {
   "skill": "git-appsec-quality",
-  "package_hash": "8fcdcfb291e1098362cb8018da6d88c1af078d3e7c726134c99918ce8a5a8dc3",
+  "package_hash": "a1e9a7176e8044defe9c8d06fa4c9634704ed723d84fa5c9376f860c63c5357d",
   "positive_triggers": [
     "Review Git and application",
     "Use for repo security quality",

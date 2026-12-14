@@ -1,10 +1,10 @@
 {
   "skill": "spec-driven-lean",
-  "package_hash": "abfdcce13996738e1c8f58ec1b98a2b838da5a900fb8c6186da5112fe0cf8473",
+  "package_hash": "75b9a92edf40f3082649750669350f52c8a70217089cfbddbc2a0c21d62cd0e8",
   "positive_triggers": [
     "plan feature",
-    "write the checks",
-    "build this plan"
+    "build this plan",
+    "spec-driven-lean"
   ],
   "negative_scope": [
     "standalone architecture document",
@@ -13,7 +13,7 @@
   ],
   "source": {
     "repository": "tech-leads-club/agent-skills",
-    "commit": "2fca1d19753fa8ec2a3449371b97e4830544461a",
+    "commit": "790fa0e270b08398d381de1d759c1883d7daf810",
     "version": "2.0.0",
     "path": "packages/skills-catalog/skills/(development)/tlc-spec-lean"
   },

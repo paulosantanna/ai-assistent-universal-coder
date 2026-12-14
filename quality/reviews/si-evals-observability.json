@@ -1,0 +1,25 @@
+{
+  "skill": "si-evals-observability",
+  "package_hash": "3b8aece2425abb79993c9751466a5cfb8e0a4e72ba0bc4df6b0813d031100330",
+  "positive_triggers": [
+    "AI evals",
+    "RAGAS",
+    "Langfuse"
+  ],
+  "negative_scope": [
+    "outside the stated scope",
+    "missing authorization",
+    "missing evidence"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-12",
+    "path": "00_skills/(development)/si-evals-observability"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy"
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

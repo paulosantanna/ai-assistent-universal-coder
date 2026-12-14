@@ -3,8 +3,8 @@ name: tlc-plan
 description: "Turn a decided PRD or design doc into tasks with observable criteria. Use for task cutting. Do NOT use for discovery or implementation."
 license: CC-BY-4.0
 metadata:
-  author: Tech Leads Club
-  version: 1.0.0
+  author: "Tech Leads Club - github.com/tech-leads-club"
+  version: 1.1.1
   owner_agent: codenavi-agent
 ---
 

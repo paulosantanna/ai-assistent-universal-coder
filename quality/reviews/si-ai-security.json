@@ -1,0 +1,25 @@
+{
+  "skill": "si-ai-security",
+  "package_hash": "9125f06f8e95db44d735cf16ca18986db7c236e2f9984f6ee0fada4f57f87d56",
+  "positive_triggers": [
+    "safeguards",
+    "totalSecurity_v1",
+    "refusal boundaries"
+  ],
+  "negative_scope": [
+    "outside the stated scope",
+    "missing authorization",
+    "missing evidence"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-12",
+    "path": "00_skills/(development)/si-ai-security"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy"
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

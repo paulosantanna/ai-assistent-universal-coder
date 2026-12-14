@@ -1,6 +1,6 @@
 {
   "skill": "tlc-spec-driven",
-  "package_hash": "f0e78d261b68c7d422fac61978ef7b8c9c4dabc7bdafc516c2e7dde6b15a0638",
+  "package_hash": "c3bad87082f2ae2844fa32619967b216509cbe566dd673a657f493e0f012ed74",
   "positive_triggers": [
     "specify feature",
     "implement",
@@ -13,7 +13,7 @@
   ],
   "source": {
     "repository": "tech-leads-club/agent-skills",
-    "commit": "ef2672d67adebb1fc95af83e25fcba4d8cce02a7",
+    "commit": "790fa0e270b08398d381de1d759c1883d7daf810",
     "version": "4.0.0",
     "path": "packages/skills-catalog/skills/(development)/tlc-spec-driven"
   },

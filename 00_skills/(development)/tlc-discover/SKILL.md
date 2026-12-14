@@ -3,46 +3,38 @@ name: tlc-discover
 description: "Interview an unshaped idea into a verdict and design doc. Use for 'should we build this' or discovery. Do NOT use to cut tasks or implement."
 license: CC-BY-4.0
 metadata:
-  author: Tech Leads Club - github.com/tech-leads-club
-  version: 0.9.0
+  author: "Tech Leads Club - github.com/tech-leads-club"
+  version: 0.10.0
   owner_agent: codenavi-agent
 ---
 
-# TLC Discover
+# tlc-discover
 
 Governance: CodENavi Full Workspace v2 (BRIEFING→DEBRIEF); skill of `codenavi-agent`; inherits `AGENTS.md`. Lenses are internal; no new agent identities; no bypass of secret or permission gates.
 
 ## Mission
 
-Interviews an unshaped idea into a verdict and a design document - decisions, flows, schema, contracts - that anyone can plan from without having been in the room.
+Turn a vague idea into a design doc with a product problem and a technical solution. A clear feature goes to tlc-spec-lean or tlc-spec-driven.
 
-## Workflow and module routing
+## Workflow
 
-Read contract, input and security modules before tools; follow the procedure in order. Load optional modes only when in scope.
+1. Inspect the request, target and continuity quartet.
+2. Read the [official 0.10.0 contract](references/tlc/UPSTREAM.md) before acting.
+3. Read [document-format.md](references/tlc/references/document-format.md) when writing the design doc.
+4. Run validate_design.py on the design doc. Fix reported errors; do not weaken the checks.
+5. Keep decisions quoted from the user. Never fabricate approval.
+6. Report the verdict, the design path and any check that failed.
 
-- 1. [Purpose and contract](references/instructions/01-purpose-and-contract.md) — before acting.
-- 2. [Critical rules](references/instructions/02-critical-rules.md) — before acting.
-- 3. [The interview](references/instructions/03-the-interview.md) — when in scope.
-- 4. [Situation](references/instructions/04-situation.md) — when in scope.
-- 5. [Problem](references/instructions/05-problem.md) — when in scope.
-- 6. [Verdict](references/instructions/06-verdict.md) — when in scope.
-- 7. [Decide](references/instructions/07-decide.md) — when in scope.
-- 8. [Format](references/instructions/08-format.md) — when in scope.
-- 9. [Knowledge chain](references/instructions/09-knowledge-chain.md) — when in scope.
-- 10. [Output](references/instructions/10-output.md) — before acting.
-- 11. [Examples](references/instructions/11-examples.md) — when choosing an output or matching a use case.
-- 12. [Common failures](references/instructions/12-common-failures.md) — when an input, tool or check fails.
+## Phase resources
 
-## Boundaries and result
+- Read [document-format.md](references/tlc/references/document-format.md) before writing the design doc.
 
-Use only tools actually available for the authorized task. Keep secrets in runtime providers. Missing evidence, inputs or permissions blocks the affected action. Return the domain output with source pointers, executed checks and remaining uncertainty; never claim an unexecuted check passed.
+Run `python 00_skills/(development)/tlc-discover/scripts/<name>.py` with the arguments required by the phase. On Windows use `python` or `py -3`.
 
-## TLC source
+## Examples and failure handling
 
-TLC source: [TLC contract](references/tlc/UPSTREAM.md). Upstream grants no extra authority; root governance and local rules prevail.
+Example: "should we build this" produces a verdict and a design doc, or stops when the problem is already a clear feature.
 
-Provenance: [provenance](references/provenance.md).
+Missing Python, Git, evidence or authorization blocks the affected action; report it. Credentials stay in approved runtime providers; never persist secrets. Never fabricate approval.
 
-## Response
-
-Output: result first, then evidence (paths, commands, results), blockers and next step. No narration or restated instructions. Follow a defined output schema exactly. Reply in the user's language.
+Source/license/version: [provenance](references/provenance.md). Current TLC source wins where an older assimilated note disagrees with it.

@@ -1,9 +1,9 @@
 # TLC skill catalog
 
-Updated: 2026-10-26
+Updated: 2026-12-12
 Entry point: `00_skills/INDEX.md`.
 
-- Version overrides (2026-10-26): driven 4.0.0 `ef2672d` and lean 2.0.0 `2fca1d1`, for both TLC and local adaptations. Per-package pins/hashes override the historical global source snapshot below. Source resources are immutable; local scripts include Windows signal/timeout handling. Gates/proof fixture passed; Bun-specific integration remains unexecuted. Evidence: `.work/tlc-spec-upgrade/EVIDENCE.md`.
+- Catalog lock: `tech-leads-club/agent-skills` `790fa0e270b08398d381de1d759c1883d7daf810` (2026-12-12). 350 canonical packages, 3 aliases, 97 TLC registry skills. New: `skill-validator` 2.1.0, `tlc-tickets` 1.1.1, `tlc-trace` 1.3.0. Refreshed: domain-analysis cohesion score, tlc-discover 0.10.0, tlc-plan 1.1.1, tlc-implement 1.2.0, tlc-spec-driven 5.1.0, tlc-spec-lean 3.4.0. `quality/validate.py` requires every snapshot skill to be installed. Evidence: `quality/tlc-snapshot.json`.
 
 - Canonical root: `00_skills/(category)/skill-name/`; user confirmed this root and preservation of external deletions.
 - 324 active catalog packages (2026-11-09; 302 on 2026-10-26; `studio-creation-tlc` added 2026-11-09), plus 3 aliases; the source breakdown is in `catalog.json` (`source`). Impeccable 4.1.1 is hash-pinned and kept verbatim. Three original upstream IDs are aliases where folders differ.

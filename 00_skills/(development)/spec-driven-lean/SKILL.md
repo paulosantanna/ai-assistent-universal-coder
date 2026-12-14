@@ -1,10 +1,10 @@
 ---
 name: spec-driven-lean
-description: "Tech Lead Club spec-lean 2.0.0: freeze observable obligations in plan and proof-backed checks, then build and verify mutations and screens. Use for \"spec-driven-lean\", \"plan feature\", \"write the checks\", \"build this plan\", \"verify work\". Do NOT use for standalone design documents, architecture decomposition or work with an existing task list."
+description: "Tech Lead Club spec-lean 3.4.0: one reviewed plan, a slice-by-slice build, then one review and a fix pass. Use for \"spec-driven-lean\", \"plan feature\", \"build this plan\". Do NOT use for standalone design documents, architecture decomposition, or work that already has a task list."
 license: CC-BY-4.0
 metadata:
   author: "AEOS; adapted from Tech Leads Club - github.com/tech-leads-club"
-  version: 2.0.0
+  version: 3.4.0
   owner_agent: codenavi-agent
 ---
 
@@ -14,42 +14,32 @@ Governance: CodENavi Full Workspace v2 (BRIEFING→DEBRIEF); skill of `codenavi-
 
 ## Mission
 
-Plan → Checks → Build → Verify. Freeze obligations and coverage rather than a task catalogue; run proofs at HEAD and verify mutations and screens before completion.
+Freeze what must be true in one plan, build one vertical slice at a time, then run one review and one fix pass.
 
 ## Workflow
 
-1. Inspect the user request, target code and continuity quartet; define observable success and size the feature.
-2. Read the [official 2.0.0 contract](../tlc-spec-lean/references/tlc/UPSTREAM.md) before acting. Read each phase reference completely when that phase applies.
-3. Resolve references and scripts using the paths below; `.specs/` belongs to the target project. Pass `--root` when cwd differs. Do not use workspace-root `scripts/` by accident.
-4. Preserve product decisions and binding captures. Record real approvals and answers in feature artifacts; never fabricate approval or ask again for authorization already given in the session.
-5. Derive tests from requirements/checks. Run gates and fix failures; never weaken checks to obtain a pass. validate_plan.py → validate_checks.py → check_commit.py → check_proofs.py → validate_verification.py. Run selftest.py after validator/template changes.
-6. Keep author, verifier and screen review as sequential internal lenses of codenavi-agent. No additional agent identities or delegation are permitted. This is self-verification: use the source fallback in a fresh session and label it `self-verified`; never claim independent review.
-7. Commit only within existing session authorization and local policy. Remote publication, deploy and production data changes require explicit authorization for that action.
-8. Report artifacts, executed gates, proof HEAD and unresolved findings; update continuity with durable evidence. A failing gate blocks completion.
+1. Inspect the request, target and continuity quartet; define observable success.
+2. Read the [official 3.4.0 contract](../tlc-spec-lean/references/tlc/UPSTREAM.md) before acting. Read each phase reference completely when that phase applies.
+3. Use local `scripts/` for validate_plan.py, check_commit.py and selftest.py.
+4. Ask product decisions before presenting the plan. Record the approval in the user's words. Never fabricate approval.
+5. Build slice by slice and commit each slice before the next. Do not invent criteria that the plan does not state.
+6. Keep the plan break and the final review as sequential internal lenses of codenavi-agent. Label the result `self-verified`. Never create another agent identity.
+7. A local commit needs existing session authorization. Push, deploy and production data changes need explicit authorization for that action.
+8. Report the plan, commits, review findings and any gate that failed. A failing gate blocks completion.
 
 ## Phase resources
 
 - Read [plan.md](references/plan.md) before presenting a plan.
-- Read [checks.md](references/checks.md) before freezing checks.
 - Read [build.md](references/build.md) before implementation.
-- Read [verify.md](references/verify.md) when verifying completion.
-- Read [verify-screens.md](references/verify-screens.md) when a capture has a running picture.
-- Read [memory.md](references/memory.md) when recording decisions or lessons.
+- Read [review.md](references/review.md) before the review.
+- Read [memory.md](references/memory.md) when pausing or resuming.
 
-Run `python 00_skills/(development)/spec-driven-lean/scripts/<name>.py` with the feature arguments required by the phase. Python 3.8+ and Git are required for proofs/mutations; browser and image-reading support are required for capture checks.
+Run `python 00_skills/(development)/spec-driven-lean/scripts/<name>.py` with the arguments required by the phase. On Windows use `python` or `py -3`.
 
 ## Examples and failure handling
 
-Example: "plan feature: add a billing guard" → inspect the target, write criteria and proofs, build within approved scope and report the gate result. A standalone architecture document routes elsewhere.
+Example: "plan feature: add a billing guard" writes the plan, builds the approved slices and reports the review. A standalone architecture document routes elsewhere.
 
-Missing Python/Git, browser, image support, evidence or authorization blocks the affected proof/action; report it. Credentials stay in approved runtime providers; never persist secrets or raw cookies.
+Missing Python, Git, evidence or authorization blocks the affected action; report it. Credentials stay in approved runtime providers; never persist secrets. Never fabricate approval.
 
-Source/license/version: [provenance](references/provenance.md).
-
-## Supporting resources
-
-- Read [retained instructions](references/instructions) only for its matching supporting context; the current entry and pinned phase procedures take precedence.
-- Read [retained lenses](references/lenses) only for its matching supporting context; the current entry and pinned phase procedures take precedence.
-- Read [retained ORIGINAL_SKILL.md](references/ORIGINAL_SKILL.md) only for its matching supporting context; the current entry and pinned phase procedures take precedence.
-- Read [retained package-notes.md](references/package-notes.md) only for its matching supporting context; the current entry and pinned phase procedures take precedence.
-- Read [retained usage-and-verification.md](references/usage-and-verification.md) only for its matching supporting context; the current entry and pinned phase procedures take precedence.
+Source/license/version: [provenance](references/provenance.md). Current TLC source wins where an older assimilated note disagrees with it.

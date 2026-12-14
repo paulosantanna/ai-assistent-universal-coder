@@ -16,44 +16,56 @@ a new session and write `Verifier: self-verified (degraded - no sub-agent)`; the
 ## The round
 
 1. The orchestrator runs `python3 <skill-dir>/scripts/check_proofs.py <feature>` at `HEAD`. It runs
-   every check's proof once per runner, matches each check to the tests its filter selects, runs the
-   `**Build**:` commands, checks the pictures and the walk, and writes `proofs.md`. A red row goes back
-   to an implementer before anything else.
+   each `Run` line once, one at a time, proves each requirement by a passing test that names its ID,
+   runs any optional check, runs the `**Build**:` commands, checks the pictures and the walk, and writes `proofs.md`
+   with the tail of every run. A red row goes back to an implementer before anything else.
 2. The orchestrator dispatches, in the same turn and in parallel, the screens sub-agent when a
    criterion cites a capture ([verify-screens.md](verify-screens.md)) and the Verifier. Both read the
    same `HEAD`. The dispatch names the feature, the files and the diff range, and nothing about what
    to accept.
-3. Every finding from both is fixed in one pass. Then
-   `check_proofs.py <feature> --mutations .specs/features/<feature>/mutations.json` runs again, the
+3. Every finding from both is fixed in one pass. Then `check_proofs.py <feature>` runs again, the
    screens sub-agent goes back over the rows that differed (the second and last round), the closing
    commit is written into each finding, and the gate runs. There is no second Verifier: the script
-   shows the mutations killed and the proofs green at the new `HEAD`. What still fails goes to the
-   user.
+   shows the proofs green at the new `HEAD`, the fixed tests among them. What still fails goes to
+   the user.
+4. A finding that needs the user goes to them in the message that reports the round, with the fix
+   you recommend. Their answer is built in that same fix pass - a new criterion gets its check and
+   proof like any other - and `check_proofs.py` proves it. It does not bring the Verifier back, and
+   neither does a fix that a later probe could question: a rule that depends on timing, the runtime's
+   scheduler or the environment is fixed once, and if its test cannot hold it steadily, it goes to
+   the user as a known limit in the finding's `Closed` (with the commit that wrote the limit down).
+   The `**Proofs**` line of `verification.md` is the Verifier's: the fix pass never edits it, and
+   the gate warns when the report's history names more than one. Neither does it edit
+   `verified_sha`; when the pass committed code, it adds `fix_pass_sha: <full sha of its last
+   commit>` on the line below. A pull request hook may read the two: code may change between them,
+   and nothing after `fix_pass_sha`.
 
 ## What the Verifier does
 
-It receives `spec.md`, tasks.md (its `## Checks`), `proofs.md`, the diff range and this file. It does
-not rerun the proofs or re-locate every assertion; `proofs.md` already says which tests ran and
-passed. It works over the real tree and fixes nothing; its writes are `verification.md`,
-`mutations.json` and throwaway examples it does not commit.
+**Once per feature.** When `verification.md` already exists and its `**Proofs**` line names
+another commit, a Verifier has already judged this feature: write nothing and return `second
+Verifier - refused: <the commit it names>`. The orchestrator proves fixes with `check_proofs.py`.
 
-**Mutations.** Choose `**Mutations**: N` from tasks.md (3 by default) in production code the diff
-touched, wherever the rule lives - a rule in the browser with no test is still a rule. Take the
-decisions hardest to undo or most often gotten wrong: a returned value, a condition, a bound shifted
-by one, an order, a sign, a filter. One object per mutation in
-`.specs/features/<feature>/mutations.json` with `file`, an `old` snippet that occurs once, `new`, the
-narrowest `proof` and a `label`; then run `check_proofs.py <feature> --mutations <that file>`. It
-applies each in the real tree through `mutate.py`, runs its test and restores the file byte for byte.
-A mutation not killed is a finding: the test that should fail does not.
+It receives `spec.md` (its `## Answers` included), tasks.md, `proofs.md`, the diff range and this
+file. `proofs.md` already shows every requirement has a test that ran and passed; the Verifier does not reopen the
+tests one by one. It works over the real tree and fixes nothing; its writes are `verification.md`
+and throwaway probes it does not commit.
 
-**Own examples.** For two rules the spec states, try a value neither the spec nor the checks name -
-the other side of a boundary, an empty set, a large one. Run each at `HEAD` as a throwaway test or a
-request. A rule that breaks on yours is a finding.
+**It looks for behavior that is wrong, not for tests that are weak.** A test that holds less than
+its criterion, with code that behaves, is not a finding.
 
-**Assertions that do not hold the value.** Read the criteria against the tests the checks name and
-report the ones whose assertion is looser than the value the criterion fixes, that prove a rule on
-two cases out of nine, or that sit at another level than the Test Coverage Matrix names for that
-layer. Report what you find; do not tabulate every check.
+**Read, then confirm.** Read the diff against the spec, each quoted reply in `## Answers`, each `## Must never` row on every path that could break it, and each `## External behavior` row the code relies on, and
+judge. Look hardest where a wrong answer costs most: undo (a void, cancel or reversal, after a later
+change too); money and rounding; bounds (zero, equal to the total, one past it); a rule of the
+existing code the diff relies on (a single row per key, an order, a role); each quoted reply that
+sets a rule, a code or a refusal. A suspicion of Major behavior gets one probe before it is
+reported: a throwaway test or request, outside the repo, that sets up the state, calls the real
+code at `HEAD` and prints what happened. The probe confirms it - a finding - or clears it. A Major
+no probe confirmed is a note. Probe nothing else.
+
+**Severity.** Major: money, stock, data, a refusal or a code the spec or an answer fixes, behaves
+wrong. Everything else - a message, a weak test, a style - is a note. Only Major findings go in
+`## Findings`; notes go in `## Notes` and are not fixed by this round.
 
 **The spec against the captures.** When a capture binds, a check or criterion that contradicts what
 it draws - a label spelled differently, a control it draws that no criterion builds, a state turned
@@ -67,24 +79,27 @@ Write `.specs/features/<feature>/verification.md`:
 ```markdown
 # <Feature> verification
 
+verified_sha: <full sha of HEAD the Verifier read, from `git rev-parse HEAD`>
 **Verdict**: FAIL
-**Mutations**: 3 - probed C1, C4, C9
 **Proofs**: `proofs.md` at <sha>
 **Verifier**: independent sub-agent (author != verifier)
 
 ## Findings
 
-| Finding | Evidence | Fix | Closed |
+| Finding | Probe | Fix | Closed |
 | --- | --- | --- | --- |
-| Transfer in is counted as out and no test fails | mutation `direction in -> out` not killed | assert the sign of a Transfer in on its destination | |
-| C7 asserts the count exists, not that it is 5 | `stock-map.service.test.ts:88` - `toBeDefined()` | assert `atZero` is 5 on the capture's data | |
+| A void after a later receipt restores the old unit cost | layer 2 @ 3.00, count 3 posted, receipt 5 @ 4.00, void: 7 @ 3.00 (expected 7 @ 4.00, COUNT-27) | restore only the quantity the count added; keep the layer's current cost | |
+
+## Notes
+
+- C15's test uses one layer; the probe with two layers behaved.
 ```
 
-With nothing to report, write `None - <one line on what was probed>` under `## Findings` and
-`**Verdict**: PASS`. Return the findings in chat. Whoever fixes fills `Closed` with the commit that
-fixes each one and the check that now proves it; the gate refuses an empty `Closed`. A finding that
-needs a new criterion appends it to the spec with a new requirement ID and a check - never edits an
-approved one.
+With nothing wrong, write `None - <the probes run, in one line>` under `## Findings` and
+`**Verdict**: PASS`. Return the findings in chat. Whoever fixes takes the smallest change that makes
+the probe right, turns the probe into a test, and fills `Closed` with the commit - or, when the user
+decides the finding instead, with `user: "<their words>"`; the gate refuses an empty `Closed`. A finding that needs a new criterion appends it to the spec with a new
+requirement ID and a check - never edits an approved one.
 
 ## The gate
 
@@ -92,9 +107,10 @@ approved one.
 python3 <skill-dir>/scripts/validate_verification.py <feature>
 ```
 
-It reads `proofs.md` at `HEAD` (every check has a passing row, the build passed, the owed mutations
-are killed, the tree is clean), `screens.md` when a criterion cites a capture, the `**Walked:**`
-line when a check is a walk, and every finding closed. `0` means the feature is done.
+It reads `proofs.md` at the last code commit - commits after it that touch only `.specs/` (this report, a closed finding) owe no rerun, unless they change spec.md or tasks.md - (every requirement, check and run has a passing row, the build passed, the tree is
+clean), `screens.md` when a criterion
+cites a capture, the `**Walked:**`
+line when a check is a walk, and every finding closed (notes owe nothing). `0` means the feature is done.
 
 ## Interactive UAT (Complex scope, or when a screen cannot be walked)
 

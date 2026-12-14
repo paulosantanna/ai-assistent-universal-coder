@@ -13,7 +13,7 @@ from common import canonical, package_hash, safe_path, sha, write_json
 from protocol import environment, probe
 from publish import allowed
 from upstream import import_skill, missing_skills, update, verify_controls
-from validate import capabilities, distribution, executable_resources, reviews, schema_valid, security_and_syntax, tools_valid, workflows
+from validate import capabilities, distribution, executable_resources, reviews, schema_valid, security_and_syntax, tlc_catalog_coverage, tools_valid, workflows
 
 
 TOOL={'name':'demo.status','description':'Return fixture status','inputSchema':{'type':'object','properties':{},'additionalProperties':False}}
@@ -150,6 +150,14 @@ class GateTests(unittest.TestCase):
         self.assertEqual(capabilities(self.root,{'mcps':[entry],'lsps':[]})[0],[])
         (p/'server.py').write_text('# changed')
         self.assertEqual(capabilities(self.root,{'mcps':[entry],'lsps':[]})[0][0]['code'],'mcp-contract-failed')
+
+    def test_tlc_snapshot_requires_installed_skill(self):
+        catalog={'skills':[{'id':'web-accessibility','aliases':['accessibility']}]}
+        write_json(self.root/'quality/tlc-snapshot.json',{'skills':[
+            {'name':'accessibility','path':'(quality)/web-accessibility'},
+            {'name':'tlc-trace','path':'(development)/tlc-trace'}]})
+        codes=[e['code'] for e in tlc_catalog_coverage(self.root, catalog)]
+        self.assertEqual(codes, ['tlc-skill-not-installed'])
 
     def test_known_upstream_controls(self):
         self.assertIsNone(verify_controls({'controls':{'guide':sha(b'known')}},lambda p:b'known'))

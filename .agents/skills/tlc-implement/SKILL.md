@@ -3,8 +3,8 @@ name: tlc-implement
 description: "Implement planned work: extract a checklist, build it, prove each check. Use for 'build this ticket'. Do NOT use to design the work."
 license: CC-BY-4.0
 metadata:
-  author: Tech Leads Club - github.com/tech-leads-club
-  version: 0.1.0
+  author: "Tech Leads Club - github.com/tech-leads-club"
+  version: 1.2.0
   owner_agent: codenavi-agent
 ---
 

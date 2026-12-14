@@ -1,0 +1,24 @@
+{
+  "skill": "tlc-plan",
+  "package_hash": "2f24d99b95c039a803a00e12924a7a3b6e99127964c7750cf085f70119761a3b",
+  "positive_triggers": [
+    "task cutting",
+    "design doc",
+    "observable criteria"
+  ],
+  "negative_scope": [
+    "outside source scope",
+    "missing authorization",
+    "missing source prerequisites"
+  ],
+  "source": {
+    "repository": "tech-leads-club/agent-skills",
+    "commit": "790fa0e270b08398d381de1d759c1883d7daf810"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy"
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

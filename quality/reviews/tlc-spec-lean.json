@@ -1,10 +1,10 @@
 {
   "skill": "tlc-spec-lean",
-  "package_hash": "9de1bf38d635b6328420d20b1ae0f5860520af45c943f5d62ae614bfe398427e",
+  "package_hash": "84ee91a16ec5bf1f4dea2008c06636e29e114f0735f9633934315441847a7fa9",
   "positive_triggers": [
     "plan feature",
-    "write the checks",
-    "build this plan"
+    "build this plan",
+    "tlc-spec-lean"
   ],
   "negative_scope": [
     "standalone architecture document",
@@ -13,7 +13,7 @@
   ],
   "source": {
     "repository": "tech-leads-club/agent-skills",
-    "commit": "2fca1d19753fa8ec2a3449371b97e4830544461a",
+    "commit": "790fa0e270b08398d381de1d759c1883d7daf810",
     "version": "2.0.0",
     "path": "packages/skills-catalog/skills/(development)/tlc-spec-lean"
   },

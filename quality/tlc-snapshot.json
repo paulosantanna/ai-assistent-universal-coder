@@ -171,7 +171,7 @@
       "name": "domain-analysis",
       "category": "architecture",
       "path": "(architecture)/domain-analysis",
-      "contentHash": "5914beeaf1aa1fe57cd95cf0afb60ee1cccc58eedaddd123a43cad32d6a70077"
+      "contentHash": "3ff1ea3c0cfe2bfa722fff9da8efe6da9a06f95dfa7df493145ad7d9193b7209"
     },
     {
       "name": "domain-identification-grouping",
@@ -497,6 +497,13 @@
       "version": "1.0.0"
     },
     {
+      "name": "skill-validator",
+      "category": "creation",
+      "path": "(creation)/skill-validator",
+      "contentHash": "0d1647dfe669ad7c7291efe5cb83b7ee8c7eb195488246d0e2e803b03daca4d6",
+      "version": "2.1.0"
+    },
+    {
       "name": "social-selling",
       "category": "gtm",
       "path": "(gtm)/social-selling",
@@ -595,15 +602,29 @@
       "name": "tlc-spec-driven",
       "category": "development",
       "path": "(development)/tlc-spec-driven",
-      "contentHash": "e8c2380a57817ef2406da1977668a39ba7721bdcb5c430fb87f2f82d6b34ae18",
-      "version": "4.1.0"
+      "contentHash": "69bd7c97cb6d39b3f55cfb2e3a3ef92c3c3f4ab07dace11addbf81af0553d53c",
+      "version": "5.1.0"
     },
     {
       "name": "tlc-spec-lean",
       "category": "development",
       "path": "(development)/tlc-spec-lean",
-      "contentHash": "788382a643dcb946c6062764e7a5af73995aaf2724357b1c478fa494b1723262",
-      "version": "3.2.0"
+      "contentHash": "af3fac3f1741d891dcd0f68f490d9610ff683024ce879a49598c983ba0b17b07",
+      "version": "3.4.0"
+    },
+    {
+      "name": "tlc-tickets",
+      "category": "development",
+      "path": "(development)/tlc-tickets",
+      "contentHash": "6723b4c8b83b9bb609fd2f0cb39a0df93cfd55830382097bcd54ed93b53dd12e",
+      "version": "1.1.1"
+    },
+    {
+      "name": "tlc-trace",
+      "category": "development",
+      "path": "(development)/tlc-trace",
+      "contentHash": "50b2bc9c0e5a2a059fe1fe4db767ce1674a8fdc772a19366e5b4d5312c9ab9e7",
+      "version": "1.3.0"
     },
     {
       "name": "vercel-deploy",

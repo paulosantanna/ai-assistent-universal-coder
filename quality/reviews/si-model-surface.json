@@ -1,0 +1,25 @@
+{
+  "skill": "si-model-surface",
+  "package_hash": "c2d89c06730097356ae39aeba71d28b0f475ef55b774787a12bee792a3ccf9bb",
+  "positive_triggers": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "negative_scope": [
+    "outside the stated scope",
+    "missing authorization",
+    "missing evidence"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-12",
+    "path": "00_skills/(development)/si-model-surface"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy"
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

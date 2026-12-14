@@ -3,8 +3,8 @@ name: tlc-discover
 description: "Interview an unshaped idea into a verdict and design doc. Use for 'should we build this' or discovery. Do NOT use to cut tasks or implement."
 license: CC-BY-4.0
 metadata:
-  author: Tech Leads Club - github.com/tech-leads-club
-  version: 0.9.0
+  author: "Tech Leads Club - github.com/tech-leads-club"
+  version: 0.10.0
   owner_agent: codenavi-agent
 ---
 

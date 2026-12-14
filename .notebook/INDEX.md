@@ -53,7 +53,7 @@ Last updated: 2026-12-11
 - [security-playbooks](../playbooks/security/CONTRACT.md) — varredura, correção por spec, CVE/CVSS e revisão de IA | domain | security, playbook, owasp
 - [security-failure-map](../00_skills/(security)/security-failure-map/SKILL.md) — mapa defensivo de CVE/CVSS, Git, AWS e teste autorizado | domain | security, cve, aws
 - [owasp-control-map](../00_skills/(security)/owasp-control-map/SKILL.md) — OWASP para backend, frontend, DevOps, IA e AWS | domain | owasp, asvs, aws
-- [tlc-spec-versions](tlc-spec-versions.md) — driven 4.0.0 / lean 2.0.0, source pins and Windows helpers | patterns | tlc, skills, verification
+- [tlc-spec-versions](tlc-spec-versions.md) — driven 5.1.0 / lean 3.4.0 at TLC 790fa0e, plus tickets, trace and skill-validator | patterns | tlc, skills, verification
 - [capability-ci](capability-ci.md) — gates TLC, auto-update diária e contratos MCP/LSP com estados reais | patterns | tlc, ci, capabilities
 - [repositorios-skills](repositorios-skills.md) — mapa estático dos 11 projetos × skills, fontes e relatório offline | graph | repositorios, skills, mapping
 - [tlc-skills](tlc-skills.md) — 302-package catalog, new photo structure and verified installation boundaries | patterns | skills, tlc, migration

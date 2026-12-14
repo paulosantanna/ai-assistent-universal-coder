@@ -1,0 +1,24 @@
+{
+  "skill": "skill-validator",
+  "package_hash": "16fd84926078cfb2cdcc1f6874240481e2f8c6c94ce31ea27f78f27f392b60b4",
+  "positive_triggers": [
+    "validar skill",
+    "avaliar skill",
+    "score this skill"
+  ],
+  "negative_scope": [
+    "outside source scope",
+    "missing authorization",
+    "missing source prerequisites"
+  ],
+  "source": {
+    "repository": "tech-leads-club/agent-skills",
+    "commit": "790fa0e270b08398d381de1d759c1883d7daf810"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy"
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

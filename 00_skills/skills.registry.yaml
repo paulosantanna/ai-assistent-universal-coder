@@ -119,6 +119,12 @@ skills:
   risk_level: medium
   mission: 'Apply modern web security, compatibility and code-quality checks. Use for web best-practice reviews. Do NOT use for accessibility, SEO or full audits.'
   capabilities: []
+- id: blind-tester
+  path: 00_skills/(quality)/blind-tester/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Ultra-rigorous 10/10 blind test of every agent task from the original context request. Use for teste cego or any agent task. Do NOT use to invent tests, bypass checks, or trust the first agent.'
+  capabilities: []
 - id: blueprint-generator
   path: 00_skills/(architecture)/blueprint-generator/SKILL.md
   owner_agent: codenavi-agent
@@ -1011,13 +1017,13 @@ skills:
   path: 00_skills/(development)/spec-driven/SKILL.md
   owner_agent: codenavi-agent
   risk_level: medium
-  mission: "Tech Lead Club spec-driven 4.0.0: Specify, Design, Tasks, Execute with EARS criteria, proof commands, mutation checks and capture-based screen verification. Use for \"spec-driven\", \"specify feature\", \"implement\", \"verify work\", design and atomic tasks. Do NOT use for pure architecture decomposition or standalone technical design documents."
+  mission: "Tech Lead Club spec-driven 5.1.0: Specify, Design, Tasks, Execute with EARS criteria, vertical slices and a commit each. Use for \"spec-driven\", \"specify feature\", \"implement\", \"verify work\". Do NOT use for pure architecture decomposition or standalone technical design documents."
   capabilities: []
 - id: spec-driven-lean
   path: 00_skills/(development)/spec-driven-lean/SKILL.md
   owner_agent: codenavi-agent
   risk_level: medium
-  mission: "Tech Lead Club spec-lean 2.0.0: freeze observable obligations in plan and proof-backed checks, then build and verify mutations and screens. Use for \"spec-driven-lean\", \"plan feature\", \"write the checks\", \"build this plan\", \"verify work\". Do NOT use for standalone design documents, architecture decomposition or work with an existing task list."
+  mission: "Tech Lead Club spec-lean 3.4.0: one reviewed plan, a slice-by-slice build, then one review and a fix pass. Use for \"spec-driven-lean\", \"plan feature\", \"build this plan\". Do NOT use for standalone design documents, architecture decomposition, or work that already has a task list."
   capabilities: []
 - id: specs
   path: 00_skills/(development)/specs/SKILL.md
@@ -1131,7 +1137,7 @@ skills:
   path: 00_skills/(development)/tlc-plan/SKILL.md
   owner_agent: codenavi-agent
   risk_level: medium
-  mission: 'Turn a decided PRD or design doc into tasks with observable criteria. Use for task cutting. Do NOT use for discovery or implementation.'
+  mission: "Turn a decided PRD or design doc into tasks with observable criteria. Use for task cutting. Do NOT use for discovery or implementation."
   capabilities: []
 - id: token-budget-governor
   path: 00_skills/(learning)/token-budget-governor/SKILL.md
@@ -1455,7 +1461,7 @@ skills:
   path: 00_skills/(architecture)/domain-analysis/SKILL.md
   owner_agent: codenavi-agent
   risk_level: medium
-  mission: 'Map business domains and service boundaries with DDD strategy. Use for bounded contexts. Do NOT use to group existing components.'
+  mission: "Map business domains and service boundaries with DDD strategy. Use for bounded contexts. Do NOT use to group existing components."
   capabilities: []
 - id: domain-identification-grouping
   path: 00_skills/(architecture)/domain-identification-grouping/SKILL.md
@@ -1713,7 +1719,7 @@ skills:
   path: 00_skills/(development)/tlc-discover/SKILL.md
   owner_agent: codenavi-agent
   risk_level: medium
-  mission: 'Interview an unshaped idea into a verdict and design doc. Use for ''should we build this'' or discovery. Do NOT use to cut tasks or implement.'
+  mission: "Interview an unshaped idea into a verdict and design doc. Use for 'should we build this' or discovery. Do NOT use to cut tasks or implement."
   capabilities: []
 - id: tlc-generative-engine-optimization
   path: 00_skills/(quality)/tlc-generative-engine-optimization/SKILL.md
@@ -1725,19 +1731,19 @@ skills:
   path: 00_skills/(development)/tlc-implement/SKILL.md
   owner_agent: codenavi-agent
   risk_level: medium
-  mission: 'Implement planned work: extract a checklist, build it, prove each check. Use for ''build this ticket''. Do NOT use to design the work.'
+  mission: "Implement planned work: extract a checklist, build it, prove each check. Use for 'build this ticket'. Do NOT use to design the work."
   capabilities: []
 - id: tlc-spec-driven
   path: 00_skills/(development)/tlc-spec-driven/SKILL.md
   owner_agent: codenavi-agent
   risk_level: medium
-  mission: "Tech Lead Club spec-driven 4.0.0: Specify, Design, Tasks, Execute with EARS criteria, proof commands, mutation checks and capture-based screen verification. Use for \"tlc-spec-driven\", \"specify feature\", \"implement\", \"verify work\", design and atomic tasks. Do NOT use for pure architecture decomposition or standalone technical design documents."
+  mission: "Tech Lead Club spec-driven 5.1.0: Specify, Design, Tasks, Execute with EARS criteria, vertical slices and a commit each. Use for \"tlc-spec-driven\", \"specify feature\", \"implement\", \"verify work\". Do NOT use for pure architecture decomposition or standalone technical design documents."
   capabilities: []
 - id: tlc-spec-lean
   path: 00_skills/(development)/tlc-spec-lean/SKILL.md
   owner_agent: codenavi-agent
   risk_level: medium
-  mission: "Tech Lead Club spec-lean 2.0.0: freeze observable obligations in plan and proof-backed checks, then build and verify mutations and screens. Use for \"tlc-spec-lean\", \"plan feature\", \"write the checks\", \"build this plan\", \"verify work\". Do NOT use for standalone design documents, architecture decomposition or work with an existing task list."
+  mission: "Tech Lead Club spec-lean 3.4.0: one reviewed plan, a slice-by-slice build, then one review and a fix pass. Use for \"tlc-spec-lean\", \"plan feature\", \"build this plan\". Do NOT use for standalone design documents, architecture decomposition, or work that already has a task list."
   capabilities: []
 - id: vercel-deploy
   path: 00_skills/(cloud)/vercel-deploy/SKILL.md
@@ -2397,3 +2403,28 @@ skills:
   owner_agent: codenavi-agent
   risk_level: medium
   mission: 'Split, embed or extend an AI system on a written contract. Use for integration or rollout. Do NOT use for drive-by rewrites.'
+  capabilities: []
+- id: tlc-tickets
+  path: 00_skills/(development)/tlc-tickets/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: "Turns a design doc, spec, PRD or conversation into board tickets (Linear, Jira, GitHub Issues). Use when the user says \"tlc-tickets\", \"create tickets\", \"break this into tickets\" or \"tickets for the board\". Do NOT use for a build task list from spec-driven frameworks, writing the spec, or managing existing tickets."
+  capabilities: []
+- id: skill-validator
+  path: 00_skills/(creation)/skill-validator/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: "Estimates a skill TrustScore from security and quality checks and reports what blocks the merge. Use for \"validar skill\", \"avaliar skill\", \"score this skill\". Do NOT use to create a skill, review application code, or explain a TrustScore the CI already produced."
+  capabilities: []
+- id: tlc-trace
+  path: 00_skills/(development)/tlc-trace/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: "Keeps a ticket, its design doc and its pull request description aligned. Use for \"tlc-trace\", \"start PROJ-88\", \"fix #45\". Do NOT use for creating tickets, planning the work, or building the change."
+  capabilities: []
+- id: rlaif-cycle
+  path: 00_skills/(learning)/rlaif-cycle/SKILL.md
+  owner_agent: codenavi-agent
+  risk_level: medium
+  mission: 'Run the RLAIF workspace memory loop around the four agent gates. Use for ciclo RLAIF or a failed gate. Do NOT use to skip spec-driven, the-judge, the-fool, or blind-tester.'
+  capabilities: []

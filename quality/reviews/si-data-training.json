@@ -1,0 +1,25 @@
+{
+  "skill": "si-data-training",
+  "package_hash": "77b893717322e212b5989ebf6eb3b8be5c99fc8d40074250530e473fe283efbf",
+  "positive_triggers": [
+    "training strategy",
+    "pretraining",
+    "LoRA"
+  ],
+  "negative_scope": [
+    "outside the stated scope",
+    "missing authorization",
+    "missing evidence"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-12",
+    "path": "00_skills/(development)/si-data-training"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy"
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

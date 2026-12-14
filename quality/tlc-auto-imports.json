@@ -1,6 +1,9 @@
 {
   "skills": [
     "demo",
-    "tlc-prd"
+    "tlc-prd",
+    "tlc-tickets",
+    "skill-validator",
+    "tlc-trace"
   ]
 }

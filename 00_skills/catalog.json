@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "governance": "CodENavi Full Workspace v2",
   "skills": [
     {
@@ -4417,6 +4417,19 @@
       "sha256": "87f8e5e655edaba10b1b8e178bf1309b8d0918346fd1bbca2e83b9d328789dd3"
     },
     {
+      "id": "skill-validator",
+      "aliases": [],
+      "path": "00_skills/(creation)/skill-validator/SKILL.md",
+      "category": "creation",
+      "description": "Estimates a skill TrustScore from security and quality checks and reports what blocks the merge. Use for \"validar skill\", \"avaliar skill\", \"score this skill\". Do NOT use to create a skill, review application code, or explain a TrustScore the CI already produced.",
+      "owner_agent": "codenavi-agent",
+      "risk_level": "medium",
+      "runtime_binding": "instruction_only",
+      "source": "tlc-auto-validated",
+      "lines": 29,
+      "sha256": "f0b936a93dd41b192568938530e3601d722fc4127fde6c0ba2e803c17d75cb3f"
+    },
+    {
       "id": "slo-risk-analyzer",
       "aliases": [],
       "path": "00_skills/(performance)/slo-risk-analyzer/SKILL.md",
@@ -4486,13 +4499,13 @@
       "aliases": [],
       "path": "00_skills/(development)/spec-driven/SKILL.md",
       "category": "development",
-      "description": "Tech Lead Club spec-driven 4.0.0: Specify, Design, Tasks, Execute with EARS criteria, proof commands, mutation checks and capture-based screen verification. Use for \"spec-driven\", \"specify feature\", \"implement\", \"verify work\", design and atomic tasks. Do NOT use for pure architecture decomposition or standalone technical design documents.",
+      "description": "Tech Lead Club spec-driven 5.1.0: Specify, Design, Tasks, Execute with EARS criteria, vertical slices and a commit each. Use for \"spec-driven\", \"specify feature\", \"implement\", \"verify work\". Do NOT use for pure architecture decomposition or standalone technical design documents.",
       "owner_agent": "codenavi-agent",
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 62,
-      "sha256": "216525c37e5cdd94eebcaa3bc00984736e632c2362e685f5cda42c57c24aa162"
+      "lines": 50,
+      "sha256": "3bd4f48665a252137dbf85035450220611e5f95193db9145166560f6188c8d0b"
     },
     {
       "id": "spec-driven-eval",
@@ -4512,13 +4525,13 @@
       "aliases": [],
       "path": "00_skills/(development)/spec-driven-lean/SKILL.md",
       "category": "development",
-      "description": "Tech Lead Club spec-lean 2.0.0: freeze observable obligations in plan and proof-backed checks, then build and verify mutations and screens. Use for \"spec-driven-lean\", \"plan feature\", \"write the checks\", \"build this plan\", \"verify work\". Do NOT use for standalone design documents, architecture decomposition or work with an existing task list.",
+      "description": "Tech Lead Club spec-lean 3.4.0: one reviewed plan, a slice-by-slice build, then one review and a fix pass. Use for \"spec-driven-lean\", \"plan feature\", \"build this plan\". Do NOT use for standalone design documents, architecture decomposition, or work that already has a task list.",
       "owner_agent": "codenavi-agent",
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 55,
-      "sha256": "5ec280cd03a68244b117bcf68f9522b5db47323d80315d4601ffda48de4e96fb"
+      "lines": 45,
+      "sha256": "05f575bcc3bb9b4d12e1725c4ca4dc300a674d0b16db95b03a534f0397e2a04f"
     },
     {
       "id": "specs",
@@ -4818,8 +4831,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 48,
-      "sha256": "a87abd8bccc0ee49dac9578fef99cda5cde3cedd4eab5915467ff7a97374df21"
+      "lines": 40,
+      "sha256": "2d90d078868d09b592e25e1e0c38ee7a5fcd42773ed7183ff5aa2573c0265921"
     },
     {
       "id": "tlc-generative-engine-optimization",
@@ -4844,8 +4857,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 46,
-      "sha256": "917816955516bd3fb6f480df79213809b0701b4d3698792505080ee4b838e74f"
+      "lines": 42,
+      "sha256": "043226ec6ac11df22d873d221634fe8d4e613466a99962c29bf1914a0aadfb11"
     },
     {
       "id": "tlc-plan",
@@ -4857,8 +4870,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 68,
-      "sha256": "72ef6ace90be26cc7bb2ba1716f08d78c91e51d893c5035253a907b12d0c43bb"
+      "lines": 39,
+      "sha256": "b85481baa6dd413088f957d6181800f04be0d9aeeba81ecffd77974707af14c7"
     },
     {
       "id": "tlc-prd",
@@ -4878,26 +4891,52 @@
       "aliases": [],
       "path": "00_skills/(development)/tlc-spec-driven/SKILL.md",
       "category": "development",
-      "description": "Tech Lead Club spec-driven 4.0.0: Specify, Design, Tasks, Execute with EARS criteria, proof commands, mutation checks and capture-based screen verification. Use for \"tlc-spec-driven\", \"specify feature\", \"implement\", \"verify work\", design and atomic tasks. Do NOT use for pure architecture decomposition or standalone technical design documents.",
+      "description": "Tech Lead Club spec-driven 5.1.0: Specify, Design, Tasks, Execute with EARS criteria, vertical slices and a commit each. Use for \"tlc-spec-driven\", \"specify feature\", \"implement\", \"verify work\". Do NOT use for pure architecture decomposition or standalone technical design documents.",
       "owner_agent": "codenavi-agent",
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 55,
-      "sha256": "e56ed5fed7f6e308a5d6b3fdefd68d1bbca9fc29592479a5981b0bec1e013855"
+      "lines": 50,
+      "sha256": "4b8a5afa5f4f50668d0524fc7d5254467231da77ffb5646b5f377e0a3785a96e"
     },
     {
       "id": "tlc-spec-lean",
       "aliases": [],
       "path": "00_skills/(development)/tlc-spec-lean/SKILL.md",
       "category": "development",
-      "description": "Tech Lead Club spec-lean 2.0.0: freeze observable obligations in plan and proof-backed checks, then build and verify mutations and screens. Use for \"tlc-spec-lean\", \"plan feature\", \"write the checks\", \"build this plan\", \"verify work\". Do NOT use for standalone design documents, architecture decomposition or work with an existing task list.",
+      "description": "Tech Lead Club spec-lean 3.4.0: one reviewed plan, a slice-by-slice build, then one review and a fix pass. Use for \"tlc-spec-lean\", \"plan feature\", \"build this plan\". Do NOT use for standalone design documents, architecture decomposition, or work that already has a task list.",
       "owner_agent": "codenavi-agent",
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 51,
-      "sha256": "69c74451b9f0280a60c718e94b0cd68cde4976127c9a863940b139f9d6211001"
+      "lines": 45,
+      "sha256": "d7f83a49269cbf4e324225d9747bd074e6c9b1f0723e0932acbf59ca7e313445"
+    },
+    {
+      "id": "tlc-tickets",
+      "aliases": [],
+      "path": "00_skills/(development)/tlc-tickets/SKILL.md",
+      "category": "development",
+      "description": "Turns a design doc, spec, PRD or conversation into board tickets (Linear, Jira, GitHub Issues). Use when the user says \"tlc-tickets\", \"create tickets\", \"break this into tickets\" or \"tickets for the board\". Do NOT use for a build task list from spec-driven frameworks, writing the spec, or managing existing tickets.",
+      "owner_agent": "codenavi-agent",
+      "risk_level": "medium",
+      "runtime_binding": "instruction_only",
+      "source": "tlc-auto-validated",
+      "lines": 29,
+      "sha256": "b0096dda8ab1d7cb5e771bf5275c53872284453afc6896b6cd8248e9ef696984"
+    },
+    {
+      "id": "tlc-trace",
+      "aliases": [],
+      "path": "00_skills/(development)/tlc-trace/SKILL.md",
+      "category": "development",
+      "description": "Keeps a ticket, its design doc and its pull request description aligned. Use for \"tlc-trace\", \"start PROJ-88\", \"fix #45\". Do NOT use for creating tickets, planning the work, or building the change.",
+      "owner_agent": "codenavi-agent",
+      "risk_level": "medium",
+      "runtime_binding": "instruction_only",
+      "source": "tlc-auto-validated",
+      "lines": 29,
+      "sha256": "4ec81d6ea5dc8fbaf82fab4d9f33308100ccda55ffb249456ef2f499de6deeaa"
     },
     {
       "id": "token-budget-governor",

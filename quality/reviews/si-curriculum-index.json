@@ -1,0 +1,25 @@
+{
+  "skill": "si-curriculum-index",
+  "package_hash": "aa54a8ae00e25aeb64ace3f4cf315097725dad216185dfd7fa6d29d6cce72025",
+  "positive_triggers": [
+    "staff AI index",
+    "iceberg curriculum",
+    "si- skills"
+  ],
+  "negative_scope": [
+    "outside the stated scope",
+    "missing authorization",
+    "missing evidence"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-12",
+    "path": "00_skills/(development)/si-curriculum-index"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy"
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -1,0 +1,25 @@
+{
+  "skill": "si-language-surfaces",
+  "package_hash": "243713d5bb2f887e6534b6f7f407cecd5f49dcbe3935565269ef3711028699bb",
+  "positive_triggers": [
+    "stack pins",
+    "Python",
+    "Rust"
+  ],
+  "negative_scope": [
+    "outside the stated scope",
+    "missing authorization",
+    "missing evidence"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-12",
+    "path": "00_skills/(development)/si-language-surfaces"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy"
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

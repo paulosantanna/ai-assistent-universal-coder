@@ -1,8 +1,8 @@
 {
   "repository": "https://github.com/tech-leads-club/agent-skills",
-  "commit": "6df68d52028b9261058231e0f4998048c0352f45",
+  "commit": "790fa0e270b08398d381de1d759c1883d7daf810",
   "catalog_url": "https://agent-skills.techleads.club/skills/",
-  "updated": "2026-10-26",
+  "updated": "2026-12-12",
   "skills": [
     {
       "name": "ai-seo",
@@ -642,21 +642,48 @@
       "category": "development",
       "source_path": "(development)/tlc-plan",
       "installed_path": "00_skills/(development)/tlc-plan",
-      "upstream_version": "0.2.0",
+      "upstream_version": "1.1.1",
       "files": [
-        {
-          "source": "references/document-format.md",
-          "installed": "references/tlc/references/document-format.md",
-          "sha256": "a18b9dddebe08ce89d6fcef561f52e4ad51a62cd740db2098bfe8f1b5b8ca494",
-          "acquired_sha256": "401107647d4955d51c1863d428f1aaddf73d35bde3355529274e178a68718bae"
-        },
         {
           "source": "SKILL.md",
           "installed": "references/tlc/UPSTREAM.md",
-          "sha256": "7b5f98340ff5bcfb365a41ef006364c870f6dd3c04860e403a2fe760027752f4",
-          "acquired_sha256": "57222891b4841919c968c21692e0a3d3c8e5b8344d88ca5aa1c717e716478e4e"
+          "sha256": "c7ce0c204bab59adb578adadea0e6a92a8486efa87b69ac5306f37ab16fe2fd2"
+        },
+        {
+          "source": "references/plan.md",
+          "installed": "references/tlc/references/plan.md",
+          "sha256": "bdc0222a58098c084195c9cda7a8acbabc46e9318d437ad8195601a1fe234037"
+        },
+        {
+          "source": "scripts/fixtures/plan.md",
+          "installed": "references/tlc/scripts/fixtures/plan.md",
+          "sha256": "0b7e54bdcd223ae6a74a826d1e0b80e6afa5148cfcec190259819913389e7c14"
+        },
+        {
+          "source": "scripts/lean_config.py",
+          "installed": "references/tlc/scripts/lean_config.py",
+          "sha256": "3e8b1d3b52b9a1bb9616e2d0d4c126e3971510faf8f2e63c4193166ed7b9163b"
+        },
+        {
+          "source": "scripts/lessons.py",
+          "installed": "references/tlc/scripts/lessons.py",
+          "sha256": "a08986589f8dead357acab4c5d0716fb6c02e43e4dba2ed29d9984c5f2667248",
+          "executable": true
+        },
+        {
+          "source": "scripts/selftest.py",
+          "installed": "references/tlc/scripts/selftest.py",
+          "sha256": "f30badcb0e7d33189d8e593ffe3ac6bb9a1d24e3e1da68189e5844b22770b21d",
+          "executable": true
+        },
+        {
+          "source": "scripts/validate_plan.py",
+          "installed": "references/tlc/scripts/validate_plan.py",
+          "sha256": "065f04f8612ac2bb29372da5cae80895d2677ea3b4de5491769733521076462e",
+          "executable": true
         }
-      ]
+      ],
+      "source_commit": "790fa0e270b08398d381de1d759c1883d7daf810"
     },
     {
       "name": "web-quality-audit",
@@ -2945,28 +2972,25 @@
         {
           "source": "EXAMPLES.md",
           "installed": "references/tlc/EXAMPLES.md",
-          "sha256": "def3bcbcbfb07bd6993d609037810bc34e6cf6346687224965b5d5569e2b75ff",
-          "acquired_sha256": "cf7b055768dde849b75be8d37a09e6aa3917ce44eb9782c4a6424551db959241"
+          "sha256": "def3bcbcbfb07bd6993d609037810bc34e6cf6346687224965b5d5569e2b75ff"
         },
         {
           "source": "QUICK-REFERENCE.md",
           "installed": "references/tlc/QUICK-REFERENCE.md",
-          "sha256": "0f777f837158dae3ebeaef703082b980be6de37c1a2d99a44f8d898c34ba0213",
-          "acquired_sha256": "c97b52fad030c834b8218ad9f93192e1139005031072082a4835342c095e4101"
+          "sha256": "0f777f837158dae3ebeaef703082b980be6de37c1a2d99a44f8d898c34ba0213"
         },
         {
           "source": "README.md",
           "installed": "references/tlc/README.md",
-          "sha256": "6cb3cd441c7f8f52f24ae52f44e89c224eeccbe2546f92cf40e2d971660ede27",
-          "acquired_sha256": "b3cf5b1b65e2b1d05d0c02ab78ecd20b8e83f9f3d40c6e0eac7106f8212c18f8"
+          "sha256": "6cb3cd441c7f8f52f24ae52f44e89c224eeccbe2546f92cf40e2d971660ede27"
         },
         {
           "source": "SKILL.md",
           "installed": "references/tlc/UPSTREAM.md",
-          "sha256": "12c21b8e654ce878bc85252b0a5ae3ceed0c26f6bb1d586996413aade6bae15c",
-          "acquired_sha256": "13183670941a1cd3bc0fabc36a6b261bb0ba1a36531147184a9bcdc15411ab11"
+          "sha256": "f4dc1c5e120d064eade1eb734cdd278f0e26362caf66fb9fda08718e030002c2"
         }
-      ]
+      ],
+      "source_commit": "790fa0e270b08398d381de1d759c1883d7daf810"
     },
     {
       "name": "domain-identification-grouping",
@@ -5097,21 +5121,26 @@
       "category": "development",
       "source_path": "(development)/tlc-discover",
       "installed_path": "00_skills/(development)/tlc-discover",
-      "upstream_version": "0.9.0",
+      "upstream_version": "0.10.0",
       "files": [
-        {
-          "source": "references/document-format.md",
-          "installed": "references/tlc/references/document-format.md",
-          "sha256": "775dc35c91ccc87100035f4af11025d18d47924489391766710d0706f326e55b",
-          "acquired_sha256": "4104eb1a20a6b7578d5393628eacaea8168d0a1b63a350624ace06dc44762387"
-        },
         {
           "source": "SKILL.md",
           "installed": "references/tlc/UPSTREAM.md",
-          "sha256": "bae01931aa1a95c073f37632799b3e26f39199b3110ba6cee0153e32ecbbb1c7",
-          "acquired_sha256": "459efb094d121ef004f81f3d8751e341d5dab5414bd4e1def4e020de98da2cfc"
+          "sha256": "968745a450dda7e9a4be9baf5adb2a3cee684571a0bc6f8dea473bbb9e3322d6"
+        },
+        {
+          "source": "references/document-format.md",
+          "installed": "references/tlc/references/document-format.md",
+          "sha256": "92e4e7bae0e354e0bd5da38da55fe80d16592d70e1527ef3c8179d12af89f49e"
+        },
+        {
+          "source": "scripts/validate_design.py",
+          "installed": "references/tlc/scripts/validate_design.py",
+          "sha256": "d81f94e75eaa38aace818a4611e6cf42698c6a2e30869cb0ea2088028882cdbe",
+          "executable": true
         }
-      ]
+      ],
+      "source_commit": "790fa0e270b08398d381de1d759c1883d7daf810"
     },
     {
       "name": "tlc-generative-engine-optimization",
@@ -5181,51 +5210,113 @@
       "category": "development",
       "source_path": "(development)/tlc-implement",
       "installed_path": "00_skills/(development)/tlc-implement",
-      "upstream_version": "0.1.0",
+      "upstream_version": "1.2.0",
       "files": [
         {
-          "source": "references/checklist-format.md",
-          "installed": "references/tlc/references/checklist-format.md",
-          "sha256": "ee38854110e9a84329a9e7fd639c9f832570543c32ccf270c15e96f8edc7bcdb",
-          "acquired_sha256": "9dc9c179101c1df7e0365e0c26474419e6b3cfc7bb040593cd745330e8198b6b"
+          "source": "SKILL.md",
+          "installed": "references/tlc/UPSTREAM.md",
+          "sha256": "46138eb75080110486ac255e2727245ba357a3e90a10f6985b01814dd860ae93"
         },
         {
-          "source": "references/screens.md",
-          "installed": "references/tlc/references/screens.md",
-          "sha256": "11bc3c517654eb87e27be84845541691cccb29698c51ef20472140c04f672eae",
-          "acquired_sha256": "c7c38238db9c7753f7ff563f0f16368f3910393e955dfe63d12bbecc9c3c42ea"
+          "source": "references/build.md",
+          "installed": "references/tlc/references/build.md",
+          "sha256": "04642b205b4b3ee4f55bd93fa069f7d0c7532f9f21f4031d7a59e6794ac57a56"
         },
         {
-          "source": "references/test-policy.md",
-          "installed": "references/tlc/references/test-policy.md",
-          "sha256": "f1870f979a6b1e96c2f87f1feebf86aa715a6bd656b48bf52b1bf4c356ddca93",
-          "acquired_sha256": "5fe1d103cfcbb0bbe79a986750d85378ebe4f8f1140199a25231afee84879fb4"
+          "source": "references/checks.md",
+          "installed": "references/tlc/references/checks.md",
+          "sha256": "ec6e2b9bbf314d11c426b70c58f485051970760311e064d0928ebac33cb784d5"
+        },
+        {
+          "source": "references/memory.md",
+          "installed": "references/tlc/references/memory.md",
+          "sha256": "59b499c2c4fa3e5c588335c0322304f72165725006e12a191bbc32162a6ffd78"
+        },
+        {
+          "source": "references/verify-screens.md",
+          "installed": "references/tlc/references/verify-screens.md",
+          "sha256": "3a01b570dcb87a891c50296f3814c5a295e6c15245de4449ea1d7e4a3c0e11b6"
         },
         {
           "source": "references/verify.md",
           "installed": "references/tlc/references/verify.md",
-          "sha256": "476c35ab3c3b44a810233d6f83f2b8b3e7227ce9026a912e9046a3b9720df4cf",
-          "acquired_sha256": "b6786776bbaf48950c4698e56b46a8ad4ee4fe06103bf2d4d66598b9cd983ebd"
+          "sha256": "ff312280e77ef0807a1ff843427b08bf4a2810f8394aa4f5d181591ab2eef4f0"
         },
         {
-          "source": "SKILL.md",
-          "installed": "references/tlc/UPSTREAM.md",
-          "sha256": "3818c0adebbd36686fbe8f5ed2119099149106c4421f17ea3e87e9e927dbb6f5",
-          "acquired_sha256": "d56a487dd1019d15e24168323513624ced40003dba76d397f6d69b83302272cf"
+          "source": "scripts/check_commit.py",
+          "installed": "references/tlc/scripts/check_commit.py",
+          "sha256": "c4c10d5a4963e263997544705036eb2e7609d366c87542bcf0c994202d52f1ac",
+          "executable": true
+        },
+        {
+          "source": "scripts/check_proofs.py",
+          "installed": "references/tlc/scripts/check_proofs.py",
+          "sha256": "a73d6ed82d2ba374f482f3ce94c76126c9ac78018b2b827702e363fe012fe157",
+          "executable": true
+        },
+        {
+          "source": "scripts/fixtures/checks.md",
+          "installed": "references/tlc/scripts/fixtures/checks.md",
+          "sha256": "95d4dcd18d364d817b38f8a9adab9102db36964fd887310c6523311019e6bbb7"
+        },
+        {
+          "source": "scripts/fixtures/plan.md",
+          "installed": "references/tlc/scripts/fixtures/plan.md",
+          "sha256": "0b7e54bdcd223ae6a74a826d1e0b80e6afa5148cfcec190259819913389e7c14"
+        },
+        {
+          "source": "scripts/fixtures/proofs.md",
+          "installed": "references/tlc/scripts/fixtures/proofs.md",
+          "sha256": "4cc146b4bda2a319f0a6ee8ba1a70238aa9acd72bca9665703ff561feccaafd1"
+        },
+        {
+          "source": "scripts/fixtures/verification.md",
+          "installed": "references/tlc/scripts/fixtures/verification.md",
+          "sha256": "b29a20c9824b7511e4c133363e9578692df8ffc6e3cc0c81b02501964dd92360"
+        },
+        {
+          "source": "scripts/lean_config.py",
+          "installed": "references/tlc/scripts/lean_config.py",
+          "sha256": "3e8b1d3b52b9a1bb9616e2d0d4c126e3971510faf8f2e63c4193166ed7b9163b"
+        },
+        {
+          "source": "scripts/lessons.py",
+          "installed": "references/tlc/scripts/lessons.py",
+          "sha256": "a08986589f8dead357acab4c5d0716fb6c02e43e4dba2ed29d9984c5f2667248",
+          "executable": true
+        },
+        {
+          "source": "scripts/selftest.py",
+          "installed": "references/tlc/scripts/selftest.py",
+          "sha256": "f30badcb0e7d33189d8e593ffe3ac6bb9a1d24e3e1da68189e5844b22770b21d",
+          "executable": true
+        },
+        {
+          "source": "scripts/validate_checks.py",
+          "installed": "references/tlc/scripts/validate_checks.py",
+          "sha256": "f960e63ba197ac3a602525601d42f847f85be6d1192d18a89e6c7c76ea985508",
+          "executable": true
+        },
+        {
+          "source": "scripts/validate_verification.py",
+          "installed": "references/tlc/scripts/validate_verification.py",
+          "sha256": "0a72314aa10ee126d78791a90466a93282cb53b2f99061bc7df7744d2b7682af",
+          "executable": true
         }
-      ]
+      ],
+      "source_commit": "790fa0e270b08398d381de1d759c1883d7daf810"
     },
     {
       "name": "tlc-spec-driven",
       "category": "development",
       "source_path": "(development)/tlc-spec-driven",
       "installed_path": "00_skills/(development)/tlc-spec-driven",
-      "upstream_version": "4.0.0",
+      "upstream_version": "5.1.0",
       "files": [
         {
           "source": "SKILL.md",
           "installed": "references/tlc/UPSTREAM.md",
-          "sha256": "f027dbc42c6e9693598fbb55a7bcd16129b2c76e060c0680d8f0ae333c033ba8"
+          "sha256": "3a035f4ede6d38dac29b4712190514aa07ff9a8db4fb833762a6aae7b0e6e5bb"
         },
         {
           "source": "references/coding-principles.md",
@@ -5235,67 +5326,74 @@
         {
           "source": "references/design.md",
           "installed": "references/tlc/references/design.md",
-          "sha256": "6c9321f3175f5ce5b4bc62dd75d523ca86fa2222c3b66395c69c3825f8153bb4"
+          "sha256": "b4c719317c609a791d24e307f2524e65ca3df993c186b0324992ed525c7e2d75"
         },
         {
           "source": "references/discuss.md",
           "installed": "references/tlc/references/discuss.md",
-          "sha256": "690f5469c4d441e6163b786c053a69ce268c76b7a5c05afbad2ddd418a1d6065"
+          "sha256": "ade7d38e0c55922f3572d3d4df3c34fd31b3a9952463eef45610a046e952b697"
         },
         {
           "source": "references/implement.md",
           "installed": "references/tlc/references/implement.md",
-          "sha256": "d8cb3348e85adb7fb29c2403c108984cd5d8b11326326114f9f86c59fcc393d0"
+          "sha256": "741f46d04c0255cee833e7d7501846b11a9d149b537aed397c38a6ac91214877"
         },
         {
           "source": "references/lessons.md",
           "installed": "references/tlc/references/lessons.md",
-          "sha256": "0f5ccb922961c0ab72dbe3d975581475e03e68bc1b95004ecfbeaeaa0856045a"
+          "sha256": "37c89360f75105be97081d2eea270bad0abdbeca95390e393e8ab2b2fc7d353c"
         },
         {
           "source": "references/memory.md",
           "installed": "references/tlc/references/memory.md",
-          "sha256": "ade5d5550146767719c524ba3ef559bc5431c22a08fddce33bc35bc9e762bc38"
+          "sha256": "7a106fce7f986516cde5987af398a4a3b280d40cb21ff54da40829d847b91f8a"
+        },
+        {
+          "source": "references/review.md",
+          "installed": "references/tlc/references/review.md",
+          "sha256": "33da490b7816d4cb2da0251eb812e0f7f1765f1483600dc993ebeb3f1703fc18"
         },
         {
           "source": "references/specify.md",
           "installed": "references/tlc/references/specify.md",
-          "sha256": "7146a94355fad9364c5d94be582039d2cf465fb9defce7b20026621763eac817"
+          "sha256": "20d9a38100534c745abb109da2eaa8efbb4d2a23db9b13e924e08fed6dbc2ded"
         },
         {
           "source": "references/sub-agents.md",
           "installed": "references/tlc/references/sub-agents.md",
-          "sha256": "5059b7bdafb9628196de5c8eb3c7bfde21b66d5917362e68ce6433c5170d5683"
+          "sha256": "a2026b2dd32c6c0a7daa88950b93232ec5c91c0bd019a52af3b7e2d099a07488"
         },
         {
           "source": "references/tasks.md",
           "installed": "references/tlc/references/tasks.md",
-          "sha256": "5115932a9bbcd34c0f97ba52af06a7f3bae5d52aaee79c908053d8b1097b8c84"
+          "sha256": "25885c4c0e5deacaf5b345fab63eb005b4772919ff8a465da8ae8a7e86f1949a"
         },
         {
           "source": "references/validate.md",
           "installed": "references/tlc/references/validate.md",
-          "sha256": "663e76415a5d521a557ef5dd7bfacacc17e6eee8b0c26ac09b2f23dff14d8753"
+          "sha256": "0db99be0ec76f1c7180205a42fc90553187066b364ba49a2d72ed9e71c3e7ff9"
         },
         {
           "source": "references/verify-screens.md",
           "installed": "references/tlc/references/verify-screens.md",
-          "sha256": "87515b0b874de4f0480199c62c9a1ceaa32f5bfd85a490a104e93b992b9daec5"
+          "sha256": "3e7b8f8f9614517e13f00842c7f44615406afcbad6216215d4d7423a70eb1b2f"
         },
         {
           "source": "scripts/check_commit.py",
           "installed": "references/tlc/scripts/check_commit.py",
-          "sha256": "b6c3cb118df9ba5127c01614bf25741926ef5dfbb136b9f52f9846d2c956cf4b"
+          "sha256": "d572f54ebe9df1da88c5158641415b6dd0b3e6c781e876fec8da2e0bd8886e70",
+          "executable": true
         },
         {
           "source": "scripts/check_proofs.py",
           "installed": "references/tlc/scripts/check_proofs.py",
-          "sha256": "da845e7dd40a5434c842b7f313605eb1dce91ce1b5c2b5a568fa33929d7155a7"
+          "sha256": "999f9be772fa3edbf0eddc19bcc849e12115c4ba9a66b79bcb72f0fab5798085",
+          "executable": true
         },
         {
           "source": "scripts/fixtures/checks.md",
           "installed": "references/tlc/scripts/fixtures/checks.md",
-          "sha256": "d794e6fe5bb31f2f48bee4aa2392d330d689e9d3c6cce36e5fa9663651a96286"
+          "sha256": "95d4dcd18d364d817b38f8a9adab9102db36964fd887310c6523311019e6bbb7"
         },
         {
           "source": "scripts/fixtures/plan.md",
@@ -5305,55 +5403,50 @@
         {
           "source": "scripts/fixtures/proofs.md",
           "installed": "references/tlc/scripts/fixtures/proofs.md",
-          "sha256": "39850613662bb613f981a866fc66cf7e9f1f2327eec9c2032397d798d8d8a90f"
+          "sha256": "4cc146b4bda2a319f0a6ee8ba1a70238aa9acd72bca9665703ff561feccaafd1"
         },
         {
           "source": "scripts/fixtures/verification.md",
           "installed": "references/tlc/scripts/fixtures/verification.md",
-          "sha256": "f7fa0c4a9873859811266a951801a890236f7102cf46d5ffa64a4e363a68d106"
+          "sha256": "b29a20c9824b7511e4c133363e9578692df8ffc6e3cc0c81b02501964dd92360"
         },
         {
           "source": "scripts/lean_config.py",
           "installed": "references/tlc/scripts/lean_config.py",
-          "sha256": "2b08ab7ccc1ddb3603fa2158b6a8052689faeaafb1540aa638dfda94e9544a15"
+          "sha256": "a9c7048a6cba34a3207c0b22a51970889d0639cb7f7911df3dc6b1469eb3125e"
         },
         {
           "source": "scripts/lessons.py",
           "installed": "references/tlc/scripts/lessons.py",
-          "sha256": "70bc84c6e68c4a3b3e2de4b9a621ad0bf9cb953ddc9c8754d6b343b8c5aafa22"
-        },
-        {
-          "source": "scripts/mutate.py",
-          "installed": "references/tlc/scripts/mutate.py",
-          "sha256": "b2c5e39cc787c34fcb76c6413ea3491a70d9dea969e73cf1f50d6223d3d375f5"
-        },
-        {
-          "source": "scripts/runners.py",
-          "installed": "references/tlc/scripts/runners.py",
-          "sha256": "df8574f6fdecef4ed731a1435bf09ccb5eb9fb2fdd036dbbf02a18b228bf9ab9"
+          "sha256": "a08986589f8dead357acab4c5d0716fb6c02e43e4dba2ed29d9984c5f2667248",
+          "executable": true
         },
         {
           "source": "scripts/selftest.py",
           "installed": "references/tlc/scripts/selftest.py",
-          "sha256": "adffcc1a87b74deff7063a01d4c4591ca294da9c5d5c9fef6a0b27726ecb4d98"
+          "sha256": "acfae8553d33288d4c76151bb6cb1c78103d26db11b6a82c6b6592deaa0b2ac7",
+          "executable": true
         },
         {
           "source": "scripts/validate_spec.py",
           "installed": "references/tlc/scripts/validate_spec.py",
-          "sha256": "5bc094b031f89a2e776a4f5d74c05bddc836b2e3e757dfdaa4926bd9395d67b6"
+          "sha256": "5f004cbd8ee60dc4bfcbed66d387364f4675715423a28a5050710b1597a4486d",
+          "executable": true
         },
         {
           "source": "scripts/validate_tasks.py",
           "installed": "references/tlc/scripts/validate_tasks.py",
-          "sha256": "148f5235186f7a4f292c72f029e6ae0f8fe6570001a3f8fc9b32039ffb9aed93"
+          "sha256": "0cef7707ee36ff89b8af8fdbef21fdceb5439aa6c1d85eed0c1875da561f63bd",
+          "executable": true
         },
         {
           "source": "scripts/validate_verification.py",
           "installed": "references/tlc/scripts/validate_verification.py",
-          "sha256": "e3a263b759f9e27e2eaa1f18a27658bf33fd7e5139b19e3757be5540c6254a55"
+          "sha256": "e6fcadcc6066b29ff6caa2c25cc3a74dbab652a9f95d56663f70f0e5f69da1de",
+          "executable": true
         }
       ],
-      "source_commit": "ef2672d67adebb1fc95af83e25fcba4d8cce02a7",
+      "source_commit": "790fa0e270b08398d381de1d759c1883d7daf810",
       "content_hash": "2607b8b6bb30902138d36990787eeace56e72e125cbb21b1b6b7ffdb3dac139a"
     },
     {
@@ -5361,115 +5454,63 @@
       "category": "development",
       "source_path": "(development)/tlc-spec-lean",
       "installed_path": "00_skills/(development)/tlc-spec-lean",
-      "upstream_version": "2.0.0",
+      "upstream_version": "3.4.0",
       "files": [
         {
           "source": "SKILL.md",
           "installed": "references/tlc/UPSTREAM.md",
-          "sha256": "eaf3aa2f6255100cea7660d4e297923ad2f7212ccc3dace414bbeeb9243f4b5e"
+          "sha256": "9f74ef74fdb0a1761f59f96b5a2ad5a156bbfdf8750efd27e08ad21d11b93c04"
         },
         {
           "source": "references/build.md",
           "installed": "references/tlc/references/build.md",
-          "sha256": "f0efd670e6a9192e58556a52ce0c88e4e63d891d624a0fa4eff05e3f337e5e7e"
-        },
-        {
-          "source": "references/checks.md",
-          "installed": "references/tlc/references/checks.md",
-          "sha256": "8baf13f468d71e1f92c2c0b6a33b911c5a74f075f81cfcd6c290243df4138094"
+          "sha256": "f4ad344483bccb3490b133ba3084d049a43fde6761bf8c3d7e79228237a83ec7"
         },
         {
           "source": "references/memory.md",
           "installed": "references/tlc/references/memory.md",
-          "sha256": "10838a47c1593ad33712a952befa682da4069eec3beb71c25e9eb59f8f411bfa"
+          "sha256": "77a907d7895787e05a9f72124d20029adb2c2f5c4361637a68239217bef0817a"
         },
         {
           "source": "references/plan.md",
           "installed": "references/tlc/references/plan.md",
-          "sha256": "ab8f63a662d3c5cdc23e3b2e90de801d158cab536df75064edbeed4e3066ba82"
+          "sha256": "c130647c3980a39967357c1988a4f5f70b2f9a87e9bda2d52c0df7d0960a30cc"
         },
         {
-          "source": "references/verify-screens.md",
-          "installed": "references/tlc/references/verify-screens.md",
-          "sha256": "0fbee65c47780be7529091360f26504b887a84df4d649eb6e4cd9554ba261290"
-        },
-        {
-          "source": "references/verify.md",
-          "installed": "references/tlc/references/verify.md",
-          "sha256": "5ed9bb496eae575e70abfbf27505ed843e401f8b13b0a68f214815ca538c40d5"
+          "source": "references/review.md",
+          "installed": "references/tlc/references/review.md",
+          "sha256": "a3eb3b1e6fb16caf630cfe1d0974a458464904e72a88046265d363c65ba3e1d7"
         },
         {
           "source": "scripts/check_commit.py",
           "installed": "references/tlc/scripts/check_commit.py",
-          "sha256": "b6c3cb118df9ba5127c01614bf25741926ef5dfbb136b9f52f9846d2c956cf4b"
-        },
-        {
-          "source": "scripts/check_proofs.py",
-          "installed": "references/tlc/scripts/check_proofs.py",
-          "sha256": "3c2141c4217d71bd0a27f16835fb9b2fd86205af42c17d6cef4bda3a612c2cae"
-        },
-        {
-          "source": "scripts/fixtures/checks.md",
-          "installed": "references/tlc/scripts/fixtures/checks.md",
-          "sha256": "d794e6fe5bb31f2f48bee4aa2392d330d689e9d3c6cce36e5fa9663651a96286"
+          "sha256": "4e6620500b0687e88a64e08fc0d434a70e45a8f37a0bc5ba2735c198f99b00dc",
+          "executable": true
         },
         {
           "source": "scripts/fixtures/plan.md",
           "installed": "references/tlc/scripts/fixtures/plan.md",
-          "sha256": "d932d475f22e39b3eb0302690fd159b1ff0a934e5074071dfd606f67fe680b1c"
-        },
-        {
-          "source": "scripts/fixtures/proofs.md",
-          "installed": "references/tlc/scripts/fixtures/proofs.md",
-          "sha256": "39850613662bb613f981a866fc66cf7e9f1f2327eec9c2032397d798d8d8a90f"
-        },
-        {
-          "source": "scripts/fixtures/verification.md",
-          "installed": "references/tlc/scripts/fixtures/verification.md",
-          "sha256": "f7fa0c4a9873859811266a951801a890236f7102cf46d5ffa64a4e363a68d106"
+          "sha256": "ef1e3822e31d1715c5c09a74a74e40f0b9d031eda281f809b78ddc4e701c78e9"
         },
         {
           "source": "scripts/lean_config.py",
           "installed": "references/tlc/scripts/lean_config.py",
-          "sha256": "17011fb999ec35613fa963e1b182bd943349303cab80500861bd34e8762f948e"
-        },
-        {
-          "source": "scripts/lessons.py",
-          "installed": "references/tlc/scripts/lessons.py",
-          "sha256": "70bc84c6e68c4a3b3e2de4b9a621ad0bf9cb953ddc9c8754d6b343b8c5aafa22"
-        },
-        {
-          "source": "scripts/mutate.py",
-          "installed": "references/tlc/scripts/mutate.py",
-          "sha256": "87ae755a88dd83a9b3a2f58f43f4808dde06cc1debbf6382e7e9ddc1dddf3b61"
-        },
-        {
-          "source": "scripts/runners.py",
-          "installed": "references/tlc/scripts/runners.py",
-          "sha256": "ec95c220fb8b8d30176a7b0c6f16be676159937ceec2e54950d4754fe6a4f497"
+          "sha256": "4e2488fd4054b4c8bf75f9274966a089decc456f359613ca17bb8eaeed8e1aa4"
         },
         {
           "source": "scripts/selftest.py",
           "installed": "references/tlc/scripts/selftest.py",
-          "sha256": "82a2c8035df6e54e1cb3f96403ee0b2346d54d01c744d8e1370cbfbfd5137388"
-        },
-        {
-          "source": "scripts/validate_checks.py",
-          "installed": "references/tlc/scripts/validate_checks.py",
-          "sha256": "3857271fdda86297975498c90373f237d898118e5f1c2c54672f7ac7cf051a29"
+          "sha256": "d508d7fa022dbc1cbf388c55f28809426aa1dc50b6e91b29f8a2201f3a339f11",
+          "executable": true
         },
         {
           "source": "scripts/validate_plan.py",
           "installed": "references/tlc/scripts/validate_plan.py",
-          "sha256": "065f04f8612ac2bb29372da5cae80895d2677ea3b4de5491769733521076462e"
-        },
-        {
-          "source": "scripts/validate_verification.py",
-          "installed": "references/tlc/scripts/validate_verification.py",
-          "sha256": "7caa5b3492b32c2d2f889326e0bf1d27cb5100f5b8a32e4bc3f02363eb81d1b4"
+          "sha256": "010ef920afa219e5769b5cfce3775071132bb4f5ea0d8f5c59b73116385cf9ef",
+          "executable": true
         }
       ],
-      "source_commit": "2fca1d19753fa8ec2a3449371b97e4830544461a",
+      "source_commit": "790fa0e270b08398d381de1d759c1883d7daf810",
       "content_hash": "409d8a43d022e2d15d03927bdc062032cf7331da6aab7b8f3de4b95f7a0d666a"
     },
     {
@@ -5617,6 +5658,106 @@
           "source": "references/document-format.md",
           "installed": "references/tlc/references/document-format.md",
           "sha256": "c5264ea5451d3ca4479252e8e8563a324de4d6dabe7280bf4f462727e862c63d"
+        }
+      ]
+    },
+    {
+      "name": "tlc-tickets",
+      "category": "development",
+      "source_path": "(development)/tlc-tickets",
+      "installed_path": "00_skills/(development)/tlc-tickets",
+      "upstream_version": "1.1.1",
+      "source_commit": "790fa0e270b08398d381de1d759c1883d7daf810",
+      "files": [
+        {
+          "source": "SKILL.md",
+          "installed": "references/tlc/UPSTREAM.md",
+          "sha256": "0180ed9ea2f848210707339dd9ec17874676ecf0e9ec9b58da2511049092b106"
+        },
+        {
+          "source": "references/sizing.md",
+          "installed": "references/tlc/references/sizing.md",
+          "sha256": "f35b49614eae5989464f882f5be8bf497822a9d83afc28c411de4cb1e6526b23"
+        },
+        {
+          "source": "references/ticket.md",
+          "installed": "references/tlc/references/ticket.md",
+          "sha256": "34bfa285132b33f9daa16dc12c6bf3f91c36848a5d164737d792199930b56b1d"
+        },
+        {
+          "source": "scripts/validate_tickets.py",
+          "installed": "references/tlc/scripts/validate_tickets.py",
+          "sha256": "209feee0eff2b5d04ec4a119a703fec4f1460d01777ddc1c834aa00250b4bdbb",
+          "executable": true
+        }
+      ]
+    },
+    {
+      "name": "skill-validator",
+      "category": "creation",
+      "source_path": "(creation)/skill-validator",
+      "installed_path": "00_skills/(creation)/skill-validator",
+      "upstream_version": "2.1.0",
+      "source_commit": "790fa0e270b08398d381de1d759c1883d7daf810",
+      "files": [
+        {
+          "source": "SKILL.md",
+          "installed": "references/tlc/UPSTREAM.md",
+          "sha256": "f1e5d58cbcd43c5c07c11f2b8b8cf9fb7b3ea1f477fcffe8394810239d52d071"
+        },
+        {
+          "source": "references/scoring-rubric.md",
+          "installed": "references/tlc/references/scoring-rubric.md",
+          "sha256": "32a4bb021b7bb107aef9f2ffd009216954fb7acd7b31491d855947fd35545d61"
+        },
+        {
+          "source": "scripts/score_skill.py",
+          "installed": "references/tlc/scripts/score_skill.py",
+          "sha256": "471d49deb0047f7c83b9dfa328570116ca6ffdfe5d21f0fa8e5f4b8b30ddf05f",
+          "executable": true
+        },
+        {
+          "source": "scripts/selftest.py",
+          "installed": "references/tlc/scripts/selftest.py",
+          "sha256": "91112d17a3456431f5e3245980f05f3680ddfc405f60175c47579db38997e642",
+          "executable": true
+        }
+      ]
+    },
+    {
+      "name": "tlc-trace",
+      "category": "development",
+      "source_path": "(development)/tlc-trace",
+      "installed_path": "00_skills/(development)/tlc-trace",
+      "upstream_version": "1.3.0",
+      "source_commit": "790fa0e270b08398d381de1d759c1883d7daf810",
+      "files": [
+        {
+          "source": "SKILL.md",
+          "installed": "references/tlc/UPSTREAM.md",
+          "sha256": "37be22b3d4d96d7d0deb461187f47ba92c58e61961f7d69754e602bb9010d640"
+        },
+        {
+          "source": "references/block.md",
+          "installed": "references/tlc/references/block.md",
+          "sha256": "ff06302c59304b4bfc0690ad067785c8eaa37d312293bc2280fd2a5d92a1db0a"
+        },
+        {
+          "source": "references/briefs.md",
+          "installed": "references/tlc/references/briefs.md",
+          "sha256": "c09e362451c38021a41c2c8b877319692693e740128d761106cc8e4494f0c68c"
+        },
+        {
+          "source": "scripts/pr_block.py",
+          "installed": "references/tlc/scripts/pr_block.py",
+          "sha256": "e8da9ff46a42f5c5698418d355794cd7ac5036bca6ec34d32438524a42e1f4e3",
+          "executable": true
+        },
+        {
+          "source": "scripts/selftest.py",
+          "installed": "references/tlc/scripts/selftest.py",
+          "sha256": "870716016938a801ae2e42845ef6a859494b2053c97bfd0ac23bb2f0c8f1013f",
+          "executable": true
         }
       ]
     }

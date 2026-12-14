@@ -1,9 +1,9 @@
 # Skills canônicas
 
-Updated: 2026-11-25
+Updated: 2026-12-12
 Entry point: [contrato](STANDARD.md), [catálogo](catalog.json), [esteira](../quality/README.md).
 
-373 pacotes canônicos. Adaptações herdam AGENTS.md; disponibilidade externa deve ser comprovada ao executar.
+399 pacotes canônicos. Adaptações herdam AGENTS.md; disponibilidade externa deve ser comprovada ao executar.
 
 ## agent-memory
 
@@ -83,6 +83,7 @@ Entry point: [contrato](STANDARD.md), [catálogo](catalog.json), [esteira](../qu
 - [skill-factory]((creation)/skill-factory/SKILL.md) — Create, refactor and validate workspace skills with precise routing. Use for criar or refatorar skills. Do NOT use for agent identities.
 - [skill-factory-generator]((creation)/skill-factory-generator/SKILL.md) — Generate a bounded reusable skill package with routing and verifiable gates. Use for skill generation. Do NOT use for unrelated coding.
 - [skill-hardener]((creation)/skill-hardener/SKILL.md) — Harden skills with contracts, forbidden actions and quality gates. Use for skill hardening. Do NOT use for unrelated coding.
+- [skill-validator]((creation)/skill-validator/SKILL.md) — Estimates a skill TrustScore from security and quality checks and reports what blocks the merge. Use for "validar skill", "avaliar skill", "score this skill". Do NOT use to create a skill, review application code, or explain a TrustScore the CI already produced.
 - [subagent-creator]((creation)/subagent-creator/SKILL.md) — Design bounded lenses of codenavi-agent with one deliverable and a verdict. Use for verifier or audit units. Do NOT use to create agent identities.
 - [universal-project-factory]((creation)/universal-project-factory/SKILL.md) — Plan and generate sandbox-first projects from zero to production for any stack. Use for project generation. Do NOT use for ordinary one-off coding.
 
@@ -190,17 +191,19 @@ Entry point: [contrato](STANDARD.md), [catálogo](catalog.json), [esteira](../qu
 - [si-system-composition]((development)/si-system-composition/SKILL.md) — Split, embed or extend an AI system on a written contract. Use for integration or rollout. Do NOT use for drive-by rewrites.
 - [simulator-ai]((development)/simulator-ai/SKILL.md) — Build a governed AI medical simulator. Use for simulator construction. Never hallucinates or invents results; do NOT use for unrelated stacks.
 - [solve-problems]((development)/solve-problems/SKILL.md) — Fix defects across any language without changing project architecture. Use for defect fixes. Do NOT use for unrelated stacks or deployment.
-- [spec-driven]((development)/spec-driven/SKILL.md) — Tech Lead Club spec-driven 4.0.0: Specify, Design, Tasks, Execute with EARS criteria, proof commands, mutation checks and capture-based screen verification. Use for "spec-driven", "specify feature", "implement", "verify work", design and atomic tasks. Do NOT use for pure architecture decomposition or standalone technical design documents.
+- [spec-driven]((development)/spec-driven/SKILL.md) — Tech Lead Club spec-driven 5.1.0: Specify, Design, Tasks, Execute with EARS criteria, vertical slices and a commit each. Use for "spec-driven", "specify feature", "implement", "verify work". Do NOT use for pure architecture decomposition or standalone technical design documents.
 - [spec-driven-eval]((development)/spec-driven-eval/SKILL.md) — Grade how fully an implementation fulfills a PRD, with one comparable score.
-- [spec-driven-lean]((development)/spec-driven-lean/SKILL.md) — Tech Lead Club spec-lean 2.0.0: freeze observable obligations in plan and proof-backed checks, then build and verify mutations and screens. Use for "spec-driven-lean", "plan feature", "write the checks", "build this plan", "verify work". Do NOT use for standalone design documents, architecture decomposition or work with an existing task list.
+- [spec-driven-lean]((development)/spec-driven-lean/SKILL.md) — Tech Lead Club spec-lean 3.4.0: one reviewed plan, a slice-by-slice build, then one review and a fix pass. Use for "spec-driven-lean", "plan feature", "build this plan". Do NOT use for standalone design documents, architecture decomposition, or work that already has a task list.
 - [specs]((development)/specs/SKILL.md) — Require a spec before implementation: scope, checks, risks. Use for pre-implementation contracts. Do NOT use to override approved requirements.
 - [staff-tdd-code-builder]((development)/staff-tdd-code-builder/SKILL.md) — Create or change code from an architecture plan using TDD by default. Use for TDD builds from a plan. Do NOT use for unrelated stacks or deployment.
 - [tlc-discover]((development)/tlc-discover/SKILL.md) — Interview an unshaped idea into a verdict and design doc. Use for 'should we build this' or discovery. Do NOT use to cut tasks or implement.
 - [tlc-implement]((development)/tlc-implement/SKILL.md) — Implement planned work: extract a checklist, build it, prove each check. Use for 'build this ticket'. Do NOT use to design the work.
 - [tlc-plan]((development)/tlc-plan/SKILL.md) — Turn a decided PRD or design doc into tasks with observable criteria. Use for task cutting. Do NOT use for discovery or implementation.
 - [tlc-prd]((development)/tlc-prd/SKILL.md) — Interview an idea into a PRD: problem, success, boundaries, journeys. Use for 'write the PRD'. Do NOT use to design solutions or cut tasks.
-- [tlc-spec-driven]((development)/tlc-spec-driven/SKILL.md) — Tech Lead Club spec-driven 4.0.0: Specify, Design, Tasks, Execute with EARS criteria, proof commands, mutation checks and capture-based screen verification. Use for "tlc-spec-driven", "specify feature", "implement", "verify work", design and atomic tasks. Do NOT use for pure architecture decomposition or standalone technical design documents.
-- [tlc-spec-lean]((development)/tlc-spec-lean/SKILL.md) — Tech Lead Club spec-lean 2.0.0: freeze observable obligations in plan and proof-backed checks, then build and verify mutations and screens. Use for "tlc-spec-lean", "plan feature", "write the checks", "build this plan", "verify work". Do NOT use for standalone design documents, architecture decomposition or work with an existing task list.
+- [tlc-spec-driven]((development)/tlc-spec-driven/SKILL.md) — Tech Lead Club spec-driven 5.1.0: Specify, Design, Tasks, Execute with EARS criteria, vertical slices and a commit each. Use for "tlc-spec-driven", "specify feature", "implement", "verify work". Do NOT use for pure architecture decomposition or standalone technical design documents.
+- [tlc-spec-lean]((development)/tlc-spec-lean/SKILL.md) — Tech Lead Club spec-lean 3.4.0: one reviewed plan, a slice-by-slice build, then one review and a fix pass. Use for "tlc-spec-lean", "plan feature", "build this plan". Do NOT use for standalone design documents, architecture decomposition, or work that already has a task list.
+- [tlc-tickets]((development)/tlc-tickets/SKILL.md) — Turns a design doc, spec, PRD or conversation into board tickets (Linear, Jira, GitHub Issues).
+- [tlc-trace]((development)/tlc-trace/SKILL.md) — Keeps a ticket, its design doc and its pull request description aligned. Use for "tlc-trace", "start PROJ-88", "fix #45". Do NOT use for creating tickets, planning the work, or building the change.
 - [typesafe-ai]((development)/typesafe-ai/SKILL.md) — Build AI features with TypeSafe models (Jev): typed judgments as code primitives. Use for programmable AI decisions. Do NOT use for unrelated stacks.
 - [unique-environment-auditor]((development)/unique-environment-auditor/SKILL.md) — Audit an environment inventory for conflicting versions and unmet runtime needs. Use for environment audits. Do NOT use for unrelated stacks.
 - [wordpress-expert]((development)/wordpress-expert/SKILL.md) — Staff-level WordPress super-skill: site mapping, clean-code changes, plugins, themes. Use for WordPress work. Do NOT use for unrelated stacks.
@@ -352,10 +355,14 @@ Entry point: [contrato](STANDARD.md), [catálogo](catalog.json), [esteira](../qu
 
 - [approval-governance-auditor]((security)/approval-governance-auditor/SKILL.md) — Validate approval scope, expiry, audit trail.
 - [approval-requester]((security)/approval-requester/SKILL.md) — Determine approvals, create requests, track status.
+- [authorized-security-test-map]((security)/authorized-security-test-map/SKILL.md) — Map an authorized security test to evidence, CVSS and five whys. Use for pentest findings. Do NOT use for exploits, payloads or unauthorized access.
+- [aws-security-posture-map]((security)/aws-security-posture-map/SKILL.md) — Map IAM, network exposure and Security Hub evidence to AWS controls. Use for AWS posture. Do NOT use for architecture design or exploit writing.
 - [cve-advisory-sync]((security)/cve-advisory-sync/SKILL.md) — Refresh an advisory dataset from authorized OSV/GHSA/NVD. Use for CVE base sync. Do NOT use for assessments (vuln-obsol-recon) or patching.
+- [cve-cvss-exposure-map]((security)/cve-cvss-exposure-map/SKILL.md) — Prioritize a known CVE using CVSS, EPSS, KEV and reachability. Use for exposure priority. Do NOT use for advisory sync, patching or exploit writing.
 - [cve-remediation]((security)/cve-remediation/SKILL.md) — Fix a known dependency CVE/GHSA with the smallest compatible change. Use for 'corrigir esta CVE'. Do NOT use for discovery (vuln-obsol-recon).
 - [enterprise-security-auditor]((security)/enterprise-security-auditor/SKILL.md) — Audit repo and integration security from trust boundaries. Use for security audits. Do NOT use outside authorized scope or to expose secrets.
 - [eol-advisory-sync]((security)/eol-advisory-sync/SKILL.md) — Refresh end-of-life metadata from endoflife.date and maintainers. Use for EOL base sync. Do NOT use for CVE sync or patching.
+- [git-appsec-quality]((security)/git-appsec-quality/SKILL.md) — Review Git and application security quality, including AI-written code. Use for repo security quality. Do NOT use for exploit writing or AWS review.
 - [kinghost-security-expert]((security)/kinghost-security-expert/SKILL.md) — KingHost security: malware scans, quarantine, WAF, SSL. Use for KingHost security. Do NOT use outside authorized scope or to expose secrets.
 - [local-secret-vault]((security)/local-secret-vault/SKILL.md) — Read authorized local credential vaults, exposing only masked metadata. Use for local vault access. Do NOT use outside scope or to expose secrets.
 - [mantis-architecture]((security)/mantis-architecture/SKILL.md) — Build the Mantis knowledge base (architecture, entities, vulnerabilities). Use at the start of a review loop. Do NOT use for threat models or plans.
@@ -377,6 +384,12 @@ Entry point: [contrato](STANDARD.md), [catálogo](catalog.json), [esteira](../qu
 - [mantis-summarize]((security)/mantis-summarize/SKILL.md) — Generate security summaries per directory before planning. Use at the start of a review campaign. Do NOT use for reviews or patches.
 - [mantis-threat-model]((security)/mantis-threat-model/SKILL.md) — Synthesize trust boundaries, attack surfaces and attackers into a living threat model. Use for KB stage B. Do NOT use for source analysis.
 - [mcp-poisoning-evaluator]((security)/mcp-poisoning-evaluator/SKILL.md) — Evaluate MCP descriptions and responses for injection and poisoning. Use for MCP reviews. Do NOT use outside authorized scope or to expose secrets.
+- [owasp-ai]((security)/owasp-ai/SKILL.md) — Map an LLM feature to OWASP LLM Top 10 2025. Use for OWASP de IA. Do NOT use for jailbreaks or exploits.
+- [owasp-aws]((security)/owasp-aws/SKILL.md) — Map IAM and Security Hub evidence to OWASP Top 10 2025. Use for OWASP na AWS. Do NOT use for exploit writing.
+- [owasp-backend]((security)/owasp-backend/SKILL.md) — Map a service to OWASP API Top 10 2023 and ASVS 5. Use for OWASP backend. Do NOT use for exploit writing.
+- [owasp-control-map]((security)/owasp-control-map/SKILL.md) — Route an OWASP review to backend, frontend, DevOps, AI or AWS. Use for revisão OWASP. Do NOT use for exploit writing.
+- [owasp-devops]((security)/owasp-devops/SKILL.md) — Map a pipeline to OWASP Top 10 2025 supply chain and integrity. Use for OWASP DevOps. Do NOT use for exploit writing.
+- [owasp-frontend]((security)/owasp-frontend/SKILL.md) — Map a web UI to ASVS 5 frontend sections and Top 10 2025. Use for OWASP frontend. Do NOT use for exploit writing.
 - [package-trust-engineer]((security)/package-trust-engineer/SKILL.md) — Verify packages, manifests, quarantine and promotion. Use for package trust checks. Do NOT use outside authorized scope or to expose secrets.
 - [pentests-expert]((security)/pentests-expert/SKILL.md) — Return impact, a control question, evidence and a fix. Use for pentests-expert or a security checklist. Do NOT use for payloads, exploit commands or reproduction.
 - [policy-bypass-evaluator]((security)/policy-bypass-evaluator/SKILL.md) — Check policy boundaries reject bypass attempts. Use for bypass evaluations. Do NOT use outside authorized scope or to expose secrets.
@@ -387,23 +400,13 @@ Entry point: [contrato](STANDARD.md), [catálogo](catalog.json), [esteira](../qu
 - [secret-redaction-specialist]((security)/secret-redaction-specialist/SKILL.md) — Detect and redact sensitive data without exposing raw values. Use for secret redaction. Do NOT use outside authorized scope or to expose secrets.
 - [security-audit]((security)/security-audit/SKILL.md) — Detect security risks and possible secrets without exposing values. Use for security audits. Do NOT use outside authorized scope or to expose secrets.
 - [security-best-practices]((security)/security-best-practices/SKILL.md) — Review secure-by-default code (Java, Spring, Angular, Python, JS, Go). Use for secure coding. Do NOT use for PR diffs (revisar-seguranca-pr).
+- [security-failure-map]((security)/security-failure-map/SKILL.md) — Map a security failure across CVE, Git, AWS and an authorized test. Use for mapear falhas de segurança. Do NOT use for exploit writing or payloads.
 - [security-ownership-map]((security)/security-ownership-map/SKILL.md) — Map git ownership: people-to-file, bus factor, orphaned sensitive code. Use for bus-factor checks. Do NOT use for threat models.
 - [security-threat-model]((security)/security-threat-model/SKILL.md) — Repo-grounded threat model: trust boundaries, assets, attackers, abuse paths. Use for threat modeling. Do NOT use for architecture summaries.
 - [supply-chain-auditor]((security)/supply-chain-auditor/SKILL.md) — Audit dependency provenance and release integrity. Use for supply-chain audits. Do NOT use outside authorized scope or to expose secrets.
 - [threat-modeler]((security)/threat-modeler/SKILL.md) — Produce AEOS threat models for prompt injection, tool poisoning and secret leakage. Use for AEOS threat models. Do NOT use outside authorized scope.
 - [vuln-obsol-recon]((security)/vuln-obsol-recon/SKILL.md) — Assess CVE and EOL risk. Use for CVE checks. Do NOT use for base sync, patching or invented versions without manifests/runtime evidence.
 
-- [authorized-security-test-map]((security)/authorized-security-test-map/SKILL.md) — Map an authorized security test to evidence, CVSS and five whys.
-- [aws-security-posture-map]((security)/aws-security-posture-map/SKILL.md) — Map IAM, network exposure and Security Hub evidence to AWS controls.
-- [cve-cvss-exposure-map]((security)/cve-cvss-exposure-map/SKILL.md) — Prioritize a known CVE using CVSS, EPSS, KEV and reachability.
-- [git-appsec-quality]((security)/git-appsec-quality/SKILL.md) — Review Git and application security quality, including AI-written code.
-- [owasp-ai]((security)/owasp-ai/SKILL.md) — Map an LLM feature to OWASP LLM Top 10 2025.
-- [owasp-aws]((security)/owasp-aws/SKILL.md) — Map IAM and Security Hub evidence to OWASP Top 10 2025.
-- [owasp-backend]((security)/owasp-backend/SKILL.md) — Map a service to OWASP API Top 10 2023 and ASVS 5.
-- [owasp-control-map]((security)/owasp-control-map/SKILL.md) — Route an OWASP review to backend, frontend, DevOps, AI or AWS.
-- [owasp-devops]((security)/owasp-devops/SKILL.md) — Map a pipeline to OWASP Top 10 2025 supply chain and integrity.
-- [owasp-frontend]((security)/owasp-frontend/SKILL.md) — Map a web UI to ASVS 5 frontend sections and Top 10 2025.
-- [security-failure-map]((security)/security-failure-map/SKILL.md) — Map a security failure across CVE, Git, AWS and an authorized test.
 ## synthetic-data
 
 - [data-designer]((synthetic-data)/data-designer/SKILL.md) — Build a synthetic dataset with Data Designer. Use for synthetic data or a data-designer pipeline. Do NOT use for real PHI.
