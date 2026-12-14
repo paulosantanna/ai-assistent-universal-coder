@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.16",
-  "reviewed_at": "2026-11-16T12:45:00Z",
-  "aligned_upstream": "a5ad1714f00c9f7fde980cab0ea1d6dc6d414fd2",
+  "version": "2026.12.14",
+  "reviewed_at": "2026-12-14T20:00:00Z",
+  "aligned_upstream": "bcee624f7732fd29d7fea9a3256a4aa9d3a9bbe3",
   "upstream": "https://api.github.com/repos/semgrep/semgrep-rules/commits/develop",
   "rules": [
     {

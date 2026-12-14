@@ -12,7 +12,7 @@ python quality/validate.py --runtime
 python quality/upstream.py
 ```
 
-O parser YAML6.0.3 usa hashes oficiais do PyPI, sem dependências transitivas. O comando de unittest testa os gates com entradas válidas e mutações inválidas. validate grava `.aeos/quality/report.json` e `summary.md`: catálogo, hashes, modularidade, distribuição, revisões de skills novas/alteradas, código Python/JavaScript e contratos de servidores. upstream consulta o TLC oficial e registra o commit observado e novidades; erro de rede ou padrão desconhecido é falha, nunca “atualizado”. Nenhum comando imprime valores de credenciais.
+O parser YAML 6.0.4 usa hashes oficiais do PyPI, sem dependências transitivas. O comando de unittest testa os gates com entradas válidas e mutações inválidas. validate grava `.aeos/quality/report.json` e `summary.md`: catálogo, hashes, modularidade, distribuição, revisões de skills novas/alteradas, código Python/JavaScript e contratos de servidores. upstream consulta o TLC oficial e registra o commit observado e novidades; erro de rede ou padrão desconhecido é falha, nunca “atualizado”. Nenhum comando imprime valores de credenciais.
 
 ## Regras e cobertura
 
