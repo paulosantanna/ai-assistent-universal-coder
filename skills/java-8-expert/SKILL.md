@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [java-8-expert](../../00_skills/(development)/java-8-expert/SKILL.md).

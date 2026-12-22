@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # core-web-vitals
 
 Read and follow `00_skills/(performance)/core-web-vitals/SKILL.md` and its relevant local modules.

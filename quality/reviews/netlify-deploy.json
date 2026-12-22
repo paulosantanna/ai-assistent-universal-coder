@@ -1,0 +1,25 @@
+{
+  "skill": "netlify-deploy",
+  "package_hash": "3074c83cbbf2cfd38ce0c24e33d6e37da677615e37014c4b168cd82ddbbcb590",
+  "positive_triggers": [
+    "Deploy web projects to Netlify via the CLI",
+    "including previews",
+    "Use for Netlify deploys"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(cloud)/netlify-deploy"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # compliance-audit-exporter
 
 Read and follow `00_skills/(quality)/compliance-audit-exporter/SKILL.md` and its relevant local modules.

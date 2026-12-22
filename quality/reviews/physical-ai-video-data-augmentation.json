@@ -1,6 +1,6 @@
 {
   "skill": "physical-ai-video-data-augmentation",
-  "package_hash": "ff8715ce5e369347c18cea567448cce13bd126caa573714c8b7eba51c151445b",
+  "package_hash": "e9ab50a644a45146038e9aab224a9c74c59cf8e7835cab10e8fe9fc0c8207740",
   "positive_triggers": [
     "video augmentation",
     "cosmos",
@@ -11,13 +11,17 @@
     "VSS search",
     "clinical imaging"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(synthetic-data)/physical-ai-video-data-augmentation"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

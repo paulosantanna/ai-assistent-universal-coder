@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [architecture-knowledge-management](../../00_skills/(architecture)/architecture-knowledge-management/SKILL.md).

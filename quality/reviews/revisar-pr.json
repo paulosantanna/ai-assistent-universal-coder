@@ -1,0 +1,25 @@
+{
+  "skill": "revisar-pr",
+  "package_hash": "60023f83dd6105eee5ecc75891525e9ae6b1e60e1f3527aec3d83c2f9ff2aab0",
+  "positive_triggers": [
+    "Review a PR diff against requirements",
+    "conventions",
+    "ranked findings"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/revisar-pr"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

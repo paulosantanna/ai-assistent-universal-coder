@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # rag-blueprint
 
 Read and follow `00_skills/(rag-systems)/rag-blueprint/SKILL.md` and its relevant local modules.

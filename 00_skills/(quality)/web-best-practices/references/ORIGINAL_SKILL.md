@@ -11,6 +11,20 @@ metadata:
 
 Modern web development standards based on Lighthouse best practices audits. Covers security, browser compatibility, and code quality patterns.
 
+## Contents
+
+- Security
+- Browser compatibility
+- Deprecated APIs
+- Console & errors
+- Source maps
+- Performance best practices
+- Code quality
+- Permissions & privacy
+- Audit checklist
+- Tools
+- References
+
 ## Security
 
 ### HTTPS everywhere

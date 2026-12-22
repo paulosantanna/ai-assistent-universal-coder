@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Superficie de modelo
 
 Governance: CodENavi Full Workspace v2 (BRIEFING→DEBRIEF); skill of `codenavi-agent`; inherits `AGENTS.md`. Lenses are internal; no new agent identities; no bypass of secret or permission gates.
@@ -21,7 +23,7 @@ Prompt, temperatura, janela de contexto ou chamada de API. Nao usar para RAG, gr
 ## Fluxo
 
 1. Leia [procedure](references/procedure.md) e [provenance](references/provenance.md). Pinos em `si-language-surfaces`.
-2. Classifique o pedido com `si-ai-security` `scripts/boundary.py`. `blocked` encerra.
+2. Classifique o pedido com `boundary.py` of skill `si-ai-security`. `blocked` encerra.
 3. Grave o id do modelo e o limite de contexto lido na pagina do provedor. Sem pagina, o limite fica `uncertain`. Nao invente o inteiro.
 4. Temperatura 0 para extracao. Outro valor so se a spec pedir. Nao prometa igualdade bit a bit entre provedores.
 5. O prompt leva contrato, evidencia, schema e recusa. Segredo fica no provedor de runtime.
@@ -37,7 +39,7 @@ Injecaode prompt, custo e vazamento. Falha: pare no campo ausente.
 
 ## Verificacao
 
-Rubrica de `si-curriculum-index` `scripts/rubric.py`. Abaixo de 9.8 replaneja. Nao afrouxe o teste para ficar verde.
+Rubrica de `rubric.py` of skill `si-curriculum-index`. Abaixo de 9.8 replaneja. Nao afrouxe o teste para ficar verde.
 
 ## Response
 

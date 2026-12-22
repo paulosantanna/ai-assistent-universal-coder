@@ -1,0 +1,25 @@
+{
+  "skill": "gh-address-comments",
+  "package_hash": "4e4f4b49b02234d92c4b5b6b660ae7d46dfd6dc7f27847f904137159d820f2cf",
+  "positive_triggers": [
+    "Address review comments on the open GitHub PR of this branch via gh CLI",
+    "Use for 'address PR comments'",
+    "Address"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/gh-address-comments"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

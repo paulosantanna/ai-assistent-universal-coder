@@ -1,0 +1,25 @@
+{
+  "skill": "expansion-retention",
+  "package_hash": "ed47778f52e7e474e894ee610f5625bd7ef32f217455e66ea82f1152aa403155",
+  "positive_triggers": [
+    "Reduce churn",
+    "grow expansion revenue",
+    "customer success"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/expansion-retention"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

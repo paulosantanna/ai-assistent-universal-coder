@@ -1,0 +1,25 @@
+{
+  "skill": "rails-dev",
+  "package_hash": "68b4026207704258dce7f8f8be262143f74cadb04e884602df6c78ae90953343",
+  "positive_triggers": [
+    "Rails conventions (rich models",
+    "concerns",
+    "Minitest)"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/rails-dev"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

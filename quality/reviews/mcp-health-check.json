@@ -1,0 +1,25 @@
+{
+  "skill": "mcp-health-check",
+  "package_hash": "9d41f26f83c375fd2d6f7397573da8b046df11275a3c68095c23ca73eb667740",
+  "positive_triggers": [
+    "Validate MCP runtime health",
+    "capabilities",
+    "security posture"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/mcp-health-check"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -1,6 +1,6 @@
 {
   "skill": "nemo-rl-session-memory",
-  "package_hash": "7ac59ad750ede5d75f4745fb1a6fd816f4d7d82f705208f2fda7af5b0c5de405",
+  "package_hash": "e5556dc0ffd54282f81864bc3c90cdc5bb38779e7ece4d1ff37aeb0dffd193ae",
   "positive_triggers": [
     "session memory",
     "handoff",
@@ -11,13 +11,17 @@
     "short one-off commands",
     "secret storage"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(agent-memory)/nemo-rl-session-memory"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

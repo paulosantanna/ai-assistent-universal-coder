@@ -1,0 +1,25 @@
+{
+  "skill": "docs-writer",
+  "package_hash": "f7f2b6ed475c1ef391eae76eb55dbe5a24c46a9691d80c48ee593a80a4520aa2",
+  "positive_triggers": [
+    "edit docs for structure",
+    "accuracy",
+    "Use for docs"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/docs-writer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

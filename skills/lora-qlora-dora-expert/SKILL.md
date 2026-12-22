@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [lora-qlora-dora-expert](../../00_skills/(development)/lora-qlora-dora-expert/SKILL.md).

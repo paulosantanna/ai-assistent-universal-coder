@@ -1,5 +1,9 @@
 <!-- Package: 00_skills/(gtm)/ai-cold-outreach; relative command/resource examples resolve from that package or workspace root. -->
 
+## Contents
+
+- The AI Outreach Stack
+
 ## The AI Outreach Stack
 
 The modern cold outreach system is a six-stage pipeline. Each stage has specific tools, metrics, and failure modes.

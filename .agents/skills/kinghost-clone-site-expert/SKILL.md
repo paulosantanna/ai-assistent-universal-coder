@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # kinghost-clone-site-expert
 
 Read and follow `00_skills/(cloud)/kinghost-clone-site-expert/SKILL.md` and its relevant local modules.

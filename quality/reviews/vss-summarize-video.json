@@ -1,6 +1,6 @@
 {
   "skill": "vss-summarize-video",
-  "package_hash": "db4df7e2fd610ec8557a12afd518898f996d844cfaa04efcfad35ff99cdf7494",
+  "package_hash": "b6a99aeb6b3fd7b57901ec0de79a38d418e296578de79a72d4260532c1f2927c",
   "positive_triggers": [
     "vss summarize",
     "summarize",
@@ -11,13 +11,17 @@
     "analytics SQL",
     "DeepStream pipeline authoring"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(video-analytics)/vss-summarize-video"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

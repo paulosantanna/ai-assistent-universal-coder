@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # deploy-expert-unique
 
 Read and follow `00_skills/(development)/deploy-expert-unique/SKILL.md` and its relevant local modules.

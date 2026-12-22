@@ -1,0 +1,25 @@
+{
+  "skill": "supply-chain-auditor",
+  "package_hash": "9e11744355fc0d44e9b4267742af790feddc2259951d8eb73163d560103d615d",
+  "positive_triggers": [
+    "Audit dependency provenance",
+    "release integrity",
+    "Use for supply-chain audits"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/supply-chain-auditor"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

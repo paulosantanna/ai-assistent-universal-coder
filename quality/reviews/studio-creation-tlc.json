@@ -1,0 +1,25 @@
+{
+  "skill": "studio-creation-tlc",
+  "package_hash": "874d9c9c11e3b74162626002e5cfb86ee91ffb157045d988fe2b8d224ec066c3",
+  "positive_triggers": [
+    "TLC rule for Dark Videos media (spec-driven",
+    "Spotify)",
+    "Use for media creation with a role skill"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/studio-creation-tlc"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

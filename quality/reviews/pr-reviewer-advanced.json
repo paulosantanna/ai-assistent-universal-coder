@@ -1,0 +1,25 @@
+{
+  "skill": "pr-reviewer-advanced",
+  "package_hash": "bc96d8122e0eeb7cc543c0c60e670f563ee5f78ac333c5560a86df8cd341493f",
+  "positive_triggers": [
+    "Perform severity-ranked",
+    "evidence-backed PR reviews",
+    "Use for deep PR reviews"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/pr-reviewer-advanced"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -12,6 +12,8 @@ metadata:
 
 Canonical contract: [the-fool](../../00_skills/(decision-making)/the-fool/SKILL.md).
 
+This gate runs inside the RLAIF workspace memory loop. Read `.notebook/rlaif-digest.md` first.
+
 Read that file and only the linked modules needed for this task. All resources and substantive instructions are in its canonical package.
 
 Governance: CodENavi Full Workspace v2. One agent: `codenavi-agent`.

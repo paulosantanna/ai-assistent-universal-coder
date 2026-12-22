@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { pack } from '../content/pack'
 
 const kindLabel: Record<string, string> = {

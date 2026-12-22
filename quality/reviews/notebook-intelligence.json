@@ -1,0 +1,25 @@
+{
+  "skill": "notebook-intelligence",
+  "package_hash": "f9f3f097893a5907e43d751044242f27bb5feeb2bc6354350d66011997f0aca4",
+  "positive_triggers": [
+    "Maintain compact",
+    "fresh project intelligence in .notebook/",
+    "Use for notebook maintenance"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(learning)/notebook-intelligence"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -1,0 +1,25 @@
+{
+  "skill": "delegation-auditor",
+  "package_hash": "c0400c8bc7161de43fd1347793f87c30d6ba87d49a5fb589166b32249e5ef6fd",
+  "positive_triggers": [
+    "Validate delegation against policy",
+    "capabilities",
+    "Use for delegation audits"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/delegation-auditor"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

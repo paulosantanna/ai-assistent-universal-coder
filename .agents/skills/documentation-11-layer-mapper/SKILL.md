@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # documentation-11-layer-mapper
 
 Read and follow `00_skills/(mapping)/documentation-11-layer-mapper/SKILL.md` and its relevant local modules.

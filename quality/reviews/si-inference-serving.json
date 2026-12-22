@@ -1,6 +1,6 @@
 {
   "skill": "si-inference-serving",
-  "package_hash": "27f926c167a6b642be99a1f3e9c0787588f30e59f7b90f2d6b88267933163f9b",
+  "package_hash": "586584e6e7e942a205ab36a6925076b12586f535db1ef7cb2966d8f45ab80778",
   "positive_triggers": [
     "inference serving",
     "vLLM",
@@ -13,13 +13,13 @@
   ],
   "source": {
     "repository": "workspace",
-    "date": "2026-12-12",
+    "date": "2026-12-22",
     "path": "00_skills/(development)/si-inference-serving"
   },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
 }

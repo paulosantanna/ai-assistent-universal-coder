@@ -1,6 +1,6 @@
 {
   "skill": "si-curriculum-index",
-  "package_hash": "aa54a8ae00e25aeb64ace3f4cf315097725dad216185dfd7fa6d29d6cce72025",
+  "package_hash": "141bf14392c514d9d6c246a854cf37e77696005fcb0bc09f75bbd926ad2c1ec3",
   "positive_triggers": [
     "staff AI index",
     "iceberg curriculum",
@@ -13,13 +13,13 @@
   ],
   "source": {
     "repository": "workspace",
-    "date": "2026-12-12",
+    "date": "2026-12-22",
     "path": "00_skills/(development)/si-curriculum-index"
   },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
 }

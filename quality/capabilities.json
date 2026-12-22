@@ -23,7 +23,7 @@
       "protocol": "custom-json-lines",
       "owner": "codenavi-agent",
       "reason": "Envelope adapter; not MCP JSON-RPC",
-      "baseline_hash": "b158c2a66e5d8f85a4bd930ba20192bc0785953a1e11eeabf6158982f690f242",
+      "baseline_hash": "85d8de30bf74ba1e144b64a9f995661305308b84a27d0f93ae908a40b19b7a48",
       "secret_policy": "runtime-references-only",
       "smoke": null
     },
@@ -45,7 +45,7 @@
       "protocol": "incomplete",
       "owner": "codenavi-agent",
       "reason": "Manifest refers to missing Python server and project metadata",
-      "baseline_hash": "0558ba69e96599b206ba3c82c7fc58eb5886993c02a7752edf568c9713afe4a2",
+      "baseline_hash": "2f517bbfb37e7b5b54d9b60cff1a78a8afebd2f54649be195aeaa1d29361f76a",
       "secret_policy": "runtime-references-only",
       "smoke": null
     },

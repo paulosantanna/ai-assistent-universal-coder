@@ -1,0 +1,25 @@
+{
+  "skill": "adr-decision-writer",
+  "package_hash": "7d91641e7b2ac9daf5f7f71df9792a663cf106db41f91a50d2b852a227bed296",
+  "positive_triggers": [
+    "Write ADRs from inspected evidence only",
+    "Use when asked for an ADR",
+    "decision record"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/adr-decision-writer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

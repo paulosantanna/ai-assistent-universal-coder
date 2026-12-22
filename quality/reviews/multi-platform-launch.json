@@ -1,0 +1,25 @@
+{
+  "skill": "multi-platform-launch",
+  "package_hash": "f07b376af3c90d2e6ac8799d6fb692f1b9c9f2f4cf4001519e63d8ac6ccecf69",
+  "positive_triggers": [
+    "run multi-platform product launches",
+    "Product Hunt",
+    "waitlists"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/multi-platform-launch"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

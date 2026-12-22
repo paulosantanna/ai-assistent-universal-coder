@@ -1,0 +1,25 @@
+{
+  "skill": "jev-call-expert",
+  "package_hash": "742317fbec1d1ea997dc02222b63f71d9daa791093a930f2932ad3515a29ac5a",
+  "positive_triggers": [
+    "review TypeSafe Jev function calling with typed signatures",
+    "Use for Jev calls",
+    "Design"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/jev-call-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

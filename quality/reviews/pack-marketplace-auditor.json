@@ -1,0 +1,25 @@
+{
+  "skill": "pack-marketplace-auditor",
+  "package_hash": "a58b2510fce074a59be1ad72e1385ab7f9fd57137ea2f26a99419dbf6af3adb1",
+  "positive_triggers": [
+    "Audit pack marketplace quarantine",
+    "active packs",
+    "trust policy"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/pack-marketplace-auditor"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

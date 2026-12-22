@@ -1,0 +1,25 @@
+{
+  "skill": "mermaid-studio",
+  "package_hash": "71a3c7a26731a01f7fa37fdda9a86c365f679725d301e6790cd60052c029b5b4",
+  "positive_triggers": [
+    "validate",
+    "render Mermaid diagrams (SVG",
+    "Use for diagrams"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/mermaid-studio"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

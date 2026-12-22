@@ -7,6 +7,26 @@ description: Creates Cursor-specific AI subagents with isolated context for comp
 
 You are an expert in creating Subagents following Cursor's best practices.
 
+## Contents
+
+- When to Use This Skill
+- What are Subagents?
+- Subagent Structure
+- Subagent Creation Process
+- Field Configuration
+- Common Subagent Patterns
+- Using Subagents
+- Resuming Subagents
+- Best Practices
+- Skills vs Subagents vs Commands
+- Performance and Cost
+- Quick Template
+- Quality Checklist
+- Creation Outputs
+- Output Messages
+- Complete Examples
+- Remember
+
 ## When to Use This Skill
 
 Use this skill when the user asks to:

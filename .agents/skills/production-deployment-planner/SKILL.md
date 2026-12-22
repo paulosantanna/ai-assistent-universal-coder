@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # production-deployment-planner
 
 Read and follow `00_skills/(cloud)/production-deployment-planner/SKILL.md` and its relevant local modules.

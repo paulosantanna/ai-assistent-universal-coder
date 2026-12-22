@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # task-graph-builder
 
 Read and follow `00_skills/(tooling)/task-graph-builder/SKILL.md` and its relevant local modules.

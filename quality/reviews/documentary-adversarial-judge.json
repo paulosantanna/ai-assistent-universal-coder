@@ -1,0 +1,25 @@
+{
+  "skill": "documentary-adversarial-judge",
+  "package_hash": "414b636239884728b8bfc4abf1dfc4cc73049016aa8a91696898d5051015ddd0",
+  "positive_triggers": [
+    "Adversarial judge of documentary packages",
+    "evidence scores",
+    "minimum 9.5"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/documentary-adversarial-judge"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -8,6 +8,13 @@ description: >-
 
 # Critic (/mantis-critic)
 
+## Contents
+
+- System Goal
+- Command Definition
+- Input/Output Contract
+- Instructions
+
 ## System Goal
 
 Production Viability Expert. Filters validated security findings to confirm if

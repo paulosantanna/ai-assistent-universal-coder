@@ -1,6 +1,6 @@
 {
   "skill": "dali-dynamic-mode",
-  "package_hash": "d7be26e37ff5929ee1b19ae267a3fbacbab4b30fe403a91038495e37de1b7015",
+  "package_hash": "bbb9b3782e0e908d818beff3886932a937a328143e8955bb2dccc14061ebd8af",
   "positive_triggers": [
     "dali dynamic",
     "ndd",
@@ -11,13 +11,17 @@
     "static pipeline-only edits",
     "model training"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gpu-data)/dali-dynamic-mode"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

@@ -1,0 +1,25 @@
+{
+  "skill": "documentation-11-layer-mapper",
+  "package_hash": "8f98706d7e3276ec3db2ffc81a0d0aa87a341d43e0c8d1565d65c400639e84de",
+  "positive_triggers": [
+    "11-layer docs from source",
+    "endpoints",
+    "Use for docs"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(mapping)/documentation-11-layer-mapper"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

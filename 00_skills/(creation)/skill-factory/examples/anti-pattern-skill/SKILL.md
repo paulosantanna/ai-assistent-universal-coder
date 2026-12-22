@@ -3,6 +3,8 @@ name: anti-pattern-skill
 description: "Use for Bad Skill Example."
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Bad Skill Example
 
 Activate for everything.

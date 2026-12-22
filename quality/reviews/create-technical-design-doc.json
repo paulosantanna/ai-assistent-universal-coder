@@ -1,0 +1,25 @@
+{
+  "skill": "create-technical-design-doc",
+  "package_hash": "90f7522e9b3de83e3aa02d07cfc126308aa333493045d68069584a463fa6d533",
+  "positive_triggers": [
+    "Create architecture-level technical design docs via discovery",
+    "Use for 'write a design doc'",
+    "'criar um TDD'"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(creation)/create-technical-design-doc"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

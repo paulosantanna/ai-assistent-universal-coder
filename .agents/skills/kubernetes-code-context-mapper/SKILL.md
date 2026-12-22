@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # kubernetes-code-context-mapper
 
 Read and follow `00_skills/(cloud)/kubernetes-code-context-mapper/SKILL.md` and its relevant local modules.

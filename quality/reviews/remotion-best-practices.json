@@ -1,6 +1,6 @@
 {
   "skill": "remotion-best-practices",
-  "package_hash": "9c0e8bdbeaf3994633ce7821b4fada4c624ace52c0801c51886fb98c82c51542",
+  "package_hash": "6f1df4e174d4dace94ea0de344fc5b6a3967b0ca83b680501919d6e300de6b13",
   "positive_triggers": [
     "Remotion",
     "remotion studio",
@@ -11,11 +11,15 @@
     "FFmpeg-only editing",
     "unconfirmed cloud render"
   ],
-  "source": "remotion-dev/skills@a3f4098a TLC rewrite",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(video)/remotion-best-practices"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {

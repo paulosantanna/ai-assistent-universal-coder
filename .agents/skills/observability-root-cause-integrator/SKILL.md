@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # observability-root-cause-integrator
 
 Read and follow `00_skills/(monitoring)/observability-root-cause-integrator/SKILL.md` and its relevant local modules.

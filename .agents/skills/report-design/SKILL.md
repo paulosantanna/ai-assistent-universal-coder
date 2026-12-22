@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # report-design
 
 Read and follow `00_skills/(design)/report-design/SKILL.md` and its relevant local modules.

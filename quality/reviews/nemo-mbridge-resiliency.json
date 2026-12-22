@@ -1,6 +1,6 @@
 {
   "skill": "nemo-mbridge-resiliency",
-  "package_hash": "3d8e65394e8df191a884bbc3f21368fa33a33388e58e637395ac5746055708b6",
+  "package_hash": "d930bca2206b9e591c23f7c5328d96886c9a7b96dbd5adabf5a14f18e5aeef42",
   "positive_triggers": [
     "resiliency",
     "stragglers",
@@ -11,13 +11,17 @@
     "recipe authoring",
     "inference serving"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(distributed-training)/nemo-mbridge-resiliency"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

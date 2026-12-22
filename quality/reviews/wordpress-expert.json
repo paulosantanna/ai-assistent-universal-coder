@@ -1,0 +1,25 @@
+{
+  "skill": "wordpress-expert",
+  "package_hash": "d54e621122ce27ce445366bb44fb3f204fbcd017e6933d8a23af8f5c062b6be1",
+  "positive_triggers": [
+    "Staff-level WordPress super-skill",
+    "site mapping",
+    "clean-code changes"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/wordpress-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

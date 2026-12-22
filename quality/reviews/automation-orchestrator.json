@@ -1,0 +1,25 @@
+{
+  "skill": "automation-orchestrator",
+  "package_hash": "5e260f3d0d28305a27e2e0c079b510299046848e2a5f428893f2a922c55518d5",
+  "positive_triggers": [
+    "Design idempotent multi-step automations from existing skills",
+    "Use for automation orchestration",
+    "Design"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/automation-orchestrator"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

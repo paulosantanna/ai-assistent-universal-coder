@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # kinghost-database-expert
 
 Read and follow `00_skills/(architecture)/kinghost-database-expert/SKILL.md` and its relevant local modules.

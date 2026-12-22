@@ -1,0 +1,25 @@
+{
+  "skill": "approval-governance-auditor",
+  "package_hash": "97106e825abb8dd888f36a623b28c911518e68de4803e352846377d532d5b5fd",
+  "positive_triggers": [
+    "Validate approval scope",
+    "audit trail",
+    "Use when asked to audit approvals"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/approval-governance-auditor"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

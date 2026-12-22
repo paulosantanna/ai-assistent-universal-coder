@@ -1,0 +1,25 @@
+{
+  "skill": "not-your-babysitter",
+  "package_hash": "03f4c191b9a4ea5081f21471f75e5fb1c1202f9e9e07bd03b6ff4060679fc8f5",
+  "positive_triggers": [
+    "Autonomous operator",
+    "drive tasks to verified results",
+    "evidence-or-stop"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/not-your-babysitter"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

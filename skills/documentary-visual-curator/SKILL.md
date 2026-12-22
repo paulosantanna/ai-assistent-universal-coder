@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # documentary-visual-curator
 
 Read and follow `00_skills/(tooling)/documentary-visual-curator/SKILL.md` and its relevant local modules.

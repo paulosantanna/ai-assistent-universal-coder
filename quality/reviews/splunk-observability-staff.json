@@ -1,0 +1,25 @@
+{
+  "skill": "splunk-observability-staff",
+  "package_hash": "1cf14876c33007f8ce40efb4097999a7321ee54f719ce0940cd6e618bf7786f0",
+  "positive_triggers": [
+    "Splunk analysis",
+    "searches",
+    "notable events"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(monitoring)/splunk-observability-staff"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

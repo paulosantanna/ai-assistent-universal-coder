@@ -1,0 +1,25 @@
+{
+  "skill": "jira-confluence-assistant",
+  "package_hash": "366676b1371214e6354e8eed56bcf21b549109ff4e2e538157c40b38e917caa7",
+  "positive_triggers": [
+    "Prepare governed Jira/Confluence work with traceability to code",
+    "evidence",
+    "Use for Jira/Confluence tracing"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/jira-confluence-assistant"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -1,0 +1,25 @@
+{
+  "skill": "architecture-mapper",
+  "package_hash": "311a68498b4d2f3d871c845ac5d7ab3853a0a7410b7973570f4f67c36b098e39",
+  "positive_triggers": [
+    "Map architecture from detected files",
+    "explicit evidence",
+    "Use when asked to map architecture"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/architecture-mapper"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

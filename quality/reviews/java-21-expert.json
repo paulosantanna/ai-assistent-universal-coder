@@ -1,0 +1,25 @@
+{
+  "skill": "java-21-expert",
+  "package_hash": "f8ae0d5befb914095f4aad1b3f36f7897c79ce1d8c9f9e5696be2e8060d1268b",
+  "positive_triggers": [
+    "implement Java 21 systems",
+    "migrations with LTS-aware verification",
+    "Use for Java 21 work"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/java-21-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -1,0 +1,25 @@
+{
+  "skill": "database-architecture-planner",
+  "package_hash": "99cf7178f5f550d0f1ab27dd184ffb88d1925e489971ce0929863d941d21c4f4",
+  "positive_triggers": [
+    "Plan database architecture",
+    "schema governance",
+    "migrations"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/database-architecture-planner"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

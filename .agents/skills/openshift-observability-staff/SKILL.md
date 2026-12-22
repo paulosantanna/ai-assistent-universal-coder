@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # openshift-observability-staff
 
 Read and follow `00_skills/(monitoring)/openshift-observability-staff/SKILL.md` and its relevant local modules.

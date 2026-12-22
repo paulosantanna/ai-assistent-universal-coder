@@ -1,0 +1,25 @@
+{
+  "skill": "memory-governance-auditor",
+  "package_hash": "ea7c787077ffa124f637d8a2e028a7df965259623d688a8e9c3df5b30816e7af",
+  "positive_triggers": [
+    "Audit memory reads",
+    "writes for evidence",
+    "secret safety"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(learning)/memory-governance-auditor"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

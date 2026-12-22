@@ -2025,7 +2025,7 @@ skills:
   path: 00_skills/(clinical-ai)/digital-health-clinical-asr-build/SKILL.md
   owner_agent: codenavi-agent
   risk_level: high
-  mission: "Build a clinical ASR term manifest. Use for clinical asr build or IPA tags. Do NOT use for scoring."
+  mission: "Build a NeMo manifest of clinical terms with IPA tags, after disclosing any outbound generation. Use when asked for a clinical ASR build or IPA tags for a term list. Do NOT use for scoring ASR output or for fine-tuning."
   capabilities: []
 - id: digital-health-clinical-asr-eval
   path: 00_skills/(clinical-ai)/digital-health-clinical-asr-eval/SKILL.md
@@ -2037,7 +2037,7 @@ skills:
   path: 00_skills/(clinical-ai)/digital-health-clinical-asr-finetune/SKILL.md
   owner_agent: codenavi-agent
   risk_level: high
-  mission: "Fine-tune Parakeet when KER stays high. Use for clinical asr finetune. Do NOT use for setup."
+  mission: "Run stock NeMo SFT on Parakeet TDT v2 only after a KER gate and explicit GPU cost confirmation. Use when asked for clinical ASR fine-tuning once KER stays high. Do NOT use for environment setup or for the manifest build."
   capabilities: []
 - id: digital-health-clinical-asr-setup
   path: 00_skills/(clinical-ai)/digital-health-clinical-asr-setup/SKILL.md
@@ -2067,7 +2067,7 @@ skills:
   path: 00_skills/(distributed-training)/nemo-mbridge-mlm-bridge-training/SKILL.md
   owner_agent: codenavi-agent
   risk_level: high
-  mission: "Run Megatron-LM and Bridge correlation training. Use for mlm bridge training. Do NOT use for lint."
+  mission: "Run a paired Megatron-LM and Megatron Bridge correlation check, or return the commands unrun. Use when asked for MLM and Bridge training correlation. Do NOT use for lint or style checks."
   capabilities: []
 - id: nemo-mbridge-multi-node-slurm
   path: 00_skills/(distributed-training)/nemo-mbridge-multi-node-slurm/SKILL.md
@@ -2079,7 +2079,7 @@ skills:
   path: 00_skills/(distributed-training)/nemo-mbridge-perf-cpu-offloading/SKILL.md
   owner_agent: codenavi-agent
   risk_level: medium
-  mission: "Offload optimizer or activations to CPU. Use for cpu offloading. Do NOT use for CUDA graphs."
+  mission: "Enable a documented CPU offload path for optimizer state or activations that fits the rest of the run. Use when asked to offload optimizer or activations to CPU. Do NOT use for CUDA graph work."
   capabilities: []
 - id: nemo-mbridge-perf-cuda-graphs
   path: 00_skills/(distributed-training)/nemo-mbridge-perf-cuda-graphs/SKILL.md
@@ -2139,7 +2139,7 @@ skills:
   path: 00_skills/(distributed-training)/nemo-mbridge-perf-tp-dp-comm-overlap/SKILL.md
   owner_agent: codenavi-agent
   risk_level: medium
-  mission: "Overlap TP, DP, and PP communication. Use for comm overlap. Do NOT use for CUDA graphs."
+  mission: "Enable one tensor, data or pipeline communication-overlap setting that the checkout still implements. Use when asked to overlap TP, DP or PP communication. Do NOT use for CUDA graph work."
   capabilities: []
 - id: nemo-mbridge-resiliency
   path: 00_skills/(distributed-training)/nemo-mbridge-resiliency/SKILL.md
@@ -2187,7 +2187,7 @@ skills:
   path: 00_skills/(synthetic-data)/physical-ai-defect-image-generation/SKILL.md
   owner_agent: codenavi-agent
   risk_level: high
-  mission: "Generate inspection defect images. Use for defect image generation. Do NOT use for clinical scans."
+  mission: "Generate synthetic defect images for an inspection model from a named cookbook and a confirmed GPU job. Use when asked for defect image generation or synthetic inspection data. Do NOT use for clinical scans or medical imaging."
   capabilities: []
 - id: physical-ai-neural-reconstruction
   path: 00_skills/(physical-ai)/physical-ai-neural-reconstruction/SKILL.md
@@ -2223,13 +2223,13 @@ skills:
   path: 00_skills/(distributed-training)/tao-finetune-huggingface-model/SKILL.md
   owner_agent: codenavi-agent
   risk_level: high
-  mission: "Fine-tune a Hugging Face model with TAO. Use for tao finetune. Do NOT use for Megatron training."
+  mission: "Fine-tune one Hugging Face model through the TAO workflow, naming host or Docker gaps instead of inventing them. Use when asked to fine-tune a Hugging Face model with TAO. Do NOT use for Megatron training."
   capabilities: []
 - id: tilegym-adding-cutile-kernel
   path: 00_skills/(gpu-data)/tilegym-adding-cutile-kernel/SKILL.md
   owner_agent: codenavi-agent
   risk_level: medium
-  mission: "Add a cuTile kernel to TileGym. Use for cutile kernel or tilegym ops. Do NOT use for cuDF."
+  mission: "Register, implement, export and test one new cuTile operator in TileGym. Use when asked to add a cuTile kernel or a TileGym op. Do NOT use for cuDF or other GPU dataframe work."
   capabilities: []
 - id: vss-ask-video
   path: 00_skills/(video-analytics)/vss-ask-video/SKILL.md

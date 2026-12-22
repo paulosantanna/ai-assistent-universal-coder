@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [ci-quality-gate-engineer](../../00_skills/(development)/ci-quality-gate-engineer/SKILL.md).

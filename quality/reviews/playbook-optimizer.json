@@ -1,0 +1,25 @@
+{
+  "skill": "playbook-optimizer",
+  "package_hash": "f3aaf6ed2060fea6b3a66ec413e267fcdfdf7569b3cdad79b1e71d3efeac9b51",
+  "positive_triggers": [
+    "Optimize playbooks for execution time",
+    "evidence quality",
+    "Use for playbook optimization"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(creation)/playbook-optimizer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

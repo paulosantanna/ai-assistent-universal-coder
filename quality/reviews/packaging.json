@@ -1,0 +1,25 @@
+{
+  "skill": "packaging",
+  "package_hash": "99c97901abd04951245c0c0f73d5c49901d4571b2faaedfbacefc6ad89362e5b",
+  "positive_triggers": [
+    "verify AEOS packages with manifests",
+    "checksums",
+    "Use for packaging work"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/packaging"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

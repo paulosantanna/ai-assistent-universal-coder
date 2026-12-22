@@ -1,0 +1,25 @@
+{
+  "skill": "skill-factory-generator",
+  "package_hash": "7bb35da32dc3384a30029e31589366a9c28b141b9b0015b828fc540f5e756e84",
+  "positive_triggers": [
+    "Generate a bounded reusable skill package with routing",
+    "verifiable gates",
+    "Use for skill generation"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(creation)/skill-factory-generator"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

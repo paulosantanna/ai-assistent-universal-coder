@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Architecture Knowledge Management (AKM)
 
 Governance: CodENavi Full Workspace v2 (BRIEFING→DEBRIEF); skill of `codenavi-agent`; inherits `AGENTS.md`. Lenses are internal; no new agent identities; no bypass of secret or permission gates.
@@ -93,7 +95,6 @@ Result: a `proposed` retroactive ADR citing its evidence, with "rationale unknow
 Audit results are transient and go to `.notebook/PROGRESS.md`. Durable decisions go to ADRs; `.notebook/MEMORY.md` holds only pointers to them.
 
 Provenance: [provenance](references/provenance.md).
-
 ## Response
 
 Output: result first, then evidence (paths, commands, results), blockers and next step. No narration or restated instructions. Follow a defined output schema exactly. Reply in the user's language.

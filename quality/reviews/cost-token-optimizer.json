@@ -1,0 +1,25 @@
+{
+  "skill": "cost-token-optimizer",
+  "package_hash": "0d30edb861533c2de5e966b3e21f36c357bf44ed1278353a11a92493809403fe",
+  "positive_triggers": [
+    "Optimize LLM",
+    "tool costs via context minimization",
+    "cache policy"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(learning)/cost-token-optimizer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

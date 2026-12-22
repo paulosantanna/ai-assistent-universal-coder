@@ -1,0 +1,25 @@
+{
+  "skill": "incident-response-assistant",
+  "package_hash": "b7e2a62c26235e9646cbd32b67e9ecd7d866b1476f7adf32e391b3d8bc3a7be7",
+  "positive_triggers": [
+    "Support human-led incident triage",
+    "recovery",
+    "Use for incident support"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(monitoring)/incident-response-assistant"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

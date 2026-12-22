@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [cost-token-optimizer](../../00_skills/(learning)/cost-token-optimizer/SKILL.md).

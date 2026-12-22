@@ -1,0 +1,25 @@
+{
+  "skill": "kubernetes-observability-staff",
+  "package_hash": "7c436b7158949d52f15dce17d19ffa2e0ea16ec8d1651dde1a4d56cf164d1c38",
+  "positive_triggers": [
+    "Kubernetes observability",
+    "workloads",
+    "Use for K8s investigations"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(monitoring)/kubernetes-observability-staff"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

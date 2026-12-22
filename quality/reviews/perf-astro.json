@@ -1,0 +1,25 @@
+{
+  "skill": "perf-astro",
+  "package_hash": "c64164a5203287898d961bdb218c5f25a051f3ef7926946723966cfc3f3c6ddf",
+  "positive_triggers": [
+    "Optimize Astro sites for Lighthouse",
+    "critical CSS",
+    "Use for Astro performance"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(performance)/perf-astro"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

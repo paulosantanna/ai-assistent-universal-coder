@@ -1,12 +1,10 @@
 {
   "skill": "demo",
-  "package_hash": "9e3593f6e00e95285661b28d43ad8d885735f67137a29f1cbcc753f548aac773",
+  "package_hash": "51c5a192cac9e1622a62a72929452d5ce259d4e8652e45bb81a84fe761b14133",
   "positive_triggers": [
-    "record a demo of the checkout",
-    "gravar um demo dessa feature",
-    "make a screencast of this flow",
-    "video for the changelog",
-    "re-record the checkout demo"
+    "Record a web app demo video (mp4",
+    "telemetry) on a real desktop",
+    "Use for 'record a demo'"
   ],
   "negative_scope": [
     "outside source scope",
@@ -14,14 +12,14 @@
     "missing source prerequisites"
   ],
   "source": {
-    "repository": "tech-leads-club/agent-skills",
-    "commit": "3483c99f895c376c2dddc052687907716faa4d96",
-    "path": "(web-automation)/demo"
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(web-automation)/demo"
   },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
 }

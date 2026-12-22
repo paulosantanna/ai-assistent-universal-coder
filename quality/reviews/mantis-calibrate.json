@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-calibrate",
+  "package_hash": "8d471d6b28e40a8ab66894c42714d990854e8bb53b8cfc98d3d84df203e26094",
+  "positive_triggers": [
+    "Calculate final risk scores from evidence",
+    "architectural impact",
+    "Use when findings are processed"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-calibrate"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

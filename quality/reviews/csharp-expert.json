@@ -1,0 +1,25 @@
+{
+  "skill": "csharp-expert",
+  "package_hash": "8505ff7015c13aa9ca500a8df236d117da679afa58d0ee40b2b64cd82b3ceedc",
+  "positive_triggers": [
+    "review production C# on current .NET (C# 14",
+    "Use for C#",
+    "Write"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/csharp-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

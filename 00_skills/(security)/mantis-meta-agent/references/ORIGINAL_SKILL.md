@@ -8,6 +8,13 @@ description: >-
 
 # Meta-Agent Orchestrator (/mantis-meta-agent)
 
+## Contents
+
+- System Goal
+- Command Definition
+- Input/Output Contract
+- Instructions
+
 ## System Goal
 
 Autonomous Campaign Manager. Supervises the continuous review loop, ensures

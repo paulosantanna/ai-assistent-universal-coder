@@ -1,0 +1,25 @@
+{
+  "skill": "lora-qlora-dora-expert",
+  "package_hash": "73d27c1868fbb1c3db8dfcd41a99e99ec671299149c759076d01a01f93ff1b33",
+  "positive_triggers": [
+    "Implement LoRA",
+    "DoRA fine-tuning with reproducible experiments",
+    "Use for PEFT work"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/lora-qlora-dora-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

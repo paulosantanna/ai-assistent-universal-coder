@@ -1,0 +1,25 @@
+{
+  "skill": "javascript-expert",
+  "package_hash": "ead083da494e6bc944b37194648bd528d32fd05f9398d7bda736e724c9c1fe41",
+  "positive_triggers": [
+    "Implement",
+    "diagnose",
+    "modernize JavaScript with exact runtime"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/javascript-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

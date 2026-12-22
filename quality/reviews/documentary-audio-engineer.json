@@ -1,0 +1,25 @@
+{
+  "skill": "documentary-audio-engineer",
+  "package_hash": "4c1b17216b4b8e51ea941b1f2557b1bd740d865bba4e5a06cbf60318b37cd3a5",
+  "positive_triggers": [
+    "Mix documentary audio",
+    "narration",
+    "music ducking"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/documentary-audio-engineer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

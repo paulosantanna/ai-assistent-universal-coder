@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-architecture",
+  "package_hash": "ec26a6a414078f557f62541ad281f40fa4e2882af4626df9ff678fb3dad64a92",
+  "positive_triggers": [
+    "Build the Mantis knowledge base (architecture",
+    "entities",
+    "vulnerabilities)"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-architecture"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

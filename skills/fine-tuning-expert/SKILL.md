@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [fine-tuning-expert](../../00_skills/(development)/fine-tuning-expert/SKILL.md).

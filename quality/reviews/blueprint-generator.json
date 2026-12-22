@@ -1,0 +1,25 @@
+{
+  "skill": "blueprint-generator",
+  "package_hash": "284488a93bf003f9437c9586714077e289ce9f87ac9f0693acab67c285cd80fe",
+  "positive_triggers": [
+    "Generate an evidence-based project blueprint",
+    "boundaries",
+    "components"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/blueprint-generator"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

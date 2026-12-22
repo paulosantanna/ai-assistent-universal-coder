@@ -1,10 +1,10 @@
 {
   "skill": "laya-expert",
-  "package_hash": "da61edd6271932ce7132e73d51466b41edb10da4845e546b16fddb6199a17cea",
+  "package_hash": "68bdee573776684de1b2a65da2a6cd433070b537b63c5d024264af39f0dd8497",
   "positive_triggers": [
-    "Laya-expert",
-    "decisões Laya",
-    "fine-tuning Laya"
+    "Implement calibrated typed decisions with the Laya SDK",
+    "Use for Laya decisions",
+    "RLCD training"
   ],
   "negative_scope": [
     "open-ended text generation",
@@ -14,9 +14,9 @@
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; not measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Runtime test evidence is reported separately; no enterprise accuracy claim",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {
@@ -45,5 +45,10 @@
       "verification": "references/evaluation.md plus runtime README/verification ledger; no generalized enterprise score"
     },
     "limit": "Diagnostic instruction-quality rubric; no measured routing accuracy or deployment authorization"
+  },
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/laya-expert"
   }
 }

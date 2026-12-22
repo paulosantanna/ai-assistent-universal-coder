@@ -43,6 +43,25 @@ class PlaybookGateTest(unittest.TestCase):
         self.assertLess(text.index("specialty.md"), text.index("### E1"))
         self.assertIn("non_goals", text)
 
+    def test_playbooks_finish_the_cycle_without_asking(self):
+        for name in NAMES:
+            text = (PLAYBOOKS / name).read_text(encoding="utf-8")
+            self.assertIn("Execucao continua", text)
+            self.assertIn("self-verified e o padrao", text)
+            self.assertIn("blocked", text)
+            self.assertNotIn("se Paulo pedir", text)
+            self.assertIn("executed", text)
+            self.assertIn("escopo passado", text)
+            for token in ("39326417", "CiPSC", "10.1016/j.cell.2024.09.004", "ChiCTR2300072200"):
+                self.assertNotIn(token, text, name)
+
+    def test_playbooks_loop_with_subagents_until_acceptance(self):
+        phrase = "subagents em loop: fazer, testar, corrigir"
+        for name in NAMES:
+            text = (PLAYBOOKS / name).read_text(encoding="utf-8")
+            self.assertIn(phrase, text, name)
+            self.assertIn("Jamais pergunte se deve pular ou executar.", text, name)
+
 
 if __name__ == "__main__":
     unittest.main()

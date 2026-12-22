@@ -1,0 +1,25 @@
+{
+  "skill": "judge-benchmark-runner",
+  "package_hash": "ecb6cb4a15c5c12375f5e3a77492e8ec85b579362c248d042b0f029e929ec325",
+  "positive_triggers": [
+    "Benchmark a deterministic Judge gate against a supplied corpus",
+    "thresholds",
+    "Use for Judge benchmarks"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/judge-benchmark-runner"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

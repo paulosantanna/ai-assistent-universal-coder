@@ -1,3 +1,31 @@
+## Cópia de host precisa declarar o loop RLAIF - 2026-12-22
+
+Updated: 2026-12-22. Entry point: `00_skills/(learning)/rlaif-cycle/SKILL.md`. Evidence: tester cego FAIL em `skills/rlaif-cycle/SKILL.md` e cópias Kiro/Pi/Codex/OpenCode.
+
+- Trigger: colocar “todos” no loop RLAIF só na skill canônica ou na regra always-on.
+- Root cause: o host carrega a cópia viva. Um stub que só aponta para o canônico, sem digest-first, fica fora do loop.
+- Fix/prevention: a cópia viva declara `RLAIF workspace memory loop` e lê o digest primeiro. Gate ausente ou falho força audit mesmo na rodada 3.
+- Reuse scope: qualquer contrato always-on que precise valer em toda skill ou agent carregável.
+
+## Haiku 5.5 nao desliga thinking em effort max - 2026-12-21
+
+Updated: 2026-12-21. Entry point: `00_skills/(learning)/rlaif-cycle/references/provenance.md`. Evidence: https://platform.claude.com/docs/en/build-with-claude/effort (lida 2026-12-21); `claude auth status` local; helper `rlaif_cycle.py`.
+
+- Trigger: pedir Haiku 5.5 MAX e ao mesmo tempo thinking desligado.
+- Root cause: a API só aceita `thinking.disabled` até effort `high`. Claude Code não envia esse disable no Haiku 5.5.
+- Fix/prevention: o auditor usa Messages API, effort `high`, thinking disabled. Sem `ANTHROPIC_API_KEY` o audit falha fechado.
+- Reuse scope: qualquer chamada Haiku 5.5 que precise de resposta sem bloco de thinking.
+
+## Checkout main nao e o branch do wheel - 2026-12-18
+
+Updated: 2026-12-18. Entry point: `D:/Git/sglang/python/pyproject.toml`. Evidence: `07_mapeamentos/deepseek-v41-2026-12-18/runtime.json`.
+
+- Trigger: clonar o main de um fork cujo pacote publicado sai de outro branch.
+- Root cause: o SGLang pina `sgl-deep-gemm==0.3.0` e `sgl-flash-mla==1.0.5`, mas os checkouts pedidos no main sao `origin/release/v0.3.0` e `origin/sgl`.
+- Fix/prevention: gravar o commit do checkout e o branch do wheel no mesmo mapa. Nao tratar o nome main como a versao pinada.
+- Reuse scope: qualquer fork com branch de release separado do main.
+
+
 ## Pino publicado e binario local sao fatos diferentes — 2026-12-11
 
 Updated: 2026-12-11. Entry point: `00_skills/(development)/si-language-surfaces/references/pins.json`. Evidence: `https://doc.rust-lang.org/stable/releases.html` (1.100.1 em 2026-11-27); `rustc --version` local 1.99.1; release vLLM 0.35.0 cita CUDA 13.2.1 e o blog do PyTorch 2.15 cita toolkit 13.2.2.
@@ -922,3 +950,15 @@ Updated: 2026-10-29. Entry point: `science-studio/audio_mix.py`, `science-studio
 - Fix: `scripts/build.py:save()` com 8 tentativas e recuo, re-levanta erro acionável (não engole); `matriz.csv` passou a usar `save()` (hash idêntico antes/depois). Evidência: verify PASS 5/5 após o fix.
 - Reuso: gerador com regeneração byte-idêntica que reescreve o mesmo arquivo em sequência no Windows deve tolerar lock transitório. Um PASS isolado não prova que um erro intermitente sumiu: repetir N vezes.
 
+
+
+## 2026-12-22 — skill scorer: documentation of risky patterns
+- Trigger: `score_skill.py` blocked 6 skills on `curl | sh`, Bearer-token curl examples and literal passwords that appeared only in docs and test code.
+- Root cause: regex heuristic cannot tell an example from executable code.
+- Fix: rewrite real recommendations (download, verify checksum, run) and use per-skill `.trustscore-allowlist` (`path:CODE # justification`) for docs that describe a pattern. Do not allowlist executable code.
+- Reuse scope: any skill under `00_skills/` with the TLC scorer. Evidence: `score_00_after.tsv` run, blocked 8 -> 1 (intentional anti-pattern fixture).
+
+## 2026-12-22 — the workspace gate outranks the TLC scorer
+- Trigger: edits that raised the TrustScore produced 430 gate errors.
+- Root cause: optimizing a non-blocking score without reading `quality/README.md` (100-line limit, hash reviews, protected upstream files).
+- Prevention: run `python quality/validate.py --runtime` on a baseline before editing any skill, and after the first batch.

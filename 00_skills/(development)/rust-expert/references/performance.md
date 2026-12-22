@@ -4,6 +4,20 @@ Updated: 2026-10-10
 
 ---
 
+## Contents
+
+- Profiling
+- Benchmarking (criterion)
+- Compiler Optimizations
+- Memory Optimization
+- Async Performance
+- Binary Size Optimization
+- SIMD Optimization
+- Database Performance
+- Common Performance Anti-Patterns
+- Measuring Performance
+- References
+
 ## Profiling
 
 ### cargo-flamegraph

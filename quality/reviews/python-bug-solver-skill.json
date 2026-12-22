@@ -1,0 +1,25 @@
+{
+  "skill": "python-bug-solver-skill",
+  "package_hash": "19607384432c7e2d56211ebb59457f5b8119c43f4e837b9cf12bb0f6dc6ad985",
+  "positive_triggers": [
+    "Create a Python bug-solver skill for stack traces",
+    "root-cause fixes",
+    "Use for creating a Python bug solver"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/python-bug-solver-skill"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

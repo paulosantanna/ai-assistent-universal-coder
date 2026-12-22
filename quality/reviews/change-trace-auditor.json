@@ -1,0 +1,25 @@
+{
+  "skill": "change-trace-auditor",
+  "package_hash": "b2010b20e84e34d6e1c43a1b5c6285a756b436f6af4e33bc4b03b9724ddb4f1d",
+  "positive_triggers": [
+    "Audit change manifests",
+    "rollback plans so changes can be reviewed",
+    "reverted"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/change-trace-auditor"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

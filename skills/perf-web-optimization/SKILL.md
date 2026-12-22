@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [perf-web-optimization](../../00_skills/(performance)/perf-web-optimization/SKILL.md).

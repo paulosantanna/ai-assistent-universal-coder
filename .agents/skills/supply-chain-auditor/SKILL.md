@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # supply-chain-auditor
 
 Read and follow `00_skills/(security)/supply-chain-auditor/SKILL.md` and its relevant local modules.

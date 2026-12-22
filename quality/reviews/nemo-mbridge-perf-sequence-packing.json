@@ -1,6 +1,6 @@
 {
   "skill": "nemo-mbridge-perf-sequence-packing",
-  "package_hash": "68a36b945fd9c9e6df49d6f3fb2fba964578b17181e6b828e0e162248ba5f8a8",
+  "package_hash": "6a31d2fd00558076697d493216c7ec43bc039ada923f2e7049824b262631e1ce",
   "positive_triggers": [
     "sequence packing",
     "packed",
@@ -11,13 +11,17 @@
     "CUDA graphs",
     "lint"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(distributed-training)/nemo-mbridge-perf-sequence-packing"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

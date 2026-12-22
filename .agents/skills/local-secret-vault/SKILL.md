@@ -8,6 +8,8 @@ metadata:
   owner_agent: "codenavi-agent"
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # local-secret-vault
 
 Read and follow `00_skills/(security)/local-secret-vault/SKILL.md` and its relevant local modules.

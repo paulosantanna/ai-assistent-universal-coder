@@ -1,0 +1,25 @@
+{
+  "skill": "python-rag-audit",
+  "package_hash": "0d16d87238fb2e786c38aec3cf08e8f21c29fdd63da8cd927f056d0752e9abe0",
+  "positive_triggers": [
+    "Audit Python RAG pipelines for security",
+    "data leakage",
+    "prompt injection"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/python-rag-audit"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

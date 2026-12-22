@@ -1,0 +1,25 @@
+{
+  "skill": "openshift-observability-staff",
+  "package_hash": "206017bdaf35436f9ff2cad3d2d1e8d32693c96b517599fd64fdaa158b10e901",
+  "positive_triggers": [
+    "OpenShift observability",
+    "monitoring",
+    "operators"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(monitoring)/openshift-observability-staff"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

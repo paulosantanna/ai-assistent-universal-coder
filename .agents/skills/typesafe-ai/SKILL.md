@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # typesafe-ai
 
 Read and follow `00_skills/(development)/typesafe-ai/SKILL.md` and its relevant local modules.

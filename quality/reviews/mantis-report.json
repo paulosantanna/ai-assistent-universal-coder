@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-report",
+  "package_hash": "90b475c3504617791a09672c62c3f624e9cf32274ac83784466f697abd5514f3",
+  "positive_triggers": [
+    "Generate a stakeholder security review packet from confirmed findings",
+    "Use at the end of a review cycle",
+    "Generate"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-report"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

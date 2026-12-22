@@ -1,0 +1,25 @@
+{
+  "skill": "dynatrace-observability-staff",
+  "package_hash": "a48bcb8be98aa799bbebf40e6a0fa266ed0d97376341752ededab9c700f881c1",
+  "positive_triggers": [
+    "Dynatrace analysis",
+    "Davis problems",
+    "Use for Dynatrace investigations"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(monitoring)/dynatrace-observability-staff"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

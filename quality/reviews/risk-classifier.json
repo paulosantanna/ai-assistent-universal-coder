@@ -1,0 +1,25 @@
+{
+  "skill": "risk-classifier",
+  "package_hash": "bfed8611fd7e22d540473d733fd54d6775d6a444a9a3f0e4ffdf10142486ac9d",
+  "positive_triggers": [
+    "Classify change risk",
+    "reversibility",
+    "coverage"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/risk-classifier"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

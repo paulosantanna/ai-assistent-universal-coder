@@ -1,0 +1,25 @@
+{
+  "skill": "kinghost-backup-recovery-expert",
+  "package_hash": "7b9fd75c2136e13cc72b2922dc1e023356c9aa9d2da64684fc1381a730f90294",
+  "positive_triggers": [
+    "Governed KingHost backup",
+    "rollback-safe restore",
+    "databases"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(cloud)/kinghost-backup-recovery-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

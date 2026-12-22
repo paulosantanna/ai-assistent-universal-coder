@@ -2,6 +2,10 @@
 
 This is the only agent standard for this workspace.
 
+## Required gates
+
+Every time an agent is called for a task, stay inside the RLAIF workspace memory loop: read the digest, then run `spec-driven`, `the-judge`, `the-fool`, and `blind-tester`. If any one is skipped, missing, or fails, invoke a new agent and redo the task until the goal is met. The new agent is a fresh run of `codenavi-agent`. Blind-tester scores 10/10 only: it does not invent tests, cheat, bypass checks, or accept a deceptive PASS. `the-judge` runs on every agent task, including prose and documents. Gate results enter the RLAIF packet; verified findings return to the digest.
+
 ## Mission lifecycle                   
 
 Every material mission follows:

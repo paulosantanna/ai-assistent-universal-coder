@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [llm-calibration-temperature-expert](../../00_skills/(development)/llm-calibration-temperature-expert/SKILL.md).

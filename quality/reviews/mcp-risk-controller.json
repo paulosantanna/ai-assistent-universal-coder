@@ -1,0 +1,25 @@
+{
+  "skill": "mcp-risk-controller",
+  "package_hash": "460e4e40b04dbed746747238fe7baf28957c57f602b3081a6d2fcf3e6de2e587",
+  "positive_triggers": [
+    "Audit MCPs",
+    "tool descriptions",
+    "capabilities"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/mcp-risk-controller"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

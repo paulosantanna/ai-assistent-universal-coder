@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # component-flattening-analysis
 
 Read and follow `00_skills/(architecture)/component-flattening-analysis/SKILL.md` and its relevant local modules.

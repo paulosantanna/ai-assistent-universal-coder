@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [slo-risk-analyzer](../../00_skills/(performance)/slo-risk-analyzer/SKILL.md).

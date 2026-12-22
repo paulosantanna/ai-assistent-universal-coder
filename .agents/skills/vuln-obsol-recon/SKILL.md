@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # vuln-obsol-recon
 
 Read and follow `00_skills/(security)/vuln-obsol-recon/SKILL.md` and its relevant local modules.

@@ -1,0 +1,25 @@
+{
+  "skill": "modular-decomposition",
+  "positive_triggers": [
+    "Monolith-to-modular pipeline",
+    "duplication",
+    "hierarchy"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "package_hash": "ea6e69eca1df59d29ec2c55cd9a8eab5f614ea7dca74641a18665bd77b340410",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/modular-decomposition"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

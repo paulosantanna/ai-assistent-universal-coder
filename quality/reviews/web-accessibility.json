@@ -1,0 +1,25 @@
+{
+  "skill": "web-accessibility",
+  "package_hash": "c7c050f4f50d84c7637cf69bb8dab563cfeddf22d2085e725957f5620b3ef467",
+  "positive_triggers": [
+    "improve web accessibility to WCAG 2.1",
+    "Use for a11y audits",
+    "Audit"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/web-accessibility"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

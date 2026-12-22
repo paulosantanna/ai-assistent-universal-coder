@@ -8,6 +8,8 @@ metadata:
   owner_agent: "codenavi-agent"
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [local-secret-vault](../../00_skills/(security)/local-secret-vault/SKILL.md).

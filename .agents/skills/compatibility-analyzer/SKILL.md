@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # compatibility-analyzer
 
 Read and follow `00_skills/(development)/compatibility-analyzer/SKILL.md` and its relevant local modules.

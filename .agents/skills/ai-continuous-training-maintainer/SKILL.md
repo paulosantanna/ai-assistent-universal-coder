@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # ai-continuous-training-maintainer
 
 Read and follow `00_skills/(development)/ai-continuous-training-maintainer/SKILL.md` and its relevant local modules.

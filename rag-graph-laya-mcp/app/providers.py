@@ -79,20 +79,21 @@ class Graph:
         return self.client
 
     async def add(self, chunk_id, text, source):
+        from graphiti_core.driver.operations.episode_node_ops import get_episode_by_uuid
         from graphiti_core.errors import NodeNotFoundError
         from graphiti_core.nodes import EpisodeType, EpisodicNode
         graph = await self.get()
         episode_id = chunk_id[:8] + '-' + chunk_id[8:12] + '-' + chunk_id[12:16] + '-' + chunk_id[16:20] + '-' + chunk_id[20:32]
         now = datetime.now(timezone.utc)
         try:
-            await EpisodicNode.get_by_uuid(graph.driver, episode_id)
+            await get_episode_by_uuid(graph.driver, episode_id, group_id='rgl-domain')
         except NodeNotFoundError:
             # Graphiti0.30 treats an explicit UUID as an existing episode.
             # Persist a deterministic source episode before asking it to extract relations.
             episode = EpisodicNode(uuid=episode_id, name=chunk_id, group_id='rgl-domain', labels=[],
                                    source=EpisodeType.text, content=text, source_description=source['url'],
                                    created_at=now, valid_at=now)
-            await episode.save(graph.driver)
+            await graph.driver.episode_node_ops.save(graph.driver, episode)
         result = await graph.add_episode(name=chunk_id, episode_body=text,
                                          source_description=source['url'], source=EpisodeType.text,
                                          reference_time=now, group_id='rgl-domain', uuid=episode_id)
@@ -110,7 +111,7 @@ class Graph:
     async def remove(self, episode_ids):
         graph = await self.get()
         for episode_id in episode_ids:
-            await graph.remove_episode(episode_id)
+            await graph.remove_episode(episode_id, group_id='rgl-domain')
 
     async def close(self):
         if self.client is not None:

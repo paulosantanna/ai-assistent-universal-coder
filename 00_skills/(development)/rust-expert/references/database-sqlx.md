@@ -4,6 +4,19 @@ Updated: 2026-10-10
 
 ---
 
+## Contents
+
+- SQLx Setup
+- Compile-Time Checked Queries
+- Transactions
+- Migrations
+- Repository Pattern
+- Advanced Patterns
+- Connection Pool Tuning
+- Testing with SQLx
+- Common Issues
+- References
+
 ## SQLx Setup
 
 ### Cargo.toml

@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # render-deploy
 
 Read and follow `00_skills/(cloud)/render-deploy/SKILL.md` and its relevant local modules.

@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # csharp-expert
 
 Read and follow `00_skills/(development)/csharp-expert/SKILL.md` and its relevant local modules.

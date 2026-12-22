@@ -1,0 +1,25 @@
+{
+  "skill": "prompt-optimizer",
+  "package_hash": "00206c1f6d979dae736dff09d4fc41b3048473140d2018c8c38efdcb6091083c",
+  "positive_triggers": [
+    "Convert vague prompts into bounded",
+    "evidence-based task prompts",
+    "Use for prompt optimization"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/prompt-optimizer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

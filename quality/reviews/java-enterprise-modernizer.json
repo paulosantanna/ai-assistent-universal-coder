@@ -1,0 +1,25 @@
+{
+  "skill": "java-enterprise-modernizer",
+  "package_hash": "49a50d58f0d534b4d68967b83a798b0769a6f17411765cb614bc9dc81db99678",
+  "positive_triggers": [
+    "Analyze Java/Spring enterprise modernization opportunities safely",
+    "Use for Java/Spring modernization",
+    "Analyze"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/java-enterprise-modernizer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

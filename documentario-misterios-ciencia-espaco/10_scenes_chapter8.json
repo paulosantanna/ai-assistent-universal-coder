@@ -85,11 +85,11 @@
       "chapter": 8,
       "title": "Realidade, Informação e a Medição",
       "narration": "A mecânica quântica entrelaça observador e observado. A função de onda colapsa (ou ramifica) na medição. O observador consciente causa colapso? (Wigner, von Neumann — visão minoritária hoje). Decoerência explica aparência de colapso sem observador consciente — ambiente 'mede' continuamente. Mas a medição quântica permanece primitiva: a natureza 'escolhe' resultado probabilístico. Wheeler (1989): 'It from bit' — cada ato de medição (bit) contribui para construir a realidade (it). Universo participatório: observadores são necessários para dar realidade ao passado (experimento de escolha atrasada). A informação é ontologicamente primária? 'Toda coisa física — it — deriva sua existência de bits.' A distinção entre 'simulação' e 'realidade base' dissolve-se: ambas são processamento de informação. A questão não é 'somos simulação?' — é 'o que é computação?'",
-      "visual": "Wigner/von Neumann: consciência causa colapso? (minoria). Decoerência: ambiente mede continuamente. Wheeler 1989: 'It from bit'. Medição (bit) constrói realidade (it). Universo participatório: observadores dão realidade ao passado (escolha atrasada). Informação = primária ontologicamente. Simulação vs realidade base: ambas = processamento de informação. 'Questão não é "somos simulação?" — é "o que é computação?"'",
+      "visual": "Wigner/von Neumann: consciência causa colapso? (minoria). Decoerência: ambiente mede continuamente. Wheeler 1989: 'It from bit'. Medição (bit) constrói realidade (it). Universo participatório: observadores dão realidade ao passado (escolha atrasada). Informação = primária ontologicamente. Simulação vs realidade base: ambas = processamento de informação. 'Questão não é \"somos simulação?\" — é \"o que é computação?\"'",
       "duration_seconds": 60,
       "claims": ["measurement-problem", "computational-universe", "simulation-hypothesis", "many-worlds-interpretation"],
       "transition": "cut",
-      "sd_prompt": "Wigner/von Neumann: consciousness causes collapse? (minority). Decoherence: environment measures continuously. Wheeler 1989: 'It from bit'. Measurement (bit) builds reality (it). Participatory universe: observers give reality to past (delayed choice). Information = ontologically primary. Simulation vs base reality: both = information processing. 'Question is not "are we simulation?" but "what is computation?"' 8K"
+      "sd_prompt": "Wigner/von Neumann: consciousness causes collapse? (minority). Decoherence: environment measures continuously. Wheeler 1989: 'It from bit'. Measurement (bit) builds reality (it). Participatory universe: observers give reality to past (delayed choice). Information = ontologically primary. Simulation vs base reality: both = information processing. 'Question is not \"are we simulation?\" but \"what is computation?\"' 8K"
     },
     {
       "scene": 9,
@@ -100,7 +100,7 @@
       "duration_seconds": 60,
       "claims": ["consciousness-hard-problem", "measurement-problem", "many-worlds-interpretation", "inflation-theory", "anthropic-principle"],
       "transition": "cut",
-      "sd_prompt": "Sagan: 'We are the universe experiencing itself.' Inflation: quantum fluctuations → structure → observers. CMB: we observe → collapse/branching. QM: measurement requires observer. Anthropic: only universes with observers observed. Copernicus/Darwin: removed human from center. QM/Cosmology: replace as necessary. 'No God\'s-eye view — only views from inside.' 8K"
+      "sd_prompt": "Sagan: 'We are the universe experiencing itself.' Inflation: quantum fluctuations → structure → observers. CMB: we observe → collapse/branching. QM: measurement requires observer. Anthropic: only universes with observers observed. Copernicus/Darwin: removed human from center. QM/Cosmology: replace as necessary. 'No God's-eye view — only views from inside.' 8K"
     },
     {
       "scene": 10,

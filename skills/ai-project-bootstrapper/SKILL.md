@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [ai-project-bootstrapper](../../00_skills/(creation)/ai-project-bootstrapper/SKILL.md).

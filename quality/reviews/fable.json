@@ -1,0 +1,25 @@
+{
+  "skill": "fable",
+  "package_hash": "795a6ad29c3f09641d70247bf786c7d7f4dd54568fc63ddc98b07fc6a17eddda",
+  "positive_triggers": [
+    "Standard problem-solving loop",
+    "classify",
+    "gather evidence"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/fable"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

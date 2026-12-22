@@ -1,6 +1,6 @@
 {
   "skill": "si-data-training",
-  "package_hash": "77b893717322e212b5989ebf6eb3b8be5c99fc8d40074250530e473fe283efbf",
+  "package_hash": "2380a9fb5b411953346e4b45ab74ae96edf8d760a0dacc52919fcec8b475c6f0",
   "positive_triggers": [
     "training strategy",
     "pretraining",
@@ -13,13 +13,13 @@
   ],
   "source": {
     "repository": "workspace",
-    "date": "2026-12-12",
+    "date": "2026-12-22",
     "path": "00_skills/(development)/si-data-training"
   },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
 }

@@ -1,0 +1,25 @@
+{
+  "skill": "evolutionary-modular-architecture",
+  "package_hash": "06158666852eb229b1469e006883f396fa6e387e82e123fb6c7af99aba153f99",
+  "positive_triggers": [
+    "Design modular monoliths",
+    "DDD contexts",
+    "adapters"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/evolutionary-modular-architecture"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

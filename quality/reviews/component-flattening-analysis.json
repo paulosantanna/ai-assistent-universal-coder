@@ -1,0 +1,25 @@
+{
+  "skill": "component-flattening-analysis",
+  "package_hash": "2317b35bec173fd17642f11a8fe172e09f1d03b8c4dedc6e95795d9a2e88b652",
+  "positive_triggers": [
+    "Find misplaced classes",
+    "fix component hierarchy",
+    "Use for orphaned classes"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/component-flattening-analysis"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

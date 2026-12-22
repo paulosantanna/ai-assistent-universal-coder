@@ -1,0 +1,25 @@
+{
+  "skill": "sales-motion-design",
+  "package_hash": "e6f33e28ace39debc336fea124664feb941d364924f8b439a56e6ae164acd10b",
+  "positive_triggers": [
+    "Choose PLG vs sales-led",
+    "design the sales motion",
+    "time-to-first-value"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/sales-motion-design"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

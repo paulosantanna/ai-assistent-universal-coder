@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # critical-thinking-governor
 
 Read and follow `00_skills/(development)/critical-thinking-governor/SKILL.md` and its relevant local modules.

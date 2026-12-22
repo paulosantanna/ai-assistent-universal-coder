@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # policy-hardening-auditor
 
 Read and follow `00_skills/(security)/policy-hardening-auditor/SKILL.md` and its relevant local modules.

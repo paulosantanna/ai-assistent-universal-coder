@@ -12,6 +12,8 @@ metadata:
 
 Governance: CodENavi Full Workspace v2 (BRIEFING→DEBRIEF); skill of `codenavi-agent`; inherits `AGENTS.md`. Lenses are internal; no new agent identities; no bypass of secret or permission gates.
 
+This gate runs inside the RLAIF workspace memory loop. Read `.notebook/rlaif-digest.md` first.
+
 ## Mission
 
 Specify, then Design and Tasks only when the size needs them, then Execute. Ask every product decision before approval, write EARS criteria, and ship one vertical slice with one commit at a time.

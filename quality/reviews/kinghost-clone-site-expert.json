@@ -1,0 +1,25 @@
+{
+  "skill": "kinghost-clone-site-expert",
+  "package_hash": "1705e3af6cf087a8e6dda7dfac7b04b41bbae4167c329df70e11a6b5cb00ef7a",
+  "positive_triggers": [
+    "Governed KingHost site clone via verified FTP copy",
+    "never mutating the origin",
+    "Use for KingHost clones"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(cloud)/kinghost-clone-site-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

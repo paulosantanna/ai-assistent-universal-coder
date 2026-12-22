@@ -1,6 +1,6 @@
 {
   "skill": "tlc-discover",
-  "package_hash": "6046c9262773364f6a55fad0de128e8896739d88401e334e78a46c3f9aa7d4a2",
+  "package_hash": "3badf04244c4d4097bbbc9b154e70718d64fc126538297f73e735029c3eb71c3",
   "positive_triggers": [
     "should we build this",
     "discovery",
@@ -12,13 +12,14 @@
     "missing source prerequisites"
   ],
   "source": {
-    "repository": "tech-leads-club/agent-skills",
-    "commit": "790fa0e270b08398d381de1d759c1883d7daf810"
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/tlc-discover"
   },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
 }

@@ -1,0 +1,25 @@
+{
+  "skill": "diff-reviewer",
+  "package_hash": "0d011be6615e2d28626b21e25fca6ff7fd675f48a354912bfc529361450526db",
+  "positive_triggers": [
+    "Review generated diffs",
+    "patches for correctness",
+    "evidence"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/diff-reviewer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

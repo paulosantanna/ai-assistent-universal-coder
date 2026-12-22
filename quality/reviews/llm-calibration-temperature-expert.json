@@ -1,0 +1,25 @@
+{
+  "skill": "llm-calibration-temperature-expert",
+  "package_hash": "7bd59314196160e5921c5f3573d32eb77318467fe986ac502cc807e315357d8c",
+  "positive_triggers": [
+    "Engineer LLM decoding",
+    "calibration behavior instead of tuning temperature blindly",
+    "Use for LLM calibration"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/llm-calibration-temperature-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

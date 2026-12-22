@@ -1,0 +1,25 @@
+{
+  "skill": "chrome-devtools",
+  "package_hash": "dc7adfd030f3ab9ec1068d84d733bfb88b67921670636f98139ab81e5b2d80d4",
+  "positive_triggers": [
+    "profile pages via Chrome DevTools MCP",
+    "performance",
+    "Use for 'debug this page'"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/chrome-devtools"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

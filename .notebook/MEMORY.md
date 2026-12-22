@@ -1,3 +1,58 @@
+## RLAIF workspace memory loop - 2026-12-22
+
+Updated: 2026-12-22. Entry point: `00_skills/(learning)/rlaif-cycle/SKILL.md`.
+
+- Decision: spec-driven, the-judge, the-fool, blind-tester e as demais skills/agentes vivos dos dois workspaces ficam no loop RLAIF. O digest é lido primeiro.
+- Decision: gate ausente ou falho é sinal de audit RLAIF e redo com novo agent. Round-cap não esconde gate falho.
+- Fact: tester cego independente fechou PASS 10/10. Evidence: packet com os quatro gates; `plan --round 3` com gate falho devolve `audit`.
+
+## Gates obrigatórios - 2026-12-22
+
+Updated: 2026-12-22. Entry point: `AGENTS.md`.
+
+- Decision: toda chamada de agent exige spec-driven, the-judge, the-fool e blind-tester. Falha ou omissão invoca um novo agent.
+- Decision: blind-tester só aceita 10/10. `oracle_quote` precisa estar no pedido. Packet e verdict recusam bypass, cheat e claimed PASS.
+- Fact: tester cego independente fechou PASS 10/10. Evidence: helper `gates` exit 4 em gate ausente; verdict score 9 exit 3.
+
+## Blind tester - 2026-12-22
+
+Updated: 2026-12-22. Entry point: `00_skills/(quality)/blind-tester/SKILL.md`.
+
+- Decision: o oráculo é o pedido da tela de contexto. O resumo do primeiro agente não entra no packet.
+- Decision: no Universal o tester é lente de `codenavi-agent`, sem nova identidade. No ECC existe `agents/blind-tester.md`.
+- Fact: `validate-workspace.py` PASS com 401 skills. Review `quality/reviews/blind-tester.json` hash `8b8f244b96f226a1c1c7d1fd086e374791f427777fe53e72d9209de6fd2941eb`.
+- Fact: `probe` aceita só `127.0.0.1`, `localhost` e `::1`. Evidência de loopback: status 418 e body JSON.
+
+## Ciclo RLAIF Haiku 5.5 - 2026-12-21
+
+Updated: 2026-12-21. Entry point: `00_skills/(learning)/rlaif-cycle/SKILL.md`.
+
+- Decision: o gerador continua nesta janela. O auditor é Haiku 5.5 só em tarefa pesada. A memória operacional é o digest `.notebook/rlaif-digest.md` e `.cursor/rules/rlaif-learned.md`.
+- Fact: a API aceita `thinking: {"type":"disabled"}` no Haiku 5.5 só até effort `high`. Em `xhigh` ou `max` devolve 400. Fonte: platform.claude.com effort e turn-off, lidas em 2026-12-21.
+- Fact: Claude Code 2.1.353 está logado nesta máquina. A documentação de model-config diz que thinking não pode ser desligado no Haiku 5.5 nesse CLI. O helper exige `ANTHROPIC_API_KEY`.
+- Fact: `validate-workspace.py` PASS com 400 skills. Review `quality/reviews/rlaif-cycle.json` hash `c18d1c93e95e6b576df8d6a8b7b921884aa59a2ceca4a7219acbd9d158f309bd`.
+- Limit: auditoria ao vivo não executada. ECC espelha o mesmo contrato em `skills/rlaif-cycle/`.
+
+## DeepSeek V4.1 - linhagem científica local - 2026-12-18
+
+Updated: 2026-12-18. Entry point: `D:\Git\DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8\scientific\README.md`.
+
+- Decision: `SCIENTIFIC_FROM_SCRATCH` usa as classes de `inference/model.py` e recusa shards e `tokenizer.json`. O config lançado não é alocado neste host. O perfil que roda é laboratory, 79 388 parâmetros.
+- Fact: unittest `scientific.tests.test_scientific` 12 OK. Self-check saiu 0. Perda 4,834819 → 3,269507 em 12 passos de um lote sintético. RMSE RK4 2,84689e-6. `targets_achieved` false. Evidência: `scientific/evidence/laboratory-self-check.json`.
+- Fact: o escore documental chama `compute_soviet_score` e `calculate_noul` do arquivo `judgment.py` em DiabeticsresearchJEV. Limiar 0,90.
+- Limit: TileLang ausente. O treino não executa GEMM FP8/FP4. A queda de perda não é conhecimento científico do checkpoint.
+
+## DeepSeek V4.1 - runtime local no main - 2026-12-18
+
+Updated: 2026-12-18. Entry point: `07_mapeamentos/deepseek-v41-2026-12-18/README.md`.
+
+- Fact: checkpoint `c19ca5ca4eaeb79d29fdf08aea8327da95b1116a` tem 29 de 48 shards. Faltam 1-4, 6-10, 12, 25, 41-48. Engram sao 47 e 48.
+- Fact: servidor clonado em `D:/Git/sglang` main `d9b9622b938a`. Pinos em `python/pyproject.toml`: torch 2.15.0, transformers 5.19.0, tilelang 0.1.12, flashinfer_python[cu13] 0.7.7, humming-kernels[cu13] 0.1.18, sgl-deep-ep 0.1.3.post2, sgl-deep-gemm 0.3.0, sgl-flash-mla 1.0.5, sglang-kernel 0.4.12.
+- Fact: o wheel nao esta no checkout main de DeepGEMM (`origin/release/v0.3.0`), FlashMLA (`origin/sgl`) e deepseek-recipe (HEAD remoto `dev`).
+- Decision: matriz de 405 skills Universal e 437 ECC fica em `skills.csv`. A coluna relation e lexica. Inferencia nao foi executada.
+- Evidence: `07_mapeamentos/deepseek-v41-2026-12-18/runtime.json` sha256 `ea76d850484af725e00935245f5fb6f3947a703c37a5f1343d9faa263dc8fcb7`. Copia em `E:/Github/ECC/.notebook/deepseek-v41/`.
+
+
 ## Curriculo staff de IA — 2026-12-11
 
 Updated: 2026-12-11. Entry point: `00_skills/(development)/si-curriculum-index/SKILL.md`.

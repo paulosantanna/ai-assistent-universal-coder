@@ -1,0 +1,25 @@
+{
+  "skill": "ai-sdr",
+  "package_hash": "85a613cf470d2c305c37e18e8598d9d524c7f256a886b646781dec0b48e11e24",
+  "positive_triggers": [
+    "AI SDR deployment",
+    "qualification automation",
+    "signal routing"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/ai-sdr"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

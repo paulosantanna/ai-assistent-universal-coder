@@ -1,0 +1,25 @@
+{
+  "skill": "tactical-ddd",
+  "package_hash": "bd180bba2fdc8530cdd419c8fcce826883156a80d8ae1e0dc2e4156b179d8788",
+  "positive_triggers": [
+    "Detect anemic domain models",
+    "refactor to rich DDD models",
+    "Use for DDD model reviews"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/tactical-ddd"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

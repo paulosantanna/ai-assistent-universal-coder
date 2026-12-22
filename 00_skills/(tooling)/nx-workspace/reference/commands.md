@@ -2,6 +2,20 @@
 
 Complete command reference with advanced options and patterns.
 
+## Contents
+
+- Project Listing
+- Project Configuration
+- Running Tasks
+- Affected Commands
+- Dependency Graph
+- Cache Management
+- Generator Commands
+- Workspace Analysis
+- Migrations
+- Workspace Shortcuts
+- Common Workflows
+
 ## Project Listing
 
 ### Basic Listing

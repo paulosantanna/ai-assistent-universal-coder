@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # resolver-comentarios
 
 Read and follow `00_skills/(development)/resolver-comentarios/SKILL.md` and its relevant local modules.

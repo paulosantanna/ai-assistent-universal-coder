@@ -1,12 +1,14 @@
 ---
 name: nemo-mbridge-perf-cpu-offloading
-description: "Offload optimizer or activations to CPU. Use for cpu offloading. Do NOT use for CUDA graphs."
+description: "Enable a documented CPU offload path for optimizer state or activations that fits the rest of the run. Use when asked to offload optimizer or activations to CPU. Do NOT use for CUDA graph work."
 license: "Apache-2.0"
 metadata:
   author: NVIDIA Corporation
   version: "1.0.0"
   owner_agent: codenavi-agent
 ---
+
+RLAIF workspace memory loop: read the digest first.
 
 # CPU Offloading
 

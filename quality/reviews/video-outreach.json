@@ -1,0 +1,25 @@
+{
+  "skill": "video-outreach",
+  "package_hash": "711cee58280400242b92f3e56e15106d14802d0b3c4cab96a8fb70aa15c8fa27",
+  "positive_triggers": [
+    "Video-first cold outreach",
+    "personalized video at scale",
+    "async selling"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/video-outreach"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

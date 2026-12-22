@@ -1,0 +1,25 @@
+{
+  "skill": "release-readiness-judge",
+  "package_hash": "192c6a3298c65d35133f862d8670221a1174a968761047bc0b90cfe72e4ad093",
+  "positive_triggers": [
+    "Validate release readiness with deterministic gates",
+    "Use for release readiness checks",
+    "Validate"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/release-readiness-judge"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

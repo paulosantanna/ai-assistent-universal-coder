@@ -4,6 +4,20 @@ Updated: 2026-10-10
 
 ---
 
+## Contents
+
+- Error Handling Philosophy
+- thiserror (Libraries)
+- anyhow (Applications)
+- eyre (Applications - Richer Backtraces)
+- Custom Error Types (Advanced)
+- Result Type Aliases
+- Error Handling Patterns
+- Common Patterns Comparison
+- Anti-Patterns to Avoid
+- Testing Errors
+- References
+
 ## Error Handling Philosophy
 
 | Context | Recommended Crate | Reason |

@@ -1,0 +1,25 @@
+{
+  "skill": "subagent-creator",
+  "package_hash": "a2c35ea244a035993996125b88d6fef3074ef09abca1bd3c7955aba2f5f271b4",
+  "positive_triggers": [
+    "Design bounded lenses of codenavi-agent with one deliverable",
+    "a verdict",
+    "Use for verifier"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(creation)/subagent-creator"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

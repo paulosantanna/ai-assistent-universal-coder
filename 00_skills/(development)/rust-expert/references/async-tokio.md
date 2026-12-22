@@ -4,6 +4,21 @@ Updated: 2026-10-10
 
 ---
 
+## Contents
+
+- Tokio Runtime Setup
+- Spawning Tasks
+- Concurrency Primitives
+- Synchronization
+- Cancellation Safety
+- Backpressure
+- Graceful Shutdown
+- Time & Timers
+- Async I/O Traits
+- Common Pitfalls
+- Testing Async Code
+- References
+
 ## Tokio Runtime Setup
 
 ### Basic Runtime

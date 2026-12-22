@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # architecture-decision-record
 
 Read and follow `00_skills/(architecture)/architecture-decision-record/SKILL.md` and its relevant local modules.

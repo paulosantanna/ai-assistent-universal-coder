@@ -1,0 +1,25 @@
+{
+  "skill": "perf-lighthouse",
+  "package_hash": "1ef5d77f32c0214f537daeea766b505a51580022b2072b229b58d04ead6a6428",
+  "positive_triggers": [
+    "Run Lighthouse via CLI",
+    "parse reports",
+    "set budgets"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(performance)/perf-lighthouse"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

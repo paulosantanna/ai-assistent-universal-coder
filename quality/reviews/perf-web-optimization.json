@@ -1,0 +1,25 @@
+{
+  "skill": "perf-web-optimization",
+  "package_hash": "4df54f119e402b7ce19eee0d1e1309ff51881ef22eb22eb64d40b2621f019235",
+  "positive_triggers": [
+    "then cut bundle size",
+    "page speed",
+    "Use for web performance work"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(performance)/perf-web-optimization"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

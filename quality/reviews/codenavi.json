@@ -1,0 +1,25 @@
+{
+  "skill": "codenavi",
+  "package_hash": "9489b1f161d6ebb9db43b2592e23a712aa619f0b5d73b5e84a38bd894840e418",
+  "positive_triggers": [
+    "Investigate unknown codebases",
+    "change them surgically",
+    "Use for bugs"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/codenavi"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

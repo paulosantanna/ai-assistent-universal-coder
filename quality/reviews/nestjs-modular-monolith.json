@@ -1,0 +1,25 @@
+{
+  "skill": "nestjs-modular-monolith",
+  "package_hash": "fe8201f9b0041ac2ca3b22d84fb49f8358e0d0b7c3c74a4bb1c2d8234b625f11",
+  "positive_triggers": [
+    "Design NestJS modular monoliths with DDD",
+    "clean architecture",
+    "Use for NestJS bounded contexts"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/nestjs-modular-monolith"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

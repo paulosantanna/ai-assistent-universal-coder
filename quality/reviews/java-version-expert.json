@@ -1,0 +1,25 @@
+{
+  "skill": "java-version-expert",
+  "positive_triggers": [
+    "Route Java work to the exact verified JDK profile",
+    "loading only needed knowledge",
+    "Use for JDK version routing"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "package_hash": "7d8c1cc61cbda62650f96e5da68521c1a801521a31cd81624678a781be6a8877",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/java-version-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

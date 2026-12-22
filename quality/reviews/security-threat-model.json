@@ -1,0 +1,25 @@
+{
+  "skill": "security-threat-model",
+  "package_hash": "cccac31d51587aeddb9e767238671b6b768c6219610960034fc5310447e42d2c",
+  "positive_triggers": [
+    "Repo-grounded threat model",
+    "trust boundaries",
+    "attackers"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/security-threat-model"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

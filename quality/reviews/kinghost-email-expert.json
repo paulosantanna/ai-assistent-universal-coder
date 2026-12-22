@@ -1,0 +1,25 @@
+{
+  "skill": "kinghost-email-expert",
+  "package_hash": "8bd0506873ed7d6acc17af73d09d4c0cc78fb83c6f966e83822298fe158649dc",
+  "positive_triggers": [
+    "Governed KingHost email",
+    "mailboxes",
+    "recovery"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(cloud)/kinghost-email-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

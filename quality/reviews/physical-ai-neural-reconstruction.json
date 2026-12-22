@@ -1,6 +1,6 @@
 {
   "skill": "physical-ai-neural-reconstruction",
-  "package_hash": "b3e6cc4ca16296d3fabbf4e74a6b8a2f333d9de310d0c263a27d94bca093ee4c",
+  "package_hash": "df129b2bc4a7a9b923e01b3c652e4c70f98e8eeaae16d2cc1405e6c278fb7c51",
   "positive_triggers": [
     "nurec",
     "neural reconstruction",
@@ -11,13 +11,17 @@
     "viewer UX edits",
     "clinical imaging"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(physical-ai)/physical-ai-neural-reconstruction"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

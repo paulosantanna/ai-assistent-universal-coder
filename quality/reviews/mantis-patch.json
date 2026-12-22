@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-patch",
+  "package_hash": "f3a625f3b5286c572fbd34d4d276e4957332d73e5419d87c3bca6c8622b06e81",
+  "positive_triggers": [
+    "Generate minimal security fixes in isolated copies",
+    "then apply",
+    "Use for reproduced findings"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-patch"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

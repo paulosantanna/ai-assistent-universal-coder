@@ -1,0 +1,25 @@
+{
+  "skill": "kubernetes-code-context-mapper",
+  "package_hash": "42f344d1598484f83af755841d557fed3f0b3c62748c21c67c33af1ce26c85d2",
+  "positive_triggers": [
+    "Map Kubernetes workloads",
+    "services",
+    "logs back to repo code"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(cloud)/kubernetes-code-context-mapper"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

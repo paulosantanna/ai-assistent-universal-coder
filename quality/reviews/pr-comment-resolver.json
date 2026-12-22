@@ -1,0 +1,25 @@
+{
+  "skill": "pr-comment-resolver",
+  "package_hash": "2e38e64a24c90abb9d53350e45429baca53a109a6f21945f4953cb18d3691c3e",
+  "positive_triggers": [
+    "Resolve PR review comments systematically",
+    "without blindly obeying incorrect feedback",
+    "Use for PR comment resolution"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/pr-comment-resolver"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

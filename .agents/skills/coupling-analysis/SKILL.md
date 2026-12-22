@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # coupling-analysis
 
 Read and follow `00_skills/(architecture)/coupling-analysis/SKILL.md` and its relevant local modules.

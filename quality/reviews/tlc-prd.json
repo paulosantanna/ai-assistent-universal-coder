@@ -1,12 +1,10 @@
 {
   "skill": "tlc-prd",
-  "package_hash": "fdc82cfa8923af0db8682e7450a6ddb766b7fdd9ec02fb8920a1ce979a01e200",
+  "package_hash": "4ea3f070d6fa185fc58a4cd94dbfdf746a2dc831071681d4465f87f2592e8798",
   "positive_triggers": [
     "write the PRD",
-    "create the PRD",
     "PRD",
-    "product spec",
-    "product requirements"
+    "Interview an idea into a PRD"
   ],
   "negative_scope": [
     "outside source scope",
@@ -14,14 +12,14 @@
     "missing source prerequisites"
   ],
   "source": {
-    "repository": "tech-leads-club/agent-skills",
-    "commit": "7f93bf3b15b3af417929781dbf9a3950ace7c144",
-    "path": "(development)/tlc-prd"
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/tlc-prd"
   },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
 }

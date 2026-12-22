@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-pipeline-adapter",
+  "package_hash": "61933c029e333dbdfd14b0f3d8914f60514cd1eab39d8e1ba68b44ceb958466b",
+  "positive_triggers": [
+    "Design custom deterministic harnesses that wrap Mantis skills",
+    "Use for building your own pipeline",
+    "Design"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-pipeline-adapter"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

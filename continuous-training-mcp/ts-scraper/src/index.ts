@@ -1,5 +1,5 @@
 import axios from 'axios';
-import * as cheerio from 'cheerio';
+import { parse, type DefaultTreeAdapterTypes } from 'parse5';
 import PQueue from 'p-queue';
 
 interface ScrapeResult {
@@ -50,32 +50,56 @@ function normalizeUrl(rawUrl: string): string | null {
   }
 }
 
-function extractContent(html: string, url: string): ScrapeResult {
+const SKIPPED_TAGS = new Set(['script', 'style', 'nav', 'footer', 'header', 'aside', 'noscript']);
+
+type Node = DefaultTreeAdapterTypes.Node;
+type Element = DefaultTreeAdapterTypes.Element;
+
+// Iterative walk: a hostile page with deep nesting must not overflow the call stack.
+function walk(root: Node, visit: (node: Node) => boolean): void {
+  const stack: Node[] = [root];
+  while (stack.length > 0) {
+    const node = stack.pop() as Node;
+    if (!visit(node) || !('childNodes' in node)) continue;
+    for (let i = node.childNodes.length - 1; i >= 0; i -= 1) stack.push(node.childNodes[i]);
+  }
+}
+
+export function extractContent(html: string, url: string): ScrapeResult {
   const startTime = Date.now();
-  const $ = cheerio.load(html);
+  const document = parse(html);
 
-  const title = $('title').first().text().trim();
+  let titleNode: Element | undefined;
+  let body: Element | undefined;
+  walk(document, (node) => {
+    if (node.nodeName === 'title') titleNode ??= node as Element;
+    if (node.nodeName === 'body') body ??= node as Element;
+    return true;
+  });
 
-  $('script, style, nav, footer, header, aside, noscript').remove();
-
-  const content = $('body')
-    .text()
-    .replace(/\s+/g, ' ')
-    .trim()
-    .substring(0, 100000);
+  const textOf = (root: Node): string => {
+    const parts: string[] = [];
+    walk(root, (node) => {
+      if (node.nodeName === '#text') parts.push((node as DefaultTreeAdapterTypes.TextNode).value);
+      return !SKIPPED_TAGS.has(node.nodeName);
+    });
+    return parts.join('');
+  };
 
   const links: string[] = [];
-  $('a[href]').each((_, el) => {
-    const href = $(el).attr('href');
-    if (href && href.startsWith('http')) {
-      links.push(href);
+  walk(document, (node) => {
+    if (SKIPPED_TAGS.has(node.nodeName)) return false;
+    if (node.nodeName === 'a') {
+      const href = (node as Element).attrs.find((attr) => attr.name === 'href')?.value;
+      if (href && href.startsWith('http')) links.push(href);
     }
+    return true;
   });
 
   return {
     url,
-    title,
-    content,
+    title: titleNode ? textOf(titleNode).trim() : '',
+    content: body ? textOf(body).replace(/\s+/g, ' ').trim().substring(0, 100000) : '',
     links: links.slice(0, 100),
     statusCode: 200,
     responseTimeMs: Date.now() - startTime,

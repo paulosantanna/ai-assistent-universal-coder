@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # multirepo-ecosystem-mapper
 
 Read and follow `00_skills/(mapping)/multirepo-ecosystem-mapper/SKILL.md` and its relevant local modules.

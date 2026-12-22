@@ -1,0 +1,25 @@
+{
+  "skill": "atualizar-dependencias",
+  "package_hash": "bf467754b478997b95849f605090f14014807bf77b28101c7adfcb66e077ce4b",
+  "positive_triggers": [
+    "Update dependencies with manifest/lockfile compatibility",
+    "regression evidence",
+    "Use for atualizar dependências"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/atualizar-dependencias"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

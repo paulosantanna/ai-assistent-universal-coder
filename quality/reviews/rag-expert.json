@@ -1,10 +1,10 @@
 {
   "skill": "rag-expert",
-  "package_hash": "2ba0d607a6af3cca6b077794707841ba3620d4ab8541da644671dc7b330980a1",
+  "package_hash": "1ebaa9faa9413fd8c05f3736dc8994edfc9799ccbc200f5ec253a7cae6bdb406",
   "positive_triggers": [
-    "RAG-expert",
-    "implementar RAG",
-    "avaliar RAG"
+    "Implement",
+    "evaluate grounded retrieval",
+    "hybrid search"
   ],
   "negative_scope": [
     "unrelated graph visualization",
@@ -14,9 +14,9 @@
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; not measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Runtime test evidence is reported separately; no enterprise accuracy claim",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {
@@ -57,5 +57,10 @@
       "score": 55.0,
       "evidence": ".work/rag-graph-laya/original-rag.md and rag-baseline.json: baseline23structural checks pass; pipeline/metrics present, generic example/error module and no domain execution/evaluation interfaces"
     }
+  },
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/rag-expert"
   }
 }

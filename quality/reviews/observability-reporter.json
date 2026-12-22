@@ -1,0 +1,25 @@
+{
+  "skill": "observability-reporter",
+  "package_hash": "2d067c867d959d9baa12594f142894f300273d00caff5c5599b15d59f88c6643",
+  "positive_triggers": [
+    "Generate timelines",
+    "trace summaries",
+    "failure analysis"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(monitoring)/observability-reporter"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -260,7 +260,7 @@ unavailable-on-aarch64 `usd-core` dependency. It then rereads all installed
 distribution versions and blocks if any direct or transitive pin differs.
 
 If `uv` is missing, the `repo_python` runtime entry includes an install hint:
-`curl -LsSf https://astral.sh/uv/install.sh | sh`.
+the official uv install page (`https://docs.astral.sh/uv/`), installed as a separate, checksum-verified step.
 
 ## Output Format
 

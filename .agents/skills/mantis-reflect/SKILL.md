@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # mantis-reflect
 
 Read and follow `00_skills/(security)/mantis-reflect/SKILL.md` and its relevant local modules.

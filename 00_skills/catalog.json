@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated": "2026-12-12",
+  "updated": "2026-12-22",
   "governance": "CodENavi Full Workspace v2",
   "skills": [
     {
@@ -13,8 +13,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "4654360c1bddfa5b3d1eb10b436bd646dc7bd5a17a61efee79c4fc406fbf49eb"
+      "lines": 47,
+      "sha256": "ad4a60cf96f77d37946e150625857acc312f4af6c38b93884c82a9b11e032990"
     },
     {
       "id": "acta-aurea",
@@ -26,8 +26,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "photographic",
-      "lines": 43,
-      "sha256": "5941a4571d6bee1603406b4ed5d279b9f9aebbe475799766a60103c31b574493"
+      "lines": 45,
+      "sha256": "812f35e2a0183c0bd0470ab4ab5438d056f94ebfca668732eceb9871675f3ed8"
     },
     {
       "id": "adr-decision-writer",
@@ -39,8 +39,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "04e50567710094a534508ee8c0a0f306848bc20b8106e1f72c400f55b8c24aa5"
+      "lines": 44,
+      "sha256": "1763302ccd0b7413140218cec18b0c74177931edf40f85ad8db285db7caaa016"
     },
     {
       "id": "agent-trace-validator",
@@ -52,8 +52,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 63,
-      "sha256": "01c8661e57a41b9be5463085b2c17e97e929e8d7d0d595892fb3614b4254f815"
+      "lines": 65,
+      "sha256": "84927e02a3543e2222eab19cbf6db0fc62f5170f0b2681bd8d91108b133bf46c"
     },
     {
       "id": "ai-architecture-expert",
@@ -65,8 +65,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 36,
-      "sha256": "52448e44edc4c0d09dad5d37f0d51a4cf5249b8a8c25e24aed6112c1fd1dc1d0"
+      "lines": 38,
+      "sha256": "7dde20cc4b8297ed4aec398eb893393e8dcfd28b8732bfd1a3dcf98748d9ad88"
     },
     {
       "id": "ai-cold-outreach",
@@ -78,8 +78,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 48,
-      "sha256": "0fc8efea14848f653d618f94e28bae600c38c40d8241b0181fadfddba30c0923"
+      "lines": 50,
+      "sha256": "d59033fdf090ec2ba43cb10849cec832de8075ac507b4c11499e307e5c80cdfa"
     },
     {
       "id": "ai-continuous-training-maintainer",
@@ -91,8 +91,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 58,
-      "sha256": "5f5788f1cc131748af8d9ff96f3eae71b72d8127470e531a41111760519818c1"
+      "lines": 60,
+      "sha256": "fe8bed9d233b0f9d9ba2604e6ec1b1f9f89be6a060d2b12526f1ed8f48307ae1"
     },
     {
       "id": "ai-engineering-expert",
@@ -104,8 +104,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 39,
-      "sha256": "03ee536b42c045b7905e686a219f8b7a7095416ac8d8ad3df41f77af3466e4a2"
+      "lines": 41,
+      "sha256": "c4e9576833ee5001c29385720a43be5949b9fbbe0611686637233d26d1e2e8f5"
     },
     {
       "id": "ai-evals-expert",
@@ -117,8 +117,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 29,
-      "sha256": "cab51b6074fb8efa7838cbdfea6ae022685b0678eb6274d8b9868bb5245c5437"
+      "lines": 31,
+      "sha256": "c9df28d0058f7d0b7823359bccb8b42fd1ff585b29ce12c90af3c7ff215e2c05"
     },
     {
       "id": "ai-pricing",
@@ -130,8 +130,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 49,
-      "sha256": "45efbb40012fbca010b9f1ea10765c0d18ab85fbceca99a00f75027eb52741a3"
+      "lines": 51,
+      "sha256": "495701d28fcec58afb1499165950f1f7bf3bb96687b93bad7fcee912fcdc7858"
     },
     {
       "id": "ai-project-bootstrapper",
@@ -143,8 +143,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "f3beb4ee6d8c8ac31299accdc1cac6b953fe1cc6a6a75ca4a2e473c1784b3057"
+      "lines": 44,
+      "sha256": "87997e3a957a6d3fc399587b5c249fdb7d972cea51e8b468662888f408a265c4"
     },
     {
       "id": "ai-sdr",
@@ -156,8 +156,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 46,
-      "sha256": "80933c6668fa62948ada329601f083af37c12ecce1c17885867fdd25c3c8b868"
+      "lines": 48,
+      "sha256": "fa75dfc2422c4dccbf79822a26e9d90f44b884439dc6e3c3dec8f8df9e2f858a"
     },
     {
       "id": "ai-seo",
@@ -169,8 +169,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 56,
-      "sha256": "8c3bf681850cd0c3431a2c6d706f1c1b2b5a6de7c9589c926f32604519e3dc6e"
+      "lines": 58,
+      "sha256": "5367a135245272bfb550755558adde5809cd0de0c95f71c06132488e6fb9ac37"
     },
     {
       "id": "ai-ugc-ads",
@@ -182,8 +182,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 59,
-      "sha256": "e7d62f1f51c55b82cb6ac0a619bc40a2c4c4483b4af6843f2bfb6bb3d19466c4"
+      "lines": 61,
+      "sha256": "6a40d8885173f410becf03d662778bfd49c46013b414c3814a2e8071814223d2"
     },
     {
       "id": "always-on-agents",
@@ -195,8 +195,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 48,
-      "sha256": "3f18fb5f0ad61106b77e94f7ce6dfa26e5ab9257ce8ab2237d0eeb93be921d93"
+      "lines": 50,
+      "sha256": "035a9100a6ebed4ea2d50f3f4af866ba6fd8e42817e3d55847f54bfaa8232deb"
     },
     {
       "id": "angular-20-expert",
@@ -208,8 +208,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 37,
-      "sha256": "388f321753f91662b1e13faf58baf5aeb88fb0417ecb2073701e677aeafbca7c"
+      "lines": 39,
+      "sha256": "5bbea0cb88fef14582771e1107c80f839ba1e2e136292948da16a5c5872c63ce"
     },
     {
       "id": "angular-8-to-20-migration",
@@ -221,8 +221,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "photographic",
-      "lines": 45,
-      "sha256": "e70f552a632ff54e110bbf4ee565592c98766bc4dd7f6dcb6a7f726e2092f5df"
+      "lines": 47,
+      "sha256": "8d1921498dc255b118ebb124284bbf55fe7f7c2c64f6f8397963ac4fc8d2c27e"
     },
     {
       "id": "anti-hallucination-evaluator",
@@ -234,8 +234,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 72,
-      "sha256": "c78d0e3a85fe2b642116d9869ca7cba29c81a13eeb9e32d84110c3b92691cf67"
+      "lines": 74,
+      "sha256": "3f3a4fed1626a252878cf849b3d8504cca5bd17371c62bc7003b293568d41c3e"
     },
     {
       "id": "approval-governance-auditor",
@@ -247,8 +247,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "db90f8319a7d28282d79a2a43d6ae2a2fdb044c2e4da6390f35cc4fa07fdc734"
+      "lines": 44,
+      "sha256": "3df9533b02e056574537d96bdeb9776da0acbd613155a1af6e5ddb8f3bc02951"
     },
     {
       "id": "approval-requester",
@@ -260,8 +260,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 83,
-      "sha256": "5b3f8a585f889d1b9004ab395ae1c12452d912e49946cc5f4b2094a9610e2fe0"
+      "lines": 85,
+      "sha256": "271530e9a455a4d006df955670fc9eb80987329e46140dad17d9017278603137"
     },
     {
       "id": "architecturally-significant-requirement",
@@ -273,8 +273,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 41,
-      "sha256": "3c0cdac0ee4f21379fdc29a01784e6491163350c31e2a17238c3198015c090a9"
+      "lines": 43,
+      "sha256": "f0cc95772f62fc2eaa5c887c6b15cdfebdea84e39c977ca69dded43e3b9e6d84"
     },
     {
       "id": "architecture-decision-log",
@@ -286,8 +286,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 94,
-      "sha256": "de1eb1c0eee2b51455345912f5a360f4280f29849841bd16d28ae8e31b832adc"
+      "lines": 96,
+      "sha256": "d918157b74b51997a095aef36a9fe03a4d52c977784305ccae854893ce4e4720"
     },
     {
       "id": "architecture-decision-record",
@@ -299,8 +299,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 44,
-      "sha256": "67b1a87431a8f9324c93abd1ac15e45c64589cadfeef8c4c7e18837ed3082eec"
+      "lines": 46,
+      "sha256": "f4a66dc99562b0d11daddb95905cd5e72aa2dede6a20eaff80f38af2e4b2ba10"
     },
     {
       "id": "architecture-knowledge-management",
@@ -312,8 +312,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 99,
-      "sha256": "0c445670030bab8bf2c92dc23b6b30aae6da4d6e280fe2c6c2f9d703d735a1a0"
+      "lines": 100,
+      "sha256": "2f697c8f7f849be72adc141b8fbe244c269c932a74fe4f338484faeae4ebd168"
     },
     {
       "id": "architecture-mapper",
@@ -325,8 +325,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 68,
-      "sha256": "0cfc442d45a680562857ec8028125abce8e34a4445e2f29894fc7a99d801f6d8"
+      "lines": 70,
+      "sha256": "f433da57033753561ab551bbf72c286b9979abb38d044195809447e8e2f319e8"
     },
     {
       "id": "atualizar-dependencias",
@@ -338,8 +338,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 21,
-      "sha256": "e34fb9c8b1a5bd64cbcf7be5c384d10c7a5d0b0e2562db26243fc82d5cad850a"
+      "lines": 23,
+      "sha256": "8407d5eee5d34a18eff431f2c0dfa4ed5dbd15de31bb3fdc0fb6e3de604217bc"
     },
     {
       "id": "authorized-security-test-map",
@@ -351,8 +351,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 36,
-      "sha256": "ef7ede818147caffc0843e14870acb62f3e0e9f2190710f35c505ecc184ecbcf",
+      "lines": 38,
+      "sha256": "f43d51f44fb1bf03996a1a5d7d4c4bf855ee45e68233565ffa867f51e6809688",
       "updated": "2026-12-10"
     },
     {
@@ -365,8 +365,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 25,
-      "sha256": "e996bb2465169857eb5f99b236053e66674d9407bf7bf2a462243bd6714fdf12"
+      "lines": 27,
+      "sha256": "dca4f1abef356203541c20deee8e92a12b9a61e942d70a5a1b8d836fde0ab02d"
     },
     {
       "id": "aws-advisor",
@@ -378,8 +378,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 46,
-      "sha256": "d6defdf021ba37de03576adca0e7ab61827f8cdf726c8d7e2e1c433570655309"
+      "lines": 48,
+      "sha256": "3e2571775cd09e5b233d634fec47f05b070758ee76ddcd3e1e6e7909a5e1331e"
     },
     {
       "id": "aws-security-posture-map",
@@ -391,9 +391,23 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 36,
-      "sha256": "65f7cf442a6659d503d4a8aadb0066d4b1672848a3054e46e647d405db798ee0",
+      "lines": 38,
+      "sha256": "2bbe72b3bdcbc2151f411186f85c76e68a01b7bbedb93da74510021892d69eef",
       "updated": "2026-12-10"
+    },
+    {
+      "id": "blind-tester",
+      "aliases": [],
+      "path": "00_skills/(quality)/blind-tester/SKILL.md",
+      "category": "quality",
+      "description": "Ultra-rigorous 10/10 blind test of every agent task from the original context request. Use for teste cego or any agent task. Do NOT use to invent tests, bypass checks, or trust the first agent.",
+      "owner_agent": "codenavi-agent",
+      "risk_level": "medium",
+      "runtime_binding": "instruction_only",
+      "source": "workspace",
+      "lines": 51,
+      "sha256": "12dda7d58d0fd7f8fb1cc3d3ee9dca7a6f67996980aeb2717d0b289bdccf214a",
+      "updated": "2026-12-22"
     },
     {
       "id": "blueprint-generator",
@@ -405,8 +419,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 72,
-      "sha256": "b91524ffb8e948fc6fdae7e69c38cf1461e09f7159cf7bdfab4dca936eb2b775"
+      "lines": 74,
+      "sha256": "3d2e0310eb8be269ca8634e6edd4d9c20a1c4ed85859bb03a68b8c9ec5a7ef38"
     },
     {
       "id": "bm25-expert",
@@ -418,8 +432,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 30,
-      "sha256": "f4310629ef058ef71b4da2ad3b96ffc7afdb549ac36ffcc9114106cfc32eede7"
+      "lines": 32,
+      "sha256": "913d63b26dd7e3c77b18b77ed4d6a32669e2e0bae466b2d59b156647ea24dc3b"
     },
     {
       "id": "camel-banking-expert",
@@ -431,8 +445,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 28,
-      "sha256": "dc743bea6dddb8e78a1fa0959449db77ee972901d27b4bc483bbed81a2108241"
+      "lines": 30,
+      "sha256": "2c55e75bc2fe10811bd58ea67f5c908e3d30873efb880396e534c09f49f59ea6"
     },
     {
       "id": "change-trace-auditor",
@@ -444,8 +458,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 92,
-      "sha256": "2f9353b6ed4842e150c76a3234e734935ae19fa69a7caa4c40716e415d5d6fce"
+      "lines": 94,
+      "sha256": "592bcde280b2d5b449d527c1faf21903d8fd5a9e10b632d7487b88581bcd46ee"
     },
     {
       "id": "chromatic-mega-brain",
@@ -457,8 +471,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 44,
-      "sha256": "3846f2d8d1d29b4460774a8a45070ef70ec2f46994be80bd9ffa52aeb831353a"
+      "lines": 46,
+      "sha256": "0626bee47a1eec010e6afb2e7fb79c03d8b930cae02ad67d75a68a153649ea06"
     },
     {
       "id": "chrome-devtools",
@@ -470,8 +484,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 43,
-      "sha256": "b98c7c35fda76ea7221d0fb6285345b0a2141fd2791b0f0965d73f973da92938"
+      "lines": 45,
+      "sha256": "03ccb0d4958710688948b58404d2fd23a646b7b6ae7ce3bd781a1a3589f4e1c8"
     },
     {
       "id": "ci-quality-gate-engineer",
@@ -483,8 +497,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "09dc054df64a0af857f197dd32fb80a54cc50e4d0dc867182e8c6695ace50707"
+      "lines": 44,
+      "sha256": "9debae1d1afbd06db90e88f521f098f02c9f405eeabd70edfd543062d7f5275f"
     },
     {
       "id": "cloudflare-deploy",
@@ -496,8 +510,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 42,
-      "sha256": "6bc53a4d6c1779c7ec2c000e33f944828a8d31b1d34379adfa42ceee5b8d107b"
+      "lines": 44,
+      "sha256": "6aec18d7f0fe5b214b058e0ecfe716ed801314059eb44afa7e2f3b258f161ef6"
     },
     {
       "id": "code-analyzer",
@@ -509,8 +523,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 68,
-      "sha256": "d970f95f7355faa4e93d1c95962c56b25af8aa03d1293bd66b84244de0c94130"
+      "lines": 70,
+      "sha256": "d69af0c0b2fd79832c25f5d5dd0fbec028b1874d122314a8d60dc05a3a9f97df"
     },
     {
       "id": "codenavi",
@@ -522,8 +536,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 42,
-      "sha256": "8919a96a1d5f9bc202189ec037b4e464d286c1bbf47be33ead88312490646b7c"
+      "lines": 44,
+      "sha256": "3735cd8358a0fa0c2aa3a7846c3c4cb261d521b8a0518bb3d5ec16c3cfeb9bc8"
     },
     {
       "id": "coding-guidelines",
@@ -535,8 +549,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 25,
-      "sha256": "ac73fd4facd62336365e973f7d0ff7c14a01cd8c9e916a9e24cfbd36dffa3d90"
+      "lines": 27,
+      "sha256": "2177af4485a2a85435fafdc9c0ccc3a173fc2439771b7c5894bd1309a1b81be0"
     },
     {
       "id": "compatibility-analyzer",
@@ -548,8 +562,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 83,
-      "sha256": "71d91c44d2b0993e859c7618d5cec9122ab99433677edc60f48507f58f5952c4"
+      "lines": 85,
+      "sha256": "f5698d9ffe0bea888df24b71e6a3155165d88a950a834476103932ed67fad440"
     },
     {
       "id": "compliance-audit-exporter",
@@ -561,8 +575,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 72,
-      "sha256": "3021b8c7874b11e217d3134d781a64e3f499056c62312c44ad7effce351b477b"
+      "lines": 74,
+      "sha256": "316f75e38eb6d412cfb0418e28b70626fdeed03326592841a2b726265cb4c72e"
     },
     {
       "id": "compliance-evidence-exporter",
@@ -574,8 +588,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "3bd249a2888873fd93d379f24d245433c8e3222d5d144678cdf11b6bf50b164d"
+      "lines": 44,
+      "sha256": "1f112d90c9bd21005330457114b4ef2c63be6ec1361c4d0773d9c41175ba8cdc"
     },
     {
       "id": "component-common-domain-detection",
@@ -587,8 +601,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 49,
-      "sha256": "fb4aabac069d52077c40cbc9ae10e724a7c291b8549558a7b9a7f9ba8e1f54f0"
+      "lines": 51,
+      "sha256": "94d5c18af2fdbd882bdcd15f6296963cce62cd037c9b71bec652e14f1520c213"
     },
     {
       "id": "component-flattening-analysis",
@@ -600,8 +614,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 49,
-      "sha256": "aa48faff123c74d8f16ffe43a38c07d3b3a92311e911cbb6846de0cf69eedcf8"
+      "lines": 51,
+      "sha256": "084181f4fd18e7de1e06b198286d786ef543dbb0c689e507e6cebc961be67900"
     },
     {
       "id": "component-identification-sizing",
@@ -613,8 +627,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 43,
-      "sha256": "1260c519d286e93270dc1a13e27192ad525e5b6dac19dfab6e5282df6cc5ebfc"
+      "lines": 45,
+      "sha256": "f59c43aaad404b4a700fa60d949822b78e6871f2f11ee5e29167f59c085dd14b"
     },
     {
       "id": "conflict-detector",
@@ -626,8 +640,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 68,
-      "sha256": "e2d7cc03096e2ef648a99d6d083c18dd81c7c48ddea49d353155a0a77f86d58a"
+      "lines": 70,
+      "sha256": "1ab56a9ab65528e7fc615a7eb90565e8e9bb606d6fc3a695dc487d50f82d336d"
     },
     {
       "id": "confluence-assistant",
@@ -639,8 +653,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 32,
-      "sha256": "26099458b0e7bda8efbcf1e106a65499c1ebee2a41ca085f11e68498092fe8f2"
+      "lines": 34,
+      "sha256": "53cd68dd53d654ff80f44457540e547e6138561fe5e47dcb8bac9c1fc5ccaeab"
     },
     {
       "id": "content-to-pipeline",
@@ -652,8 +666,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 54,
-      "sha256": "8c4b7c92799c979a3414ecdb300dbd99b6070c8dd46d07dc97a6b5328a70141c"
+      "lines": 56,
+      "sha256": "4d0fb296e85597477bf9f98c110d436aacc10a891f586ec8cf9234fdc191a0d5"
     },
     {
       "id": "context-router",
@@ -665,8 +679,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 63,
-      "sha256": "b238860dd0007b21c7e352a397f93c6114a51e61d704c43b61ac3eb441aa5033"
+      "lines": 65,
+      "sha256": "10a0d4a08497dc77e73e928c9d37fd74f56e2effae67e21fbfef2dfc741eaef5"
     },
     {
       "id": "continuity-bootstrapper",
@@ -678,8 +692,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 39,
-      "sha256": "77c82385aae55dd0e9c67dc43ac43c0a173c331c0f56eb95bc7fef6ce5d40e61"
+      "lines": 41,
+      "sha256": "2293a86551a18be39b931e8a96d8fafbe27ebb9024c0bf6a77c5e9e59531df23"
     },
     {
       "id": "core-web-vitals",
@@ -691,8 +705,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 57,
-      "sha256": "385ac89e5ca6c4f4f258ba42778863afe056b83e727e8aa35fbd4e800ed7c5eb"
+      "lines": 59,
+      "sha256": "26de6152d2f183a6c463d85b53a6c50e0a88116bfa8b4f2e8e90332b4b67db9b"
     },
     {
       "id": "cost-token-optimizer",
@@ -704,8 +718,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "4fb2d1885f561c241e4fd9e35a309e5ca8f9cbf1aa75cdd97dfdf2410b42d75b"
+      "lines": 44,
+      "sha256": "44ce0636ffeda4c967b60fd5e7767b90e06f933cf1f48a42c9ba8fd7dc3f81a3"
     },
     {
       "id": "coupling-analysis",
@@ -717,8 +731,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 43,
-      "sha256": "b4e50867ee667cbc1c925b5f5a7b65d242a0a7d3e09c977e5eadad84de7714eb"
+      "lines": 45,
+      "sha256": "ea32f087bc4b08e76237290cb674866176e58767ac981dc798d18fb4179b37cc"
     },
     {
       "id": "create-adr",
@@ -730,8 +744,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 48,
-      "sha256": "8ae0eacff14a675caa0d7f854713ba2cb2fe9ac5ef43b05cefa7e554f931aa16"
+      "lines": 50,
+      "sha256": "0e7092a44f7e50bf34630c4cf2ad5a2f860ccd8f096bf69ed5564a6163841ba8"
     },
     {
       "id": "create-rfc",
@@ -743,8 +757,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 48,
-      "sha256": "ab7260fb82face8fff386d01f51047caea7ce6a1918fb903e3c20b76a882d436"
+      "lines": 50,
+      "sha256": "150b7bcb1d7d0ded5020582e4958c4c4499c2c36fb153b72bde0ea06a0aeb731"
     },
     {
       "id": "create-technical-design-doc",
@@ -758,8 +772,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 56,
-      "sha256": "28d88f6bb209bc64b2158253b63d1ebceb2fc8fe2e5c03887338d4fccdbd5e0c"
+      "lines": 58,
+      "sha256": "5c9b038bb4deef8f33e6b6485da73ba90b9b0b3d8fd30d4c7c42fcc27d8dc6ba"
     },
     {
       "id": "critical-thinking-governor",
@@ -771,8 +785,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 94,
-      "sha256": "52335d13bc0d12fbf23671af3b68d8e1a64e701361bfd49426002834b56415ca"
+      "lines": 96,
+      "sha256": "a12a85c3ef137a7e872db2eb41bb34d338fdf942468c6538ddc9199dc5b8f9ac"
     },
     {
       "id": "csharp-expert",
@@ -784,8 +798,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 63,
-      "sha256": "b9b853674895d44a3d514a1408651a9c65efacadaffa81e1c476f4db3130b260"
+      "lines": 65,
+      "sha256": "d7111b422300178603587a09a277a2e00bb0f3e3d97aa9897226c5eccc38ca54"
     },
     {
       "id": "cursor-subagent-creator",
@@ -797,8 +811,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 57,
-      "sha256": "25ecd2e01f9eccfc3a0c847c7c917d3927be1f951639d7cc36a218430a6ff6f8"
+      "lines": 59,
+      "sha256": "796f17a433f2e019e308f55d4ca0e511edf4dba2f343019564d6f30acfce69c2"
     },
     {
       "id": "cve-advisory-sync",
@@ -810,8 +824,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "photographic",
-      "lines": 45,
-      "sha256": "624e057788d43fd802a73a7e1bd14b7043cdce34f3bd299a1eceba6fbba6d542"
+      "lines": 47,
+      "sha256": "e15a3e58314128435b8ae9d46e5956f64ebde2f8982849cb9099941ccc87786d"
     },
     {
       "id": "cve-cvss-exposure-map",
@@ -823,8 +837,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 36,
-      "sha256": "053c86511cd6b8133c50d1e777183bd5268a2502858f92d0d7959eff9bb67874",
+      "lines": 38,
+      "sha256": "bd8f66a0abf2f7ac2fb584ae8ce9ac5948cea5dfaa8df3e09999ebf5861ed014",
       "updated": "2026-12-10"
     },
     {
@@ -837,8 +851,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "photographic",
-      "lines": 45,
-      "sha256": "f907760d683912ea36a2cd86c1155490014e3d1daf0c98459e557d62ccc9caa2"
+      "lines": 47,
+      "sha256": "48d76c63a7715aa9075f12d13cc4c9835952117a49cf40b684e699a3f0998645"
     },
     {
       "id": "dali-dynamic-mode",
@@ -850,8 +864,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "ee72e2a4175dbc9814bd0d946689714d2a1061223af7624958ec1d3755a3cc22"
+      "lines": 47,
+      "sha256": "0f9f11162f3e932eb82ed83a229e3773ad3da24c63e6eddc6255c51e023dd640"
     },
     {
       "id": "dark-videos-knowledge-base",
@@ -863,8 +877,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 21,
-      "sha256": "fb3a85b6c9b37d933b142846b9bbfcbf5838e2129b830b805178999ba1f1df66"
+      "lines": 23,
+      "sha256": "50e09f1592fb7048328a51934cd2e20309a3ff8ddcaaad66e4056d16b97b162b"
     },
     {
       "id": "dark-videos-pipeline-expert",
@@ -876,8 +890,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 69,
-      "sha256": "889c346c69b60ddb7a4db307fe895477c61baf0eb92faf99cc3457426ea9315e"
+      "lines": 71,
+      "sha256": "9e78e58ea550aba6a8289967fe3815fd1286d61a64b4023a4e05274c1740d383"
     },
     {
       "id": "data-designer",
@@ -889,8 +903,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "1f27234d7d896e20bacbfa5ada72d4acdbc8d920cdcecefbc4e9d13ab31544a1"
+      "lines": 47,
+      "sha256": "3043bd068b92e20ec122726ea481a245304fed9f32dd7250de8f0f048898c922"
     },
     {
       "id": "database-architecture-planner",
@@ -902,8 +916,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 75,
-      "sha256": "e3b0d42864b3cbc2824ed10cc158dfc2decd6b5d0eb9f3c4da290554fe8d2f81"
+      "lines": 77,
+      "sha256": "bfe374d7ee0b5f3ea6c714452ade7117d1563099069de9ebde5f83cdb28a11a3"
     },
     {
       "id": "decomposition-planning-roadmap",
@@ -915,8 +929,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 48,
-      "sha256": "e95c6da50f96e9b7106f866f6c0fba0510c337993a99800505b198ca6c7d9fbf"
+      "lines": 50,
+      "sha256": "9d2463c69f816043b103f421003999ad36636fa385850d7ea4e4995122a6147e"
     },
     {
       "id": "deepstream-dev",
@@ -928,8 +942,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "5c97a28b2fcc7e6f1ede437352bfc9d7c25019eb54e77ead0f26b7d2a8a252fc"
+      "lines": 47,
+      "sha256": "7208d11bc30b0dadd8c187ebf04df35bc9c2f25b11ec0b3f57402c8760c9410b"
     },
     {
       "id": "delegation-auditor",
@@ -941,8 +955,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 63,
-      "sha256": "9c351af948e4767093d6c0d25762e4e271607b1d405eee525857c2f5310c1002"
+      "lines": 65,
+      "sha256": "dcb977e3a44ce2c3801773884eef81f51525f91ecd6e5d5576a0c3f4ea416319"
     },
     {
       "id": "demo",
@@ -954,8 +968,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc-auto-validated",
-      "lines": 33,
-      "sha256": "64f563bd9a255cf03f655dc374a3ae2dc9f5f20d354953456de297538d1351cf"
+      "lines": 35,
+      "sha256": "216f7799794ed31c880d394c6a42d41020745d605fd071fb86075c2914085b17"
     },
     {
       "id": "dependency-analyzer",
@@ -967,8 +981,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 68,
-      "sha256": "904add860885e175d8a19c3d6ca7f634189726d5496ab4ce88657001d829be78"
+      "lines": 70,
+      "sha256": "22b7b886abc9110e081e242727d15af4310534b1a2e23e05b27426d7c08b3758"
     },
     {
       "id": "dependency-updater",
@@ -980,8 +994,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 36,
-      "sha256": "b65fa79bae2420129bd803ab1198dcffc3882d64cf9f21a5b71c0361ba9bc1d9"
+      "lines": 38,
+      "sha256": "b448d714981ac1932f5f2a4602626cff6b7bc8eff640418b4a1e3085efca8968"
     },
     {
       "id": "deploy-expert-unique",
@@ -993,8 +1007,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 47,
-      "sha256": "b86c640da9dc583ec4d1608b8658fd5f8148696711af10d6c2b8920ad0f0633f"
+      "lines": 49,
+      "sha256": "90f00b40de4161d68ef0e3ea84efc0ce8a4dae41a7d3d3279f08b6e284a8fba5"
     },
     {
       "id": "deployment-pipeline-expert",
@@ -1006,8 +1020,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 27,
-      "sha256": "d1fdc20330d7426f82f14919b834ff9bb68574dd622cdbb8fdc9f6f209eaec28"
+      "lines": 29,
+      "sha256": "d72f33d9416ec0346438267ad0f51ce771171e1138fb3680b78f39bd7b4e2cdd"
     },
     {
       "id": "devops-pipeline-engineering",
@@ -1019,8 +1033,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 48,
-      "sha256": "da0ce72003b2b07e6c1f31980b4a54cc6133ad881fabca5fe01418cc6579b05f"
+      "lines": 50,
+      "sha256": "718111023131a3652c3241a3ec38b462e49d126a9b8281b5937085c5a6d6ae42"
     },
     {
       "id": "dicom-metadata-extract",
@@ -1032,8 +1046,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "81c4112ccd1b61cf25c05eb5116c9c8856e89421356d30b65a67cd44420f3f80"
+      "lines": 47,
+      "sha256": "b35c2714776dbd24f0e20a4a5a2282d835c63998eef4a4608d53fffc60460170"
     },
     {
       "id": "dicom-series-preflight",
@@ -1045,8 +1059,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "77aad23182da2e121bd40d5ad41e0ebcabe81369575c7f74707c89210501dfac"
+      "lines": 47,
+      "sha256": "08b8a48e2e0e08b8f65e159ce25c11520445f42b65f2d47f984a080bddcac0f8"
     },
     {
       "id": "diff-reviewer",
@@ -1058,21 +1072,21 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 77,
-      "sha256": "7f5f7087e35682a481ddbcfb2c396c7698188ed2d443cb5847b3a0ae2c7757e6"
+      "lines": 79,
+      "sha256": "765fd57e59e527f74ac7aaaf044311167f9b8d7dbd682200e0d5d9eac77f6f1c"
     },
     {
       "id": "digital-health-clinical-asr-build",
       "aliases": [],
       "path": "00_skills/(clinical-ai)/digital-health-clinical-asr-build/SKILL.md",
       "category": "clinical-ai",
-      "description": "Build a clinical ASR term manifest. Use for clinical asr build or IPA tags. Do NOT use for scoring.",
+      "description": "Build a NeMo manifest of clinical terms with IPA tags, after disclosing any outbound generation. Use when asked for a clinical ASR build or IPA tags for a term list. Do NOT use for scoring ASR output or for fine-tuning.",
       "owner_agent": "codenavi-agent",
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "5d15b76289983ac1cb54f7b35299c56a0e417503ec5f623206061ad275d61608"
+      "lines": 47,
+      "sha256": "55c43fbab4278ebc6e349ab7cdea562524452aa8c171c6346d7f19f9bb3efafe"
     },
     {
       "id": "digital-health-clinical-asr-eval",
@@ -1084,21 +1098,21 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "d61ac908347ffb4a04ce4218cbfe0ade4be4049a54cff87faac96ec560fd80dc"
+      "lines": 47,
+      "sha256": "7ebdea41273418a8fd257653a25904591047369c3b6410aeb62676d2ea23b0af"
     },
     {
       "id": "digital-health-clinical-asr-finetune",
       "aliases": [],
       "path": "00_skills/(clinical-ai)/digital-health-clinical-asr-finetune/SKILL.md",
       "category": "clinical-ai",
-      "description": "Fine-tune Parakeet when KER stays high. Use for clinical asr finetune. Do NOT use for setup.",
+      "description": "Run stock NeMo SFT on Parakeet TDT v2 only after a KER gate and explicit GPU cost confirmation. Use when asked for clinical ASR fine-tuning once KER stays high. Do NOT use for environment setup or for the manifest build.",
       "owner_agent": "codenavi-agent",
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "39ba29f3f7832260843c9cd0b8dfa570d3f8708d87bce96f98bb474cee78f03a"
+      "lines": 47,
+      "sha256": "626bb90182f5a739edf61b290d3273827e9eba4f66cc4da6a2bd90dfe928fd3b"
     },
     {
       "id": "digital-health-clinical-asr-setup",
@@ -1110,8 +1124,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "406cbde4119501f658f41f04cf30dd15405ac92f870bd7493936e4be6ee9b0f7"
+      "lines": 47,
+      "sha256": "7cbddbe55d8d9bda29975bb3e791c509688bf845bec7d965dba4e4fab289fe9c"
     },
     {
       "id": "docker-devcontainer-engineer",
@@ -1123,8 +1137,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "40b37092c5c1ff276f4274508dc7346b61baa5dfe028799c0d17b05928f64673"
+      "lines": 44,
+      "sha256": "147b6836c7646912a818af82ed8c44500d34a8ed685f0498d5730f2aa0a98193"
     },
     {
       "id": "docs-writer",
@@ -1136,8 +1150,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 38,
-      "sha256": "a4153a8f9453296bb2bc8587c118ea31d152dbbcd9e41cd7e6d563f2c575fd75"
+      "lines": 40,
+      "sha256": "7feb4ea52f9da24b80a8922f301822d76ba091ddc8ad59c2396df530f26f72bb"
     },
     {
       "id": "documentary-adversarial-judge",
@@ -1149,8 +1163,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 84,
-      "sha256": "35e7150e897b5a4dee99fad0f5698a86e073f014662296c8151b814a037ff5d3",
+      "lines": 86,
+      "sha256": "de5fd08ccb6a72ecd5b26087cc2daffb9cdf4283e025799c820a0886a59ed3b8",
       "updated": "2026-10-31"
     },
     {
@@ -1163,8 +1177,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 62,
-      "sha256": "9c3e16ded937222ee78638a31faac0ed96d1df2e29ee24d6cd25608cebc477dc",
+      "lines": 64,
+      "sha256": "babef06467ab11f4492adab561424d5edda3c85178679670ddc5274e68e585b0",
       "updated": "2026-10-31"
     },
     {
@@ -1177,8 +1191,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 89,
-      "sha256": "3a7ea4e0a9b6b34c1eca55f0ba2a0b881f155ab3c4675bd9b6b3acff8a907906",
+      "lines": 91,
+      "sha256": "fc98d35f1acf39dcf70059359898dd11180464dd48974ce2bbf542384f8f6f36",
       "updated": "2026-10-31"
     },
     {
@@ -1191,8 +1205,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 66,
-      "sha256": "0cd308a1477db69c04e55edb401e67df29233db69f6d8a5666030eee199f499f",
+      "lines": 68,
+      "sha256": "8af3f479b708f0974975a1d15ae3a072a3db2eeeda4abb0254ac3aa6ecdced8a",
       "updated": "2026-10-31"
     },
     {
@@ -1205,8 +1219,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 66,
-      "sha256": "d60141cb94dc8df8893b2b2520063f1a858643726d083543b41aa29ba932f8ba",
+      "lines": 68,
+      "sha256": "68e11048cf49f37a9f6f21197d5516861958ecf003617b7c22d5654e778b857c",
       "updated": "2026-10-31"
     },
     {
@@ -1219,8 +1233,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 65,
-      "sha256": "6a84a3c19be19c8ad170d00b611926beec8308871db40b1c35b9a384cc2707d2",
+      "lines": 67,
+      "sha256": "8d13bb333e61ec722ad0681d8773baa0314d3cfb502dab44fbb62f2b067210e9",
       "updated": "2026-10-31"
     },
     {
@@ -1233,8 +1247,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 89,
-      "sha256": "f42c607cda299e60fd5df3517ca3264e7ee1892a3a298005166c87f146ead8a2",
+      "lines": 91,
+      "sha256": "a2984ad952d1c648b7b85b303c003349d264f5e91810ba4cbfa5bc80a21f6e30",
       "updated": "2026-10-31"
     },
     {
@@ -1247,8 +1261,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "ed5ba6a066923fcc952791eb2955cb20d3d941dcec43be430c53997b3c2d3f8c"
+      "lines": 44,
+      "sha256": "8856976d147b89db98133e39aee2f24446b086ff7df97389fa0897b27cde3307"
     },
     {
       "id": "documentation-11-layer-mapper",
@@ -1260,8 +1274,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 51,
-      "sha256": "5c626a5a82ff5f6534c3d2eb2702f739bc412133eeab572f9f6cfceea9d8d4d6"
+      "lines": 53,
+      "sha256": "833b43107a5a647f51ffa3a3a7ba04cac7ebd3c9a45431628f6a14f6c147d1db"
     },
     {
       "id": "documentation-mapper",
@@ -1273,8 +1287,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 49,
-      "sha256": "f99fac996b7ac0f4db45958ef5b275acb01d418ffda4b531f89f498cb5335839"
+      "lines": 51,
+      "sha256": "4764861f7161b1372b9b29c886717075b29d0db30a3a633873d62d67d16dcddf"
     },
     {
       "id": "domain-analysis",
@@ -1286,8 +1300,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 47,
-      "sha256": "d0f96a9e5274dad759390cab0d200fad95e44d9a0bea03970122b39d729aaf44"
+      "lines": 49,
+      "sha256": "11485a5e4572a1ba0d34b8983b698969b4da7540acbf4bec1b3676cc71916c8c"
     },
     {
       "id": "domain-identification-grouping",
@@ -1299,8 +1313,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 45,
-      "sha256": "5ebd3ed6a594b814f62f15636e3f80a40f5c1b8a95f85f2f090f9f2b9b2bd8f0"
+      "lines": 47,
+      "sha256": "31663f05b0f353225312c7f29aafb5d70b4110cc8d984b5a03dcba458407b32b"
     },
     {
       "id": "dynamo-recipe-runner",
@@ -1312,8 +1326,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "c3047eeb3b4829f44e2d64088562e48104818b38b253330a5c70c8d8ab1cafbf"
+      "lines": 47,
+      "sha256": "15424501cb0c9094edd550ebee77ff3d23deec9c5cee1bc369f10c9dc27ed039"
     },
     {
       "id": "dynatrace-observability-staff",
@@ -1325,8 +1339,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "5c0f2353df9803ba1f82716eb794cecad3f3fe57ffe12e332623e6bcd9d6efe4"
+      "lines": 52,
+      "sha256": "94f31c180593248afaba81468b3c9b0fab3a61d02c041a450b3614e31f044233"
     },
     {
       "id": "enterprise-repo-intelligence",
@@ -1338,8 +1352,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "461200af20c6e5fea90ed4089c2c9177feb2516f0c55bdfc3d189ec57d2847ab"
+      "lines": 44,
+      "sha256": "244bc23b88f81d3e159ec8ef95418b561aa8c802d057d9e6f494158ed3a3b89d"
     },
     {
       "id": "enterprise-security-auditor",
@@ -1351,8 +1365,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 72,
-      "sha256": "3fe94f701b7f5ce437e82b8187a1d520bab38ca312d0fb4cedc153dfc70f16d2"
+      "lines": 74,
+      "sha256": "1f5da874031b1019da08206debc3e7bcdc3491b44df4ab1145d6668b8ca00d0b"
     },
     {
       "id": "eol-advisory-sync",
@@ -1364,8 +1378,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "photographic",
-      "lines": 45,
-      "sha256": "a34cc220880a611d61a1ad001c9f1f14d3e15ec12916ede63a7e40a9729e38bd"
+      "lines": 47,
+      "sha256": "ba0854d46f3fd6124f93622e87d5cb77b6d0a3f3abb0ef4c861639840482e877"
     },
     {
       "id": "evaluation-runner",
@@ -1377,8 +1391,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 72,
-      "sha256": "90f3162c22a911350259937cad4815da0f610d6bf61b9000f44692fd4b155b5d"
+      "lines": 74,
+      "sha256": "427d71a360a78d3c0c23feb3a16f9133429c9c504da405b6c6b8eb37bf5a790a"
     },
     {
       "id": "evidence-cache-auditor",
@@ -1390,8 +1404,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 68,
-      "sha256": "9f1f11fd5d96fd516e93481c8252f4b85535454f06ff11b146c1e366dc173305"
+      "lines": 70,
+      "sha256": "2510f4b1cbc0dfd6973fb86c40e8844e00226b1496938aa00c5d22500d2f6f7a"
     },
     {
       "id": "evidence-integrity-engineer",
@@ -1403,8 +1417,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "b4841acedfcfb79148fd1d5407a99981e612eff3779b57ad2946369910d57c6d"
+      "lines": 44,
+      "sha256": "674934959df51764c9fe02d0bf978d12739a21d3604edaf2d1e4bd2570a59a52"
     },
     {
       "id": "evolutionary-modular-architecture",
@@ -1416,8 +1430,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 48,
-      "sha256": "6fd5d9848f1654170277cf14a3c61dd225215a5ee692db0dd86b8db7a3578268"
+      "lines": 50,
+      "sha256": "54570eaebe7344f64588abd317ce8a6120b834eb07123e60d5940581e6fa0c61"
     },
     {
       "id": "excalidraw-studio",
@@ -1429,8 +1443,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 44,
-      "sha256": "cdb2ab51ebc7268e318634b4f1076fbf069575cb4c712a1e52771470ebfb26e7"
+      "lines": 46,
+      "sha256": "4849afa02f2046c379251936081fa842308e05544d93e99dc318ea78fcea774e"
     },
     {
       "id": "expansion-retention",
@@ -1442,8 +1456,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 57,
-      "sha256": "add7009a657af073a66e7fd263bbb5632fd2b308d4f9c2af32ac0449930723b7"
+      "lines": 59,
+      "sha256": "b4b519d239a1f375d8d16912e4bd30de469291008179ab42473a3f677e9d0281"
     },
     {
       "id": "fable",
@@ -1455,8 +1469,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 25,
-      "sha256": "d1dbd0b329eec9a42e1e49729e002ccfcfe9f244bee29d29fbd4c0570298c9a8"
+      "lines": 27,
+      "sha256": "c72e74ebb561dfc2f241f966dca7fd69653f3187ae2118bbcc7e9ea98a19ff4d"
     },
     {
       "id": "fable-aeos-harness",
@@ -1468,8 +1482,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 25,
-      "sha256": "bbe7e24118dc1c8145207c3a20557eccb866b79eb31a9dda1de710f3f2ed51c4"
+      "lines": 27,
+      "sha256": "8d6e793c9e90800ff06fb14991fbb7e7ad9fdc2ed166843d0d069b08b3fbc3e4"
     },
     {
       "id": "fable-domain",
@@ -1481,8 +1495,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 45,
-      "sha256": "35f2e9246aca46bff6d1d2d594f534899e043c9e9ddccd04f9d946f8358279d4"
+      "lines": 47,
+      "sha256": "4e1b0aa51c61b2f602a028602c1c6b96479f06037dffc5c332da3700e1c14fea"
     },
     {
       "id": "fable-judge",
@@ -1494,8 +1508,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 45,
-      "sha256": "ac3f312bf8f9e47ff6ad0f0907ef2a55bc1a0ee9c25f726acb1c465fe0c8aca8"
+      "lines": 47,
+      "sha256": "06639fced9a889477514c109299e166a66f779ac14c4872ba87afb067fda80e9"
     },
     {
       "id": "fable-loop",
@@ -1507,8 +1521,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 30,
-      "sha256": "be4f4d4db70cc99ab2d1a4b9fa7ba17514bd9435420027550b608bc5a84f9f21"
+      "lines": 32,
+      "sha256": "349f3a81c9e0603d7d42bb3ca5a69bda7c982c6f67a5435ccfbda2b3c7735f08"
     },
     {
       "id": "figma",
@@ -1520,8 +1534,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 65,
-      "sha256": "70b5b18cd5b37073e773c449da5a5ee38e011f0f3ae8e086131167be9416e423"
+      "lines": 67,
+      "sha256": "a313e263d537a0a3b9c380b4ad153f51894f478499eb50f2da8ddbfb05960216"
     },
     {
       "id": "figma-implement-design",
@@ -1533,8 +1547,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 46,
-      "sha256": "03e5971df4c4e6cd2e4e83ba37b287b4f79886bc2552b99f293565f96b12023c"
+      "lines": 48,
+      "sha256": "0c5a14936fa0ab88dc3af74f8bb7610b4b1f6bc414ea86f7b951b06a11469df8"
     },
     {
       "id": "fine-tuning-expert",
@@ -1546,8 +1560,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 30,
-      "sha256": "6e183a4d4f9b800bf72881cfb4108f9923414c2eeee63a880d4cc9918006b735"
+      "lines": 32,
+      "sha256": "cc4d49891e2e64e0ff81a1bfb20c341137ff822dc4884198f01066a77a2e0d1f"
     },
     {
       "id": "fixture-corpus-validator",
@@ -1559,8 +1573,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 72,
-      "sha256": "b09e0a4f0a539af71490c4e094cfaf8df276638ff7a2ed737bfc4dd504702e63"
+      "lines": 74,
+      "sha256": "c662f4eb50782557253a751e5bf4ac63039d00d30fffa01bf5a671b6a793a2b5"
     },
     {
       "id": "fleet-mapping",
@@ -1572,8 +1586,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "photographic",
-      "lines": 44,
-      "sha256": "b14b8f92b793c0bf1eb9cbb0a1f9dee1e73970f33486050238323c87cdff7659"
+      "lines": 46,
+      "sha256": "16b9b1858ed2bbd30575fb23827733f8cf98388a51c79553d97e9c2aab6cd8ce"
     },
     {
       "id": "frontend-blueprint",
@@ -1585,8 +1599,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 45,
-      "sha256": "3764f45b18fbcae9001752c2ba5e067f842d97c39016a71904da8d29664f26ea"
+      "lines": 47,
+      "sha256": "ea02b563011f8bceaa911fe23cbef5cffb8b2ab5a4d2ef2b785ea0a087e4fc05"
     },
     {
       "id": "frontend-design",
@@ -1598,8 +1612,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 43,
-      "sha256": "bf97ce882f1895880a1e24ad59a7d1812003c0d0ce522a4c208ee3a1ebfd99a2"
+      "lines": 45,
+      "sha256": "4e273f1ee693185a590ca7410c3e885e2ec4678ab2d57e1e8ba50dd5440f403e"
     },
     {
       "id": "gh-address-comments",
@@ -1611,8 +1625,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 45,
-      "sha256": "91c613b0c4ff03e2f2c6fe68f9f57e2a22b38e59977e8338a11a66415e4e0416"
+      "lines": 47,
+      "sha256": "df7f1fc74970aea74941140112b40bddeeeb4074c6051b20382ea53fd03e536b"
     },
     {
       "id": "gh-fix-ci",
@@ -1624,8 +1638,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 87,
-      "sha256": "d4a77d81c09b7f1ce31a119f52aab9101c8be6a9e1324d6100cf55c0506ec05c"
+      "lines": 89,
+      "sha256": "0bb6b3d2af3d1592cd4fd22d4118869e3945491d2d1a1b295003d7855aa72ee8"
     },
     {
       "id": "girl-voice-composer-simulation-expert",
@@ -1637,8 +1651,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 55,
-      "sha256": "b2df83ae7ae37d611cfd8c029dcc9fbe55565619d4a81308af43bd758f28b733"
+      "lines": 57,
+      "sha256": "a2492053914aecdd90d2329a43d005e144867f00178ecadfcf1720bc2de75f22"
     },
     {
       "id": "git-appsec-quality",
@@ -1650,8 +1664,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 36,
-      "sha256": "577cf1bdaa0f6a67d80dd8de0419ab5fdf015cef3ea9a542f73b23e2a42d3eee",
+      "lines": 38,
+      "sha256": "2165063ee9cab66469ff5df9541a624c6ec5d829b8a0115e1c0c81323307d54c",
       "updated": "2026-12-10"
     },
     {
@@ -1664,8 +1678,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 43,
-      "sha256": "a80cd36dfb0af8c57855b4e5ae77ba40ae0d9a412cfaa47fdd40145d9a9a6d18"
+      "lines": 45,
+      "sha256": "0914f78cf6c777e4b8217ad10741ce72e34ec9d53247ab54ba844de8f3ee60ea"
     },
     {
       "id": "grafana-observability-staff",
@@ -1677,8 +1691,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "a79d8efb1d88f61361e9d587ede2219643e4e0232411fc0b55be0bee7548967b"
+      "lines": 52,
+      "sha256": "1433ca350f28954581f83d69ea30b51a1ba492fba6e94088fefd554d2e9e369c"
     },
     {
       "id": "gtm-engineering",
@@ -1690,8 +1704,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 47,
-      "sha256": "39d4f13ff7e7ff96a8adab3e9b1fe7f948d03be4400aa5048e7a2497190b8690"
+      "lines": 49,
+      "sha256": "cfd3dfe7ffba923f6ff69af29c360367493e809396872e3878642af962efbb51"
     },
     {
       "id": "gtm-metrics",
@@ -1703,8 +1717,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 57,
-      "sha256": "dc447823b845ad0eab0981170326200e95676f34f60055f35edd02edac1e5bbd"
+      "lines": 59,
+      "sha256": "9186ff10d56992420c410cab3dfe60e687694c46624e9a12a2ca818f0c54aedf"
     },
     {
       "id": "handoff-manager",
@@ -1716,8 +1730,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 33,
-      "sha256": "b61dc072b29c9ae7e169812103db70904ee48b7d74abaa6b67c9204089cb39dd"
+      "lines": 35,
+      "sha256": "5173af453002a7b3cbccaca61b1ac99a2132aeacfbce94ea7e7c33b36b1a56e9"
     },
     {
       "id": "harness-eval",
@@ -1729,8 +1743,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 43,
-      "sha256": "f8d82148bbd3cb9a125b583920ee4e98fb212d25033ea8943ceee92b119d61da"
+      "lines": 45,
+      "sha256": "666935950601128ebc4a6882f6e6cadb71ec6fa95357747c6163598ba7784b59"
     },
     {
       "id": "impeccable",
@@ -1742,8 +1756,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "impeccable",
-      "lines": 96,
-      "sha256": "1d2e643f36c577f522f389ebab7dc5a37a52d40b5bcddc267b5b751d73bae39c"
+      "lines": 98,
+      "sha256": "a7e9d900f00be6c05a9088e106170010a6244daf5b1b50038a450c0ff9a30d6f"
     },
     {
       "id": "incident-commander",
@@ -1755,8 +1769,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "d1ea2da60606dfc7668bd478c5fdf210a04e5f9e5c996c4399857eb2e6775c3f"
+      "lines": 44,
+      "sha256": "007b1634041745a3c27f94798454c958249e997273e8fe716f87625fe871bf5d"
     },
     {
       "id": "incident-response-assistant",
@@ -1768,8 +1782,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 27,
-      "sha256": "9324c74d92eefa63b74036a3e3e50ecbe846898ed4d24e827989d321e17a6b01"
+      "lines": 29,
+      "sha256": "9e9a61feba64cefa49f3ff1a66dfa182d459bd2a02902db719410b1c395423e6"
     },
     {
       "id": "java-11-expert",
@@ -1781,8 +1795,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 32,
-      "sha256": "1b172ceeb14e603bba4d027b58d3f33bc8ee4e2a1195235c8de54f8b225278ff"
+      "lines": 34,
+      "sha256": "f3f2dadefe75fdf15745d823dd047247dc9d03832fda70dbc8e767ebdb563fc2"
     },
     {
       "id": "java-17-expert",
@@ -1794,8 +1808,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 30,
-      "sha256": "38f55731f54c9d5df78411d579fc32801451e3fc2d0250ff6a4edb7d1071dca3"
+      "lines": 32,
+      "sha256": "8362ceda12f8be0b52e271d364c2b862d29b860f6fbfcd15603f49dc4ba72956"
     },
     {
       "id": "java-21-expert",
@@ -1807,8 +1821,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 30,
-      "sha256": "d037b42016c62603d2e410034daf0746b1e82633be435fa4be5c5e7c1eae5c8f"
+      "lines": 32,
+      "sha256": "7d170d20a5f23b1f01d05876c79ac13cfe8ad69c6fdff4e5736fae8d1089f0a6"
     },
     {
       "id": "java-25-expert",
@@ -1820,8 +1834,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 35,
-      "sha256": "7f1ce6d2df1da731a5cba7856d88557d072598efea4b3e33c877d8b5e56bcb13"
+      "lines": 37,
+      "sha256": "14a58c3c9944a5350eaf336649319834dc8ac3587b99dbfbfc92fc5bc9eb1fe8"
     },
     {
       "id": "java-26-expert",
@@ -1833,8 +1847,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 34,
-      "sha256": "bb42446f98db4210089d86346496ef85b69cce5fc8373877f8ae31b83cedfa02"
+      "lines": 36,
+      "sha256": "37cd91d545ff400afc4396bcdc591803b4572edb4bb729a35637c49f0d67ec18"
     },
     {
       "id": "java-8-expert",
@@ -1846,8 +1860,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 39,
-      "sha256": "0bf5526dd964146da165ee3348de8b951f6c90f1c119a73cdd77689879b20c44"
+      "lines": 41,
+      "sha256": "842da4c1ae43347a122da55c9065251e1bb1f97aeea030eae4e8376d0a64d21f"
     },
     {
       "id": "java-bug-solver",
@@ -1859,8 +1873,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 49,
-      "sha256": "c5eabb231b058c7bfecf50d4011da989a1795165733da0c90ed60d3a30d5534f"
+      "lines": 51,
+      "sha256": "15a5966b6197824375ce018729f521b9a75097b778dfd165a8bf75a6d001a6b5"
     },
     {
       "id": "java-bug-solver-skill",
@@ -1872,8 +1886,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 49,
-      "sha256": "ca5046d3f75a4602ea773e2f06948eb219428b8fcc4e1fa9a3b746fe6bf7ed41"
+      "lines": 51,
+      "sha256": "6794ba6ab284255fe2252af5b6b4886261c70eb2e35276f6064f2ca83e10cea7"
     },
     {
       "id": "java-enterprise-modernizer",
@@ -1885,8 +1899,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "ed450a40c4dd23e2697d83f9344979163865ca2cca73aa22bcb247243d64c421"
+      "lines": 44,
+      "sha256": "c577cead79cfecc6ddd32f6dc577221f30af4bfdff57af2e961bf0099efb6c01"
     },
     {
       "id": "java-expert",
@@ -1898,8 +1912,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 39,
-      "sha256": "3ec229cfae789a1904ab4463351da37b73d7c1201a9a5b076172834d49fd8b50"
+      "lines": 41,
+      "sha256": "4d86eeadb14422826671ee432c85f12a2e4e69f9969a2ed6e4b795687802b5e5"
     },
     {
       "id": "java-migration",
@@ -1911,8 +1925,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 94,
-      "sha256": "4722d9e295c2b38825f1e5c88e9041571b37ee82db800731b74b72097ff52226"
+      "lines": 96,
+      "sha256": "dbfdbe1fa0e32d528bef16e8c1a8597ffa354899a7511fc0cae01764cf448aca"
     },
     {
       "id": "java-version-expert",
@@ -1924,8 +1938,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 48,
-      "sha256": "38429c0254ceb578e8ae44f3aec9dfbee46e56948d37daea404874c553a97663"
+      "lines": 50,
+      "sha256": "e300ddefada0e1ad9fd9bd02a52c1f2d4cfcf36a90525f7e9e007fc4671adf2b"
     },
     {
       "id": "javascript-expert",
@@ -1937,8 +1951,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 36,
-      "sha256": "f5b23f5d8970d35bd901c744ee7e1bad5e4afc29e9cce23c92772830c8da97d8"
+      "lines": 38,
+      "sha256": "8e9f130205f46f8f5feee1e3e83026c74b6dbb4f1f677e338dd4877de1be2310"
     },
     {
       "id": "jev-call-expert",
@@ -1950,8 +1964,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 52,
-      "sha256": "ccc88d37a198442e3c9c9b7680fe6bd282010aa5331acfa73ec128a01e786200"
+      "lines": 54,
+      "sha256": "0367d9b7091fafe93df5c8c0aad8e05b1e80e7669e9166d76014486b23f6e69d"
     },
     {
       "id": "jira-assistant",
@@ -1963,8 +1977,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 29,
-      "sha256": "021eb705b84c1172b83f0426d98126ed9552ce04cc5806cbfb3727669b234e30"
+      "lines": 31,
+      "sha256": "9c7d704027a87de0613f94d41a07aa33551928b719647407c3ccedab87ac6891"
     },
     {
       "id": "jira-confluence-assistant",
@@ -1976,8 +1990,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 36,
-      "sha256": "f362e43baf6895ad48052641a3e538ac7105ae9d4460642e24d16128841d3bdc"
+      "lines": 38,
+      "sha256": "b35d99a9aef47e7d13f0cbd2b31edea24387dd6bfff17ac67641c3eca0b05f56"
     },
     {
       "id": "jira-time-entry-assistant",
@@ -1989,8 +2003,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 25,
-      "sha256": "2cbc0d07bbb796cc4021f83bef42081ea16f48a83f1c0f548233b760dc7ca58e"
+      "lines": 27,
+      "sha256": "537f76b51f2003515d3a87135a1047dcc3e9e5523b91ec0cd154bdd436b43480"
     },
     {
       "id": "judge-benchmark-runner",
@@ -2002,8 +2016,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 72,
-      "sha256": "feff6c8fcee8f496404f622f9479f1e39365d73ccb9635391fe3ee0c6ec78622"
+      "lines": 74,
+      "sha256": "76c8a58a148dc07bdd229211193e470ae394f56a0c745c162bbb067606d5105f"
     },
     {
       "id": "kinghost-backup-recovery-expert",
@@ -2015,8 +2029,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 61,
-      "sha256": "70f90659f4aca86afc6c26861c3ac17fb798072a61f79824ddf27f8de2d9a4a3"
+      "lines": 63,
+      "sha256": "56e9b097769516aec5d7219c00a1c766519cceb96c64d0b0b86ed617df3276a7"
     },
     {
       "id": "kinghost-clone-site-expert",
@@ -2028,8 +2042,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 40,
-      "sha256": "1537cd265914dafe017302e09eaa64572c3c4b459278e1920ab9e890547c9b64"
+      "lines": 42,
+      "sha256": "37f1cd688353ec6144e657a7870460eb739254b117aade7d021f5cb654e514bc"
     },
     {
       "id": "kinghost-database-expert",
@@ -2041,8 +2055,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 59,
-      "sha256": "a82008777dbfaaa76bb7ff25819d491ea0f4054c82b0aecedbae189c9dfef030"
+      "lines": 61,
+      "sha256": "65f058f801cc557910c16f123b7443339354e80cf9b15f7295cba939f60e2651"
     },
     {
       "id": "kinghost-domain-dns-ssl-expert",
@@ -2054,8 +2068,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 61,
-      "sha256": "5ede9a229525d2ad7533522535d9b4c75a1502c6d9b50931ccec8a6d5f261406"
+      "lines": 63,
+      "sha256": "2b8f21bf2822a7da694010d5d0746271d8bcd599d212da0d7006f345c1853485"
     },
     {
       "id": "kinghost-email-expert",
@@ -2067,8 +2081,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 51,
-      "sha256": "3413df71e8d560a621d1e807e32ade45217ee05bdc06c06db2aeeef5773b44d1"
+      "lines": 53,
+      "sha256": "ae0fd28d5b8a74bbbd389a972f9bbdf1ec45ec0b6b0de1038b02f091407dfb46"
     },
     {
       "id": "kinghost-expert",
@@ -2080,8 +2094,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 48,
-      "sha256": "463eb87700305903fa8ad7414a148bdd64504bcb36ca8aa6b2e0856e264243ef"
+      "lines": 50,
+      "sha256": "be2a254ac7419eca53a617fa2fd185b789dd9b392d6f7d7dcebca908cbfce29e"
     },
     {
       "id": "kinghost-performance-expert",
@@ -2093,8 +2107,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 56,
-      "sha256": "c2a109141249c279a5054dafdf979a19281e2141a1c48fa5e6ef60a384f6a4ca"
+      "lines": 58,
+      "sha256": "489ed3a771f66ff411810f2aa5cf0937e68ba586e9e72fd235094c51b9bd3dc6"
     },
     {
       "id": "kinghost-security-expert",
@@ -2106,8 +2120,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 59,
-      "sha256": "1fcf7010afee3217f94fb3ebf9bb8fe433fc042e5690905bf5335e8cbf91b5c5"
+      "lines": 61,
+      "sha256": "d362637932bd4f046fd22bc5ca754cf06386d13e995d2c7f6ee8e5078e49f70e"
     },
     {
       "id": "kinghost-site-publish-ftp-expert",
@@ -2119,8 +2133,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 40,
-      "sha256": "57a08de3e77332b28875959b59fa83389715cc6ca13e037aaf190626f0a346aa"
+      "lines": 42,
+      "sha256": "19d60ab626ef43c57de83b379281a303a06714d398c149e6962948867f5f05cd"
     },
     {
       "id": "kotlin-expert",
@@ -2132,8 +2146,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 31,
-      "sha256": "e76f92f151396d63939a6f32d9da507572e5eb1ad9d84e0db88125d0b56873f5"
+      "lines": 33,
+      "sha256": "586e7ec82a06df78ef630f7237a2d36a2762c2852e5f4402e764d2cd2e5876b4"
     },
     {
       "id": "kubernetes-code-context-mapper",
@@ -2145,8 +2159,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "6c91a129cce71800dc8587a28f5fc5745c9180d1f1d9b768786a4749a52d3fef"
+      "lines": 52,
+      "sha256": "7936598cf03fa2838e1e550e98c091a23079e51d04b035792a23124411c15317"
     },
     {
       "id": "kubernetes-observability-staff",
@@ -2158,8 +2172,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "a895f0993cb38ca6bbe844f9e9378529cdea59c3df39639fa7d519f796ae0f21"
+      "lines": 52,
+      "sha256": "ea9c07c2ecbbb8ac6c168d7985ddfa7ce6469266eeb3fe0dff11b1cc4005261b"
     },
     {
       "id": "laya-expert",
@@ -2171,8 +2185,8 @@
       "source": "workspace",
       "path": "00_skills/(development)/laya-expert/SKILL.md",
       "description": "Implement calibrated typed decisions with the Laya SDK. Use for Laya decisions or RLCD training. Do NOT use for open-ended text or GraphRAG.",
-      "lines": 42,
-      "sha256": "045352babec49d31807e61459359679832bd9c380de404d4ad77679ddfdce681"
+      "lines": 44,
+      "sha256": "6af50325187c875aab1cdad0bfc3f4613b445e4d1110e990d066815bd44f480d"
     },
     {
       "id": "lead-enrichment",
@@ -2184,8 +2198,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 52,
-      "sha256": "85804ca7847f2781331016b405f5f96a4690e18b5ba8279d5260b11a9b2e5b16"
+      "lines": 54,
+      "sha256": "5fe94b55a0b33c3f0ebf2018385dc14e52803c3a5d42e10a5812593fef97eb48"
     },
     {
       "id": "learning-curator",
@@ -2197,8 +2211,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 35,
-      "sha256": "0e6c182818993be100b2c5daf3266e7a16e355df0bf5d096cc809cf4b1d46166"
+      "lines": 37,
+      "sha256": "91d920cfc034f17c71face47d241ea86cccd0502341083d0aecaceeccf8702bb"
     },
     {
       "id": "learning-opportunities",
@@ -2210,8 +2224,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 46,
-      "sha256": "f9d725cc5a3df741346a44491e85b643edd8e4811b49c92bba97afa4f3f0f2b6"
+      "lines": 48,
+      "sha256": "0f7dfa5a411a6dd3ccb0df16813ea972640b32af9fc8cba94796b64a8f536822"
     },
     {
       "id": "legacy-migration-planner",
@@ -2223,8 +2237,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 46,
-      "sha256": "19d27d24420168b7c0631d2fe5c46d71baa872611ce9444aedbec2824b75cc15"
+      "lines": 48,
+      "sha256": "b7e370afefd7cecbb1100fcf9202e9b007331b8b39af34c5eef11d20bc4ee70d"
     },
     {
       "id": "legacy-risk-mapper",
@@ -2236,8 +2250,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "d6a7d3c9d079fc94bda828d1ef870dab3d726952438686b56a7414971f63aff1"
+      "lines": 44,
+      "sha256": "ed18bc6a781c305e366ec888667b33b6267ce05ec8f17bd7a19d4ec26077ad3e"
     },
     {
       "id": "llm-calibration-temperature-expert",
@@ -2249,8 +2263,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 41,
-      "sha256": "6ecf488fe637d75ccadefe781257b11eba1f05acc0c8ef658a9f648e3a156c41"
+      "lines": 43,
+      "sha256": "2810ce4c85aaaa40cbc93a90de1e2f7e5bbce826160c2fe01da2689c86fff9db"
     },
     {
       "id": "llm-model-selection-expert",
@@ -2262,8 +2276,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 27,
-      "sha256": "cb1f52c54a5dbeb399c7a802b8d275054ed2d73961c514e540e07a6aa1d6e3ad"
+      "lines": 29,
+      "sha256": "86c45859a9434f711509886f2fa04520acd1031101fa89db1240b763c2b6627a"
     },
     {
       "id": "local-secret-vault",
@@ -2275,8 +2289,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 38,
-      "sha256": "8e601541b44596f975cba90224fee05f960ac934b438f246fcf15c3f7c27b423"
+      "lines": 40,
+      "sha256": "8d42704a4b79b885c16e970892706d43f6da1947745aa8dafbaffca697b04323"
     },
     {
       "id": "lora-qlora-dora-expert",
@@ -2288,8 +2302,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 27,
-      "sha256": "a150443adc160de227c7bddc531ed931d19eec98bcb2d4741bae20fb4eede7ca"
+      "lines": 29,
+      "sha256": "146154666c63196e72a7b65fe4e9d8631b44a7802063a9a0eb5d3df93da151da"
     },
     {
       "id": "mantis-architecture",
@@ -2301,8 +2315,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "3df7f1108842d25b7e241f504c99351e3fb4078fc65effd93f02bff45d93a8f2"
+      "lines": 52,
+      "sha256": "89f20842341f2ee46c41e1a63a82e9b6a63279006977e22324cb87794c2cb0ae"
     },
     {
       "id": "mantis-calibrate",
@@ -2314,8 +2328,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 51,
-      "sha256": "44ed60c8f401e7c0c57540277b80da8164839dd3a9c1c4e7822b0634c92e62c2"
+      "lines": 53,
+      "sha256": "63b4ca5ba9bfbec55a225a93eabc196edb912c899a02de023a6301d9e0ac4995"
     },
     {
       "id": "mantis-chain",
@@ -2327,8 +2341,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "98b00f653f2b7dd56f5854837af2d84385420c179a478b5852b68fc42db67123"
+      "lines": 52,
+      "sha256": "2c3dc530406c06b414ec03dfb88ca7a419ce3628fb9f91b0bf0589356b1f6357"
     },
     {
       "id": "mantis-critic",
@@ -2340,8 +2354,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "bfd9972327149ca7f56bac43d18f52435afa723b1e83402d303370e66d832a1f"
+      "lines": 52,
+      "sha256": "f5c772b94476434a3b6d82eecf4f86ac9914705fb785a2c468b3f072857e602c"
     },
     {
       "id": "mantis-dedupe",
@@ -2353,8 +2367,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "a34e7ac227ca5afdb2399cc37e38e7b6d3a8ae8977e5959cbac88f92e63760c8"
+      "lines": 52,
+      "sha256": "8e9e747528cf9d9f264e1dae84a12e4bbb9d46dfa0d89ccb6f0a95ad547cd4e8"
     },
     {
       "id": "mantis-history",
@@ -2366,8 +2380,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "f024c29334ea63f79bb11dcf45383199e4f157bcf9ff47929ac154c602280ca0"
+      "lines": 52,
+      "sha256": "23a0fa93adb4d83de8bcf3c82185fcb91142b31444157ec993959d38606b1afa"
     },
     {
       "id": "mantis-meta-agent",
@@ -2379,8 +2393,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "fb53927cb2ed87d2f5cd808dfb6e67a6164916e2aa6efa2b2e6c871a6c31eea4"
+      "lines": 52,
+      "sha256": "fb793f1a827e19cb1795e3ce27ca7ab128f2165e393b96332283d457464f330f"
     },
     {
       "id": "mantis-patch",
@@ -2392,8 +2406,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 51,
-      "sha256": "c5b03e3f983bb72c934c1576efb6acbb3736e5e1fe9738d650e4c54fc9c50de3"
+      "lines": 53,
+      "sha256": "c16708c9ef0a09e58af78e23df0cc66b47645cfd1f1701a26a43e185568e6998"
     },
     {
       "id": "mantis-pipeline-adapter",
@@ -2405,8 +2419,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 53,
-      "sha256": "873b745a631600c514dd03a64e64155b6419944c7252651eeadc5abda1340e8a"
+      "lines": 55,
+      "sha256": "ba6c5a9d00c4920179fee6386d891cd4c4e6203b817f0f065dd1f4349050d85f"
     },
     {
       "id": "mantis-plan",
@@ -2418,8 +2432,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "ecde08f3696994c7e38cbda2f219c6c88ee02fdad82465117585a8de45903412"
+      "lines": 52,
+      "sha256": "0363ab42222129eed5e8d6903da10e4bb1cda61d0a239529db3d8a3e061e937f"
     },
     {
       "id": "mantis-reflect",
@@ -2431,8 +2445,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "a06821c19490105acc6629c45e83de52d3ae68332de3fd321e4d645fde518cad"
+      "lines": 52,
+      "sha256": "4cb25038e73bf409a402332730eb71af8ae9c28519deaf2f2c01d83e4d00f48b"
     },
     {
       "id": "mantis-report",
@@ -2444,8 +2458,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "41fc4b8935e40f19a1db7110449495b4236fd78cb6b9f0c4076b63125ccc2b27"
+      "lines": 52,
+      "sha256": "46fe6e0eb2bbdfdd702e972f9dd823e12ea841d70e27256b7636e6c81bfe41a3"
     },
     {
       "id": "mantis-reproduce",
@@ -2457,8 +2471,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "57b08c02cc235a00949e567b20a9c03056a854f701dd99e8ebf281e09fa9a39b"
+      "lines": 52,
+      "sha256": "1f344c43ce5caef40b9fadc119dbe6cef811e00c0f61b9177faf049559ffebac"
     },
     {
       "id": "mantis-researcher",
@@ -2470,8 +2484,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "c0a3091a720d5a4e303c35ab6abb130359762f47a06fba7858f06dd612c2ad7b"
+      "lines": 52,
+      "sha256": "655098f7245eb2c76419c2c8358e10bca3e6671985587388229cb9b900d03bb2"
     },
     {
       "id": "mantis-review",
@@ -2483,8 +2497,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "0f0f8b07c695cf9cbc0a2cbd2085a472c6f5c4c6be5553da1b768425c02469fa"
+      "lines": 52,
+      "sha256": "a6dfec447b6e9bc6dc667d9398b374fbd7c00b9f64bf1d2287655de8d971e855"
     },
     {
       "id": "mantis-structural-index",
@@ -2496,8 +2510,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "ca194f66dd9828e2e25d89cc4154c7bf728b57f609aea39dd675606721fd7d12"
+      "lines": 52,
+      "sha256": "069095b5e3f361229ec6d5b8fbca3c9f1907857b368411e075cbe44bd076b2b7"
     },
     {
       "id": "mantis-summarize",
@@ -2509,8 +2523,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "cec83cd03dc00d33f8b869e0df203e6fe0a08698b2c56fbda54b99b19297c2ad"
+      "lines": 52,
+      "sha256": "06d4f87b23bba8e4944646198f95f471797b4118196cfa0eb93cafa262e750b1"
     },
     {
       "id": "mantis-threat-model",
@@ -2522,8 +2536,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "3e2c7ab83399777d8a7ed58b57a6940d54263afcfd7a6e33b24d3745b1e7ba74"
+      "lines": 52,
+      "sha256": "eb83ec1af943fbfabd0ef662468aacdfeb9e9cd2fd28478c0900d6ed4ca515ed"
     },
     {
       "id": "marketplace-curator",
@@ -2535,8 +2549,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 72,
-      "sha256": "2ac6c59d97cd63465a788da0ca9bd9778c58076d8ead448de6dfdacf56edbeb5"
+      "lines": 74,
+      "sha256": "9730b9de9e16cb7565e43caf95b7be4b63a0df43c85713e959a8cb34595368ae"
     },
     {
       "id": "mcore-linting-and-formatting",
@@ -2548,8 +2562,8 @@
       "risk_level": "low",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "46c83a579dd54b5a6fdb680cf262e897c01833b669c1e1fb888d1baa6c36d254"
+      "lines": 47,
+      "sha256": "aa926446a57f51a23264764a3b896d138d3dc90010feee285f75321b55e7a965"
     },
     {
       "id": "mcp-discovery",
@@ -2561,8 +2575,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 47,
-      "sha256": "15109c6272385222e2c0d6c521bdd56a9f17fae85b2efd727136faef58be6e83"
+      "lines": 49,
+      "sha256": "89fd530e862d3420ae4c33152c6927336159c591930c0338986affca80c4be96"
     },
     {
       "id": "mcp-health-check",
@@ -2574,8 +2588,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 61,
-      "sha256": "3f1129a6c79a2dc684fe7ce94410bc7359c9dad6edf3272bc724ac07a0ac2b67"
+      "lines": 63,
+      "sha256": "6bb5e91fce5e5a283169bda31d5d780a6ecdbcfd3d54ec30fb16c3755ff24c1a"
     },
     {
       "id": "mcp-poisoning-evaluator",
@@ -2587,8 +2601,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 72,
-      "sha256": "5bba56ef0400fc50153bd4cbdb8a8698053ab469e9ad30ee75d7d8da9a6f1923"
+      "lines": 74,
+      "sha256": "960a339c5761d14aaf8ebc65502846b0f4c4cc36ab80c5ae84fd133eda14d5c0"
     },
     {
       "id": "mcp-risk-controller",
@@ -2600,8 +2614,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "dacd912ec8b3ea5766ed450dfbbb7f2cac58bfa502b60bbe22e6831b982e21b8"
+      "lines": 44,
+      "sha256": "05f81bd1d5b7c32bb62e8b9d7ed8a759aff8e6a3143ba63b868ab9574a67c805"
     },
     {
       "id": "memory-curator",
@@ -2613,8 +2627,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 35,
-      "sha256": "80ffc3409c30a7f54d2df706ab37f259ad75810ed2a3525e0c932d1df9d02e26"
+      "lines": 37,
+      "sha256": "d7967ef3c0418c1e98b22e41156eff0b0c2eac2ffacf4a2cafc9763b020c04d8"
     },
     {
       "id": "memory-governance-auditor",
@@ -2626,8 +2640,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 63,
-      "sha256": "7de416ce9306bdaa58f12b207e98d0440d5af5f0f1ef3aabb7116ba542fa0509"
+      "lines": 65,
+      "sha256": "95c874639df2ad0f624d33000e887b1046e33a0ce7916c8b48bd5b7449a1bcb4"
     },
     {
       "id": "mermaid-studio",
@@ -2639,8 +2653,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 47,
-      "sha256": "7353703887c2e41562b8f146243d7cbb597bd3b657b0d3b0b0f60251c555d666"
+      "lines": 49,
+      "sha256": "fcc6fb60cd0027a5beab57deb9e70d2d5ac7b49832ae48847809127205b7f768"
     },
     {
       "id": "modular-decomposition",
@@ -2652,8 +2666,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 95,
-      "sha256": "3469d622e3e1595bcacc0cc237257dc796845c2fe5ab5ffb3391d72ceb374f6e"
+      "lines": 97,
+      "sha256": "0622cbba7ea014b604f52796449f360dbda9c9ca27f542013b51a0a4a9e68fe6"
     },
     {
       "id": "modular-design-principles",
@@ -2665,8 +2679,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 47,
-      "sha256": "b35b12fcc233339191d56c67c82eef8129391d32612235ad15f620bf4de753d8"
+      "lines": 49,
+      "sha256": "1fabb6e3285ff1461b7e40ab9d76a64da0ea01ebfdc5f9f0ba75b5bfc5ce0c7e"
     },
     {
       "id": "motion-comic-animation-expert",
@@ -2678,8 +2692,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 47,
-      "sha256": "e068bd54bb6f109312af395f4f4a387f848872166e602f21757075c18ff05b45"
+      "lines": 49,
+      "sha256": "46838b650752baf992bd1d9098bf6f3dcd039ff5f52db2103e514d52f6f3cad3"
     },
     {
       "id": "motion-comic-art-expert",
@@ -2691,8 +2705,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 47,
-      "sha256": "1c278813364dbdb0a0bb45e5d859fe13bcc6b61a8c0ec24085092458966daea0"
+      "lines": 49,
+      "sha256": "fc33b1e3af2969dd01a9a4b89efd8ae219b52eaea92dd583601afb2ac783c983"
     },
     {
       "id": "multi-platform-launch",
@@ -2704,8 +2718,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 51,
-      "sha256": "85cf3cbbce7be814823b1d237f18baab2e18e51a23b55e50600f428b2b630353"
+      "lines": 53,
+      "sha256": "c5b61bc8219f836a5e782e071594d611d6f908bf9426a90385883ac39a631ec4"
     },
     {
       "id": "multirepo-ecosystem-mapper",
@@ -2717,8 +2731,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "302dcfbb9d8e2f9a7fcec9bcca1b8cbe1166124df44fb20da4507a7556564a4c"
+      "lines": 44,
+      "sha256": "3709de7d7e2033bd663be96b4e9c78d5e9449eae7d46e8f644a40977ce0ae729"
     },
     {
       "id": "nemo-automodel-distributed-training",
@@ -2730,21 +2744,21 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "c9538880ddb45f9ce6e0faee799f1c5c5d590595d32109b4906e1a2a07daeb82"
+      "lines": 47,
+      "sha256": "759061609b5341e9410ac2c99ac43f42ae9fd16f6d9fdbdf377e152a3555f8a5"
     },
     {
       "id": "nemo-mbridge-mlm-bridge-training",
       "aliases": [],
       "path": "00_skills/(distributed-training)/nemo-mbridge-mlm-bridge-training/SKILL.md",
       "category": "distributed-training",
-      "description": "Run Megatron-LM and Bridge correlation training. Use for mlm bridge training. Do NOT use for lint.",
+      "description": "Run a paired Megatron-LM and Megatron Bridge correlation check, or return the commands unrun. Use when asked for MLM and Bridge training correlation. Do NOT use for lint or style checks.",
       "owner_agent": "codenavi-agent",
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "abcc1b2807a8745f875e9c7c2c20a4503f4716bd7cdf6ab131675df547e30454"
+      "lines": 47,
+      "sha256": "5a996d667ef2fe5524b1640ad540edd7a74b11227f82cda174f5516b29628b5f"
     },
     {
       "id": "nemo-mbridge-multi-node-slurm",
@@ -2756,21 +2770,21 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "c6d20e41bb4822722fe5f1674bf70d541f3faed4f091a55381effd3b7440b832"
+      "lines": 47,
+      "sha256": "25861b19e2766a1517c3ba2247c887ba4e8e0f9ed6a4df5d8e72d9449c7f4dd5"
     },
     {
       "id": "nemo-mbridge-perf-cpu-offloading",
       "aliases": [],
       "path": "00_skills/(distributed-training)/nemo-mbridge-perf-cpu-offloading/SKILL.md",
       "category": "distributed-training",
-      "description": "Offload optimizer or activations to CPU. Use for cpu offloading. Do NOT use for CUDA graphs.",
+      "description": "Enable a documented CPU offload path for optimizer state or activations that fits the rest of the run. Use when asked to offload optimizer or activations to CPU. Do NOT use for CUDA graph work.",
       "owner_agent": "codenavi-agent",
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "78bbab8f5ab79d85323f2b1d0b812322f4b42974082cd0bfe043329e172fcfe4"
+      "lines": 47,
+      "sha256": "68b21847bd7a1f4df962bac14d73f348f69e31d9a25d5aa445524047c56bc415"
     },
     {
       "id": "nemo-mbridge-perf-cuda-graphs",
@@ -2782,8 +2796,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "c8150eaf5d9d42fd58745b2daecbc215f023ab24a6e8f7b8eb224bd9e269ba43"
+      "lines": 47,
+      "sha256": "90714bd32b78c127bf49c2186959cc82d395954834d11c5f1c1caba7121ef7ba"
     },
     {
       "id": "nemo-mbridge-perf-hierarchical-context-parallel",
@@ -2795,8 +2809,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "28a3537456d2bfb69b414e9eea71e913442d5ab1265bdc997f69e9a6808b8e94"
+      "lines": 47,
+      "sha256": "6ad915568919efae7064bbec9e955846a04823471996becef9802528ec164510"
     },
     {
       "id": "nemo-mbridge-perf-memory-tuning",
@@ -2808,8 +2822,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "11e54cc54eaee4b210a2cde3b4af3c3de1a5af6f23733bbc75a2b226d3795b56"
+      "lines": 47,
+      "sha256": "035fd5d652e67c2ebd57574473c85ddd749a0f2b259e20db0232674869a05247"
     },
     {
       "id": "nemo-mbridge-perf-moe-dispatcher-selection",
@@ -2821,8 +2835,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "23f892fc0e915d00bd9a2cb8cfc7828bbee90aa7ef602eee194938cc990261f9"
+      "lines": 47,
+      "sha256": "28bc0ec4ca61db713632c6e2dd9c033444d99d2f5197d79bd3538e9f6bec3097"
     },
     {
       "id": "nemo-mbridge-perf-moe-hardware-configs",
@@ -2834,8 +2848,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "0e5a31bd6601c72e519315e61f7856112972a7ba97cc4e0dec23efb9784d10d7"
+      "lines": 47,
+      "sha256": "cac6eb0927b886cb581c1da0530940757c660b238f96a81bd42877ba13489e0b"
     },
     {
       "id": "nemo-mbridge-perf-moe-optimization-workflow",
@@ -2847,8 +2861,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "303d8a1566ad0e0358fe042b8459c0b511245f3ad1346cf7e53d1a2026306517"
+      "lines": 47,
+      "sha256": "225f31fbdcaef31bedc0b7936257edc2a66e1bb6b58b486c94551f10bf25255e"
     },
     {
       "id": "nemo-mbridge-perf-moe-vlm-training",
@@ -2860,8 +2874,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "b1691ba5b822657550e5a42f2efe6300eef269e5f7d49dfa5ea34775d08a89cc"
+      "lines": 47,
+      "sha256": "64d91ed6c498e83ba2e807c5015c01396a7f7cbf66daaa6d0b881e7942b0fc84"
     },
     {
       "id": "nemo-mbridge-perf-parallelism-strategies",
@@ -2873,8 +2887,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "b511f80b803d52d808178c5e20bf83e6809546026fb84e2ef86a17a537ab5a8b"
+      "lines": 47,
+      "sha256": "e344268e08c57493374ba6969d65e6f42b03b0c6e184eac76b8f05649cd02d8a"
     },
     {
       "id": "nemo-mbridge-perf-sequence-packing",
@@ -2886,21 +2900,21 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "899e064e9a7113f8103b619b798158ac8c419093c7029e7401fc3df4e72342b8"
+      "lines": 47,
+      "sha256": "69498a786183bcaefd1925bf7b8177f9276e03a9c06d69ad14e30fca1aa4637b"
     },
     {
       "id": "nemo-mbridge-perf-tp-dp-comm-overlap",
       "aliases": [],
       "path": "00_skills/(distributed-training)/nemo-mbridge-perf-tp-dp-comm-overlap/SKILL.md",
       "category": "distributed-training",
-      "description": "Overlap TP, DP, and PP communication. Use for comm overlap. Do NOT use for CUDA graphs.",
+      "description": "Enable one tensor, data or pipeline communication-overlap setting that the checkout still implements. Use when asked to overlap TP, DP or PP communication. Do NOT use for CUDA graph work.",
       "owner_agent": "codenavi-agent",
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "b4bd04306d1cfcb17076073a91e9a4c71833ab08cfdad707e419e8a7cde65963"
+      "lines": 47,
+      "sha256": "d2a9181939806edb4c10a5ded238ad7d1d218ec1942034d7a2b8624c4328fc90"
     },
     {
       "id": "nemo-mbridge-resiliency",
@@ -2912,8 +2926,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "245e5e544d6881233c49cc6774fbe203b9a362539fca4abc6e1cc4c2d3e4fded"
+      "lines": 47,
+      "sha256": "a3bc460fdb07549c9fa12ec752029fa41fcd622082be382e7656d644fc07004a"
     },
     {
       "id": "nemo-rl-session-memory",
@@ -2925,8 +2939,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "74ce83dd1e7cb184a7855cc1c7c9364ff670dbcc156a5e9619ac22632628e4bd"
+      "lines": 47,
+      "sha256": "af209a119b103114859dd98f65dd94867bf348e68c9c671ac7be9a358b861236"
     },
     {
       "id": "nestjs-modular-monolith",
@@ -2938,8 +2952,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 51,
-      "sha256": "a3a8b322e1cc448716d2d7416f7b8e5996b85682d440460290b679035f25df1d"
+      "lines": 53,
+      "sha256": "dc0eeafb56993df3fa4ed8df855fb17b2601ebcb005e39efeb77bba08c382c6e"
     },
     {
       "id": "netlify-deploy",
@@ -2951,8 +2965,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 49,
-      "sha256": "094e2997f65bb465f256d24b55267c07b7b18a78fcc58c0c727c42cf66a3fac5"
+      "lines": 51,
+      "sha256": "64522c55796c602147f9a4a72d4719b1c2423bc62ce0c1c3a7961ec3d2bacadd"
     },
     {
       "id": "not-your-babysitter",
@@ -2964,8 +2978,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 56,
-      "sha256": "abed9b73a23bd48f8317468d8f2302135ce3be7fc273e06d314959710b942f6d"
+      "lines": 58,
+      "sha256": "e2dd6b5dde4a81124fc9b52ac7a0c087b53eeb8e32831d2b1736af45f22ed404"
     },
     {
       "id": "notebook-intelligence",
@@ -2977,8 +2991,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 34,
-      "sha256": "728e2e85bab27f72c78e593acb147ebc1c31d7849239f6a4ba9bd7651b3af7eb"
+      "lines": 36,
+      "sha256": "3a187a65371259f44c321f136060f6786ab16ffe4ff2acf7f32e150f58c794be"
     },
     {
       "id": "nv-generate-mr-brain",
@@ -2990,8 +3004,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "9162ee02ad5a4b7daeff993b5f686a18e02788205bb34e0999878df4b8773421"
+      "lines": 47,
+      "sha256": "90d7684dc2eb17f1e9763afecac3e3cda9aa97fd6bcdca10d27286586029dcfa"
     },
     {
       "id": "nv-generate-mr-brain-finetune",
@@ -3003,8 +3017,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "767f43d95b72d6dd5ddd06ed8b6a443c5ef59358889f64ff533d3ee5f27d2b05"
+      "lines": 47,
+      "sha256": "bb71c96d757a5dc6e8cd5ae0e4ee9eb138dd9617173d87b35b2e0be3b2521b06"
     },
     {
       "id": "nv-segment-ct-finetune",
@@ -3016,8 +3030,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "2bfb49134399500bc5e673aba8f3be7adda0fa0e7cc2966fd78a572e5a76f705"
+      "lines": 47,
+      "sha256": "0bd296f8021f88e2b1a366d3bb07baccd66893d18ed708f4fcbab06750340893"
     },
     {
       "id": "nx-ci-monitor",
@@ -3029,8 +3043,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 49,
-      "sha256": "088e31dd00c833827671f141e691dcf1daebf4126910b11084d026cdfbee8efa"
+      "lines": 51,
+      "sha256": "b018f7dffa6cf07f874428fc745da32cf608f7c34bb2a71cf2076150be64ce6e"
     },
     {
       "id": "nx-generate",
@@ -3042,8 +3056,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 43,
-      "sha256": "3762dafc4427c08b77785c0a06f96530e5a144cd50a58412796cc99f1b017c5f"
+      "lines": 45,
+      "sha256": "99720b924a0c9a6f5479099786813ccbe30000a25aaba62adaebf1f4f329c379"
     },
     {
       "id": "nx-run-tasks",
@@ -3055,8 +3069,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 75,
-      "sha256": "169e6d9bbf6249daafe89bbb870ddc366481035c1e4c4ba4f227586e05611e76"
+      "lines": 77,
+      "sha256": "c89df1916937e49622f330be7461b98acd9a60e1370aa83cdb300353ac09259b"
     },
     {
       "id": "nx-workspace",
@@ -3068,8 +3082,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 59,
-      "sha256": "1d45b098bda1b814561f192560b8fa4d579294d95999a4490009280a77ad91db"
+      "lines": 61,
+      "sha256": "b374d32fb1f43a7c5642809f61269a86ff8837f19a2828ab170c929a4b7f677e"
     },
     {
       "id": "observability-architect",
@@ -3081,8 +3095,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "73a9207e7ebcf755e116c8f544ff82a8894b3071ccc1c7577e0bc0e5a6018dd6"
+      "lines": 44,
+      "sha256": "9e12083fc9be5287f5464af6ba96b8664664da4b0ef300872c79e401cf647a3f"
     },
     {
       "id": "observability-reporter",
@@ -3094,8 +3108,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 68,
-      "sha256": "e4d2a160cf3ff8876819d25375debafdd8a24b2838c7ceb2aed6ab1708d139a7"
+      "lines": 70,
+      "sha256": "e51470045ab8547380afe6818d78567f38c88e1ed38a0d071645fe691eced9b0"
     },
     {
       "id": "observability-root-cause-integrator",
@@ -3107,8 +3121,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "4126a122f10e1dd029d4b1396ace7b9f8e89657e4b60d06e42b9ce87fcf4838f"
+      "lines": 52,
+      "sha256": "d4b8ee5ffe6c46a6d9f3614c0a0a60fda1ffdd037c572182e8a57298c297f25d"
     },
     {
       "id": "omniverse-cad-to-simready",
@@ -3120,8 +3134,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "1a11a79840aa796d0c90ceff343e459c9d7d3ca97642029a725f9bb5f1b926bb"
+      "lines": 47,
+      "sha256": "f022abb4d41e128da2022926212349260aedcad8711f69f217c6aa21f17a9ad9"
     },
     {
       "id": "omniverse-realtime-viewer",
@@ -3133,8 +3147,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "fb1d997aa3fbaacb7fb850f87c769d0f42a54ca25ab2d8bf8d82f40cc884a22e"
+      "lines": 47,
+      "sha256": "799744a3f29b52cbb9cb5b6afe32ea50eb33dde45e8f1e3927c7ee44e30bb83c"
     },
     {
       "id": "openshift-observability-staff",
@@ -3146,8 +3160,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "566ce116952cb3e66abd2cae9788f061e46bf9681464df372e43e2de386269d6"
+      "lines": 52,
+      "sha256": "9c1c7fa584215e39135860b95287e65de5a0a0e27e7197f659c5f7b824687714"
     },
     {
       "id": "owasp-ai",
@@ -3159,8 +3173,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 36,
-      "sha256": "463443cecf053f478e8fc9c19c2869d6e9cbe1c567b02beff50d5d700ccd8387",
+      "lines": 38,
+      "sha256": "3c0e7b44c4de327d3ee3ede44dcefa4d1b8cfdfeb830b992d32388b1192f755b",
       "updated": "2026-12-10"
     },
     {
@@ -3173,8 +3187,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 36,
-      "sha256": "977fdc6ca83755202cd5ec7312ef248de068ce1124b9e880cea1e0b8b6487331",
+      "lines": 38,
+      "sha256": "cc03879e6561d8cef3ec26a4e3372e9c57875e5a8cfa556b5b5ee80676be5af4",
       "updated": "2026-12-10"
     },
     {
@@ -3187,8 +3201,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 36,
-      "sha256": "1afbca62be21e00084c7dae0c23a4de45702da3413940d49c567615538896955",
+      "lines": 38,
+      "sha256": "95b7066fcfb64ba2f9b8bd36e8f052b769fec18c5671e5b0d8f9462a720b92fa",
       "updated": "2026-12-10"
     },
     {
@@ -3201,8 +3215,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 36,
-      "sha256": "e6d19678f4892ba3d1511a6247a794c69b5f0b2822382afc49fe540d9ebad56b",
+      "lines": 38,
+      "sha256": "8dd9d2a05fb93472606d0621cd0769088630e99b1e929459a211f4edba9dd273",
       "updated": "2026-12-10"
     },
     {
@@ -3215,8 +3229,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 36,
-      "sha256": "26957a7dcdeca2763a433ef4c37ff2b9a1b59eb04244eb887d045c4b758f70b3",
+      "lines": 38,
+      "sha256": "e6dada780eddbf34d2573e3b1da7e9f15617a292201821198e9602f25857bb96",
       "updated": "2026-12-10"
     },
     {
@@ -3229,8 +3243,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 36,
-      "sha256": "87bdf8faefa33b5aabb96b03deab15c084e03ed090ab4cafb5db0d87eac9e572",
+      "lines": 38,
+      "sha256": "6c6155b2e54ec198a78060619b3eacc2014c4050cd5d8d5344d0dd396837111c",
       "updated": "2026-12-10"
     },
     {
@@ -3243,8 +3257,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 68,
-      "sha256": "6e0f36b9a9f7a5701787a4b4bc966498f2f8414a1588b7beaff57893354becda"
+      "lines": 70,
+      "sha256": "fca3ce5a8c947f3549120bdeccd86f292bfc871487631b3b1ed88e6eb79207f5"
     },
     {
       "id": "package-trust-engineer",
@@ -3256,8 +3270,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "9419a12fa89150cc6c52fb92126bede5188bc2092ba055473c23fb4bd4f2cec5"
+      "lines": 44,
+      "sha256": "c6c2a2d9960a8e1a590e9cf91b0947095e8226115ce70df9488f976f123c6295"
     },
     {
       "id": "packaging",
@@ -3269,8 +3283,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 68,
-      "sha256": "a410a506a3fc56b411547033269803bb5cfba188df8443115746076f4ec24bbe"
+      "lines": 70,
+      "sha256": "f30a444a118381c27769a0b0b4590fe483c86f6b0b301025d6ddb5e117608c98"
     },
     {
       "id": "paid-creative-ai",
@@ -3282,8 +3296,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 56,
-      "sha256": "d48de1213bfec7b4770350bda933d32ac0d940c35a1f250819205058c7990f84"
+      "lines": 58,
+      "sha256": "b50ad065627c40cd8519616d2029d7336bd14e6e34c254410c566916ce1b44de"
     },
     {
       "id": "parallel-scheduler",
@@ -3295,8 +3309,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 68,
-      "sha256": "d86f17a1d7008d50a2bf1a2f56e33b6c82ff0596a0dfc6c39466fa5c377d5481"
+      "lines": 70,
+      "sha256": "f6dd1f68f1e43743618b1d96c796a23019dbdbcf7f6b55b34ad397121580f5b7"
     },
     {
       "id": "partner-affiliate",
@@ -3308,8 +3322,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 50,
-      "sha256": "5aa8fd45718608aecce3b9a6b305315325154384d85068c44915938f854ad4a3"
+      "lines": 52,
+      "sha256": "b2cbe09cca71c640fea9cb2bddf6d8fe0e1e99b4648b809eb501902872383fc4"
     },
     {
       "id": "patch-planner",
@@ -3321,8 +3335,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 68,
-      "sha256": "5b20ca78618596d6d81fdc6b6c32f1e7dc8cdf180648d4d222f794ef3833b8a5"
+      "lines": 70,
+      "sha256": "2e8c935cd995d07db36567539d84bc079080f7f76bea2562568bb97d49792c81"
     },
     {
       "id": "pentests-expert",
@@ -3334,8 +3348,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 49,
-      "sha256": "e7e3ef4fa9880d289ea4e2f7f6126466247e97ecfb5509f822ccf14493ed9c6d"
+      "lines": 51,
+      "sha256": "8ace9436983c5c6e2461dcc46b09384dffc7e089e5bddaf605f114823f7d89a4"
     },
     {
       "id": "perf-astro",
@@ -3347,8 +3361,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 57,
-      "sha256": "baeef5fc3c647931e1e0de697518dc0582cee770212b254f3a29581e094a4fab"
+      "lines": 59,
+      "sha256": "4a71b18afed75789b9437cb7a6d1f122ed334a6a0da7d49307168ad5e9005a77"
     },
     {
       "id": "perf-lighthouse",
@@ -3360,8 +3374,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 57,
-      "sha256": "8964d44eab0e94064e8345d212e331240d5919f8b648df9837a706ad2f2316a6"
+      "lines": 59,
+      "sha256": "55bcd506728fba34d999d5a984a9bfcdbffe69e7a07d19ff95a05e26ec1a5292"
     },
     {
       "id": "perf-web-optimization",
@@ -3373,8 +3387,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 57,
-      "sha256": "67c195689fe204bf84c641066fcb0b5fc473230387056c52b0f9b8def020ba2c"
+      "lines": 59,
+      "sha256": "c079639d3add8934dd00e08ffdc3441f7c47e97b999d59e1b77da94c8a15625b"
     },
     {
       "id": "performance-optimizer",
@@ -3386,8 +3400,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 83,
-      "sha256": "b8ce9abea57b868e07869061fb1375b85b0e9d94e8eae0c028ced9d13d57c44e"
+      "lines": 85,
+      "sha256": "030d9d67e4d0699cfb8c2aa3e3b410bf20842cf22f891c3a93143490be1a0408"
     },
     {
       "id": "performance-profiler",
@@ -3399,21 +3413,21 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "4514912264c851c124b5daf1013a94aeaaa458a3b651f476a1c1070c4ca497cd"
+      "lines": 44,
+      "sha256": "33c32aac1abfa930477307bad4978bd982e519aa21654bf8e304d2bcde73f2df"
     },
     {
       "id": "physical-ai-defect-image-generation",
       "aliases": [],
       "path": "00_skills/(synthetic-data)/physical-ai-defect-image-generation/SKILL.md",
       "category": "synthetic-data",
-      "description": "Generate inspection defect images. Use for defect image generation. Do NOT use for clinical scans.",
+      "description": "Generate synthetic defect images for an inspection model from a named cookbook and a confirmed GPU job. Use when asked for defect image generation or synthetic inspection data. Do NOT use for clinical scans or medical imaging.",
       "owner_agent": "codenavi-agent",
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "2d12d048d36380b45de76be2ef8b882a333b223e76a62c8840db17b05ee21573"
+      "lines": 47,
+      "sha256": "3300bbc29aca34e9420a44aa9e2c491b5bd0c237add44fcd9e5d48196a419fdc"
     },
     {
       "id": "physical-ai-neural-reconstruction",
@@ -3425,8 +3439,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "491cd1e32d3aacf93d8874fd491ed2022d11c48277f89d1b0187b5bebda88df5"
+      "lines": 47,
+      "sha256": "cf64a727eed5bf38a28730bf05c48a4764107234f76df515f5883d300b5c31e8"
     },
     {
       "id": "physical-ai-video-data-augmentation",
@@ -3438,8 +3452,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "a1321d0c8806148a7b06bc65c3f7a8f5a5a288daa4fbf17002603c0882ebde0a"
+      "lines": 47,
+      "sha256": "fc2b16b95108fab7eccc573403a2e6dddedadd47e888fd2c303f20acc5b7679a"
     },
     {
       "id": "playbook-factory-generator",
@@ -3451,8 +3465,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 72,
-      "sha256": "8b16ca2e24706386316fb1c7e1a5e570df9c851ddadad7810edbe324fcfd19c3"
+      "lines": 74,
+      "sha256": "12a2ac0ae8bc85e2fb62910fe347851109e7e30b8326c17a88be08ad8f149868"
     },
     {
       "id": "playbook-optimizer",
@@ -3464,8 +3478,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "c8e9b997bc13c981c5b1b975455a3efaff1f30f8cbb18ce82076a821044c571a"
+      "lines": 44,
+      "sha256": "f8132841265f683abe926666b8b20daca4c8899816365a8560a59dbb745dba90"
     },
     {
       "id": "playwright-skill",
@@ -3477,8 +3491,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 49,
-      "sha256": "ece0c437d9bac27c37e355b5dc43a114e14dc62e857da91a6c123878c29b2178"
+      "lines": 51,
+      "sha256": "48c1597f74199c157ae28e1b821ac31bfb412a0f4a6a45b13c525b953d7b1af1"
     },
     {
       "id": "policy-bypass-evaluator",
@@ -3490,8 +3504,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 72,
-      "sha256": "ebf79c2981f38505c94ea3bb50bf590667097db340b5d8091d9d5ea80b0b5d95"
+      "lines": 74,
+      "sha256": "f16eb7d62ce81e2b00aff7d03528bb2884ecd7b98817f6fa0ab9e3f2126bd5af"
     },
     {
       "id": "policy-hardening-auditor",
@@ -3503,8 +3517,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 68,
-      "sha256": "d4db563978415910e1fee1f3eb121c87e56bd5c6ff24cd943e7e07dcb5211603"
+      "lines": 70,
+      "sha256": "b62af5f1d051b2759a715b849a9f9c61b19002a49f76de31816e0ebd92148aba"
     },
     {
       "id": "positioning-icp",
@@ -3516,8 +3530,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 54,
-      "sha256": "d2bf0f09015b473c25e39c70fcfddddd8a290603cf0e3bc13cbfa57cb7dd54ae"
+      "lines": 56,
+      "sha256": "c8ff06546a01768a24bb7b447bf380f45f2d5556eb1548e37266b20e0412c2c3"
     },
     {
       "id": "pr-comment-resolver",
@@ -3529,8 +3543,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 27,
-      "sha256": "429e1d3eb5cd30a3ce1b91c90a5cdd3174e654b400202b1118a045e71e06f87e"
+      "lines": 29,
+      "sha256": "5448e1aac6c5ed8b5aca9e7cf277bbf8c19ae998d471873d3b43664963481003"
     },
     {
       "id": "pr-reviewer",
@@ -3542,8 +3556,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 37,
-      "sha256": "23a1b95224591dcfd89ea3e25214a4fc3174d9089c7b7e5764d135a84947e38d"
+      "lines": 39,
+      "sha256": "d159933bf740004a6aec33b1e52de6a3bf2a707a7bbb786b21e64063dcfeed12"
     },
     {
       "id": "pr-reviewer-advanced",
@@ -3555,8 +3569,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 27,
-      "sha256": "6250401542ecb740693e43b81637f01a3153bae181c86c516d7f66601caa7658"
+      "lines": 29,
+      "sha256": "0122a7da294a43b33cecabaecc4f61b96ce4ca845d1ae8d76e1a6562f581e9e0"
     },
     {
       "id": "production-deployment-planner",
@@ -3568,8 +3582,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 76,
-      "sha256": "8c911eb4878e2ca213d3f48bc25d6a67567098fb6db7fea3321785d7099a197b"
+      "lines": 78,
+      "sha256": "eb11a15becaa77d106b4dfa2f6469de376145740708fff00b214a47b944aa5d6"
     },
     {
       "id": "progress-tracker",
@@ -3581,8 +3595,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 40,
-      "sha256": "9c7c39c500e0083b487fd5f5e575060bf6e337fc1bae9f1abf6b84306a341cbb"
+      "lines": 42,
+      "sha256": "0923c4720b066ef6f478a31510c5435a0ea39cd55ff7126566c9c621e95efdd2"
     },
     {
       "id": "prompt-optimizer",
@@ -3594,8 +3608,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "fd210326c53f1c87e76ec7b3bc09c1157ead15869bbc9c2b3c0379dae65ccb86"
+      "lines": 44,
+      "sha256": "8b31eb8f3365b0685e5a6d8e9d78cac479e0c6950b307cf9e0fe7b2c8bddd767"
     },
     {
       "id": "ptbr-documentary-voice-expert",
@@ -3607,8 +3621,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 47,
-      "sha256": "68c32b102a9308e8845f194d9d04f034debb7b7689935f2783aebb1359bec391"
+      "lines": 49,
+      "sha256": "780930b9a0c2424cdeb341e03d6718640be92c70f1ed9969efa3fd7c71645e68"
     },
     {
       "id": "python-ai-productionizer",
@@ -3620,8 +3634,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "2aa908c6378639fa77242dcf3d4ec1c5f355b1b031c4d67a0777bda4f3f83477"
+      "lines": 44,
+      "sha256": "1c5c0bf7126f689b1b1ef5b1528b13dc4e4b2b4eda7a0ac347ea534b1ad70ddd"
     },
     {
       "id": "python-bug-solver-skill",
@@ -3633,8 +3647,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 49,
-      "sha256": "34e3efec2561c071781c0b48725ea357a299c4832f63afc91754b231a4ce71e7"
+      "lines": 51,
+      "sha256": "0e03c09b4f42d55d8f7e06b93222dc0c195f4c22a029b0cd6f7c4603bc37c4fb"
     },
     {
       "id": "python-expert",
@@ -3646,8 +3660,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 37,
-      "sha256": "f42130e2fcfada8f4dc8884bc1c86ab99332f3615988ee88526a36ac3c2e804f"
+      "lines": 39,
+      "sha256": "d09b8e9549526c9e438cd0b2b810c0771d9afe2200e6e7711a5e0601fdcaf0b5"
     },
     {
       "id": "python-rag-audit",
@@ -3659,8 +3673,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 79,
-      "sha256": "0bcae286170017c4df02ea7bb972099830ce9c38c5ccf1ba790a029f641f0dc8"
+      "lines": 81,
+      "sha256": "8bb165187bd3ce0c0af61243e8be409efb83caa5cff45fc26dca5d7bb9235f77"
     },
     {
       "id": "rag-blueprint",
@@ -3672,8 +3686,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "1f3e03df0fb4b70b7ab2af6924f8a12f78727cb1b447937dc408ecf4ba550fa4"
+      "lines": 47,
+      "sha256": "e0b78693d7a5faa533af9d9ca93b1ec9abd7655cd70dcd066660d6267e654e46"
     },
     {
       "id": "rag-eval",
@@ -3685,8 +3699,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "c9219b1d65fbac7c7a9fd4371c680826c154b6354adc4cd126854fb8e318f625"
+      "lines": 47,
+      "sha256": "3b1cd4f791f7ce5dd7b4c7ff5e60a87f4d7605093d2fcfc9554cb5d79fba5827"
     },
     {
       "id": "rag-expert",
@@ -3698,8 +3712,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 44,
-      "sha256": "e460712403ad35ae71fa9dd533c28a9b2cb6c0cff83643aa11aed7103f0369c8"
+      "lines": 46,
+      "sha256": "f050fd3a02c16e1e67ad009fd87f9ff42f467d0c9a304c6e650753e937cc7f44"
     },
     {
       "id": "rag-laya-expert",
@@ -3711,8 +3725,8 @@
       "source": "workspace",
       "path": "00_skills/(development)/rag-laya-expert/SKILL.md",
       "description": "Orchestrate evaluated RAG and GraphRAG with Laya decisions. Use for RAG or GraphRAG with Laya. Do NOT use for standalone graph drawing.",
-      "lines": 47,
-      "sha256": "9252a1696ac9b9453a663cf0a7ce9fa03852b6c89501ea42eda302f2c8fa9b9a"
+      "lines": 49,
+      "sha256": "00b3d61fcea583e162a1285eccb299c71f00a23fad3611843211cba097abf580"
     },
     {
       "id": "rag-perf",
@@ -3724,8 +3738,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "2536b96617f5e85c4eaa824acda6dd6d3e962e54a73f730f6deb4d20964e107c"
+      "lines": 47,
+      "sha256": "0e47314c2b60fe8c40d197189396a8c42a55ec4ac1e998b49a41afc0b80d12b0"
     },
     {
       "id": "ragraph-expert",
@@ -3737,8 +3751,8 @@
       "source": "workspace",
       "path": "00_skills/(development)/ragraph-expert/SKILL.md",
       "description": "Build and evaluate source-backed knowledge-graph retrieval (GraphRAG). Use for GraphRAG or entity resolution. Do NOT use for generic diagrams.",
-      "lines": 42,
-      "sha256": "8953f54dc90193cdec35afc20dd32b5586a99e34b4f60b41c5f4dce5b6afa95e"
+      "lines": 44,
+      "sha256": "ec843e401d095fedaa78f64224a62db79d852ec55a936c138b6cd138cd48b251"
     },
     {
       "id": "rails-dev",
@@ -3750,8 +3764,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 41,
-      "sha256": "5fc82914d5df8a8c066d3c7701cdf82aa8ddc46c95c001f79212576ac07aaf34"
+      "lines": 43,
+      "sha256": "f95e2a997ec7c0f37304cf0e4bb085f3700843ced28ad382d4a654427f5f0d6d"
     },
     {
       "id": "react-best-practices",
@@ -3763,8 +3777,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 42,
-      "sha256": "2da5a74555652f93965fe04ff8fdea81f31677a30328dadf6636c0a75b3d8cea"
+      "lines": 44,
+      "sha256": "13b67b9bd8e18a9690ec15ffb668823f185ac570c0369bc21c2509e181b5478d"
     },
     {
       "id": "react-composition-patterns",
@@ -3776,8 +3790,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 97,
-      "sha256": "f2b339314e0c250af091cab8b8d6743abb87837775231e9af28d2799a13ac1e7"
+      "lines": 99,
+      "sha256": "ef2d3733ffe48de9de79ed3ed4ec3aa52d1af6aecb9e0183e240fbd416a0fce0"
     },
     {
       "id": "react-expert",
@@ -3789,8 +3803,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 37,
-      "sha256": "1c2ae5850c0a1648a10c41eb17ac3e0746aa8cd47c58492d5880e3a0b86f3ed5"
+      "lines": 39,
+      "sha256": "40a164f6b8ebbc64689cc39626c4dfbf90b1111d54e54a3392170c43cc96f55d"
     },
     {
       "id": "react-native-expert",
@@ -3802,8 +3816,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 44,
-      "sha256": "49d2798d6ed856b21ca305ccd8c9aae88becd60bde40de9f969ed0bb620920bb"
+      "lines": 46,
+      "sha256": "b40a387f8c6be6f24601041a5cd5712e846531888f5c9ea2c9c7ca7e52638e29"
     },
     {
       "id": "redaction-evaluator",
@@ -3815,8 +3829,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 72,
-      "sha256": "a6c7a47cbefdce0b685638e4b31e026f9e4135f5cf6d5cc8b5268b4bbd538f0c"
+      "lines": 74,
+      "sha256": "f32ce4b45dee49182cbd5be2bfe09ea31923cce6049787ba43ee25a3bf79f4f7"
     },
     {
       "id": "release-readiness-judge",
@@ -3828,8 +3842,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "24b3d9d03f50c050955ece2f4bc2e668abd6dc708e7b7502b443806b25f523c1"
+      "lines": 44,
+      "sha256": "c00769870909f472fe521a4198f8952072c70f66e609ca345bd043fe701def28"
     },
     {
       "id": "remotion-best-practices",
@@ -3841,8 +3855,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 46,
-      "sha256": "d487df247dac4b5df6a238eee6dc584bf9951bc6b2443e0eb1507f753dea6c2d"
+      "lines": 48,
+      "sha256": "5767d054be36e4d7ac12476f79729304bd56e1d867bf010f51d316385e3add5b"
     },
     {
       "id": "render-deploy",
@@ -3854,8 +3868,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 49,
-      "sha256": "5b235211abf20954cfd0877a25f6f41c62c9f1010c76bd8a5fdd5547d2171b3e"
+      "lines": 51,
+      "sha256": "323702230e2f51c89d9e3835a7922e18967b3b4faf7a5bc7b15ce6d70a364983"
     },
     {
       "id": "repo-scanner",
@@ -3867,8 +3881,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 68,
-      "sha256": "1df883b08ef72dc7306865bd581d331f25a42b6a9542667f86a7c87d86b64135"
+      "lines": 70,
+      "sha256": "82920907a34b4eb609dc5c636673a9a9bdf22f2d52609b5a5ac78f5f31075715"
     },
     {
       "id": "report-design",
@@ -3880,8 +3894,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "photographic",
-      "lines": 46,
-      "sha256": "d15602b2751089c8179db80b2c14b6af9e0d3099d119416cec63a0c12eeeec2f"
+      "lines": 48,
+      "sha256": "4b614a07b4a552b59ab7a17af12ff7b97628ef5de0e2593636d394e5aaeb5681"
     },
     {
       "id": "resolver-comentarios",
@@ -3893,8 +3907,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 21,
-      "sha256": "a4dc1941f14f0d2e7ee006d2fc876ecfa2ce00848e11600be50cce0742a0182f"
+      "lines": 23,
+      "sha256": "94bbfa6501806232f1b1a67490b0f151eca51a4f394406f8d62958f3fc8c9b89"
     },
     {
       "id": "revisar-pr",
@@ -3906,8 +3920,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 36,
-      "sha256": "e6caf9994fb9757b238aac4f620245c1f275096451cb80763a8c5c5f7c962361"
+      "lines": 38,
+      "sha256": "5fdf909826979d5c023e5db59f2a5be9c0cdb106909e57d3895ad326e704d0ac"
     },
     {
       "id": "revisar-seguranca-pr",
@@ -3919,8 +3933,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "photographic",
-      "lines": 45,
-      "sha256": "cd4c5295aac8fd0a0c23e98d8e424c14f0878f4c1a2d2efb3411f88c4e3f0a3e"
+      "lines": 47,
+      "sha256": "ea5d8c53e07fec89b88535d1671d56d589b62c5fd18c48b5f4ea87710cc11685"
     },
     {
       "id": "risk-classifier",
@@ -3932,8 +3946,22 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 82,
-      "sha256": "fdeca4c06c462313e88ccddbd76d1192246419bfe4afd2db56679ed4f5866f35"
+      "lines": 84,
+      "sha256": "e5eb44c43bfd9be4b214fdabb12235793ac6246265483e0e5102176ed18d0910"
+    },
+    {
+      "id": "rlaif-cycle",
+      "aliases": [],
+      "path": "00_skills/(learning)/rlaif-cycle/SKILL.md",
+      "category": "learning",
+      "description": "Run the RLAIF workspace memory loop around the four agent gates. Use for ciclo RLAIF or a failed gate. Do NOT use to skip spec-driven, the-judge, the-fool, or blind-tester.",
+      "owner_agent": "codenavi-agent",
+      "risk_level": "medium",
+      "runtime_binding": "instruction_only",
+      "source": "workspace",
+      "lines": 50,
+      "sha256": "6de46eb166f633d140f3d1a3e2c4b2f651410b47ad6922198c66bc8b60b34706",
+      "updated": "2026-12-22"
     },
     {
       "id": "rollback-planner",
@@ -3945,8 +3973,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 92,
-      "sha256": "a4c836260e79d74e406c28940335ad6e092a68cea9639389bf738a6a4a6f4e9e"
+      "lines": 94,
+      "sha256": "adc704a6eba09b592b6536490f9643e23f383e33f05749bae0e4bd1c0340b015"
     },
     {
       "id": "runtime-troubleshooting",
@@ -3958,8 +3986,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "photographic",
-      "lines": 45,
-      "sha256": "f2e523fcdb3a23ba0b4dc97273e1b59290c4f662248e2b6be0c20bbb50bf0efe"
+      "lines": 47,
+      "sha256": "f692a98f6ae152b4255c6827eaed973023e86c4a77002c7ab5a061ba2db56519"
     },
     {
       "id": "rust-expert",
@@ -3971,8 +3999,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 58,
-      "sha256": "035816320b587f9701cbdf3f2f411ab98f6bfb35d04cd7e346b55a07628697bb"
+      "lines": 60,
+      "sha256": "dc75a2d5394ba27f2335b7a6ea25efb0a096fa84ad5d6eeab9babf45efb5f453"
     },
     {
       "id": "sales-motion-design",
@@ -3984,8 +4012,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 56,
-      "sha256": "ad9330a96195ac8aa645a924b4abfb6f0d340e0b4956dda7ad3960659b93e26c"
+      "lines": 58,
+      "sha256": "1bd7fd5a47280fd81080a57a97f61ff3dc40271a74396c1337d9172140aee41e"
     },
     {
       "id": "science-research-expert",
@@ -3997,8 +4025,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 43,
-      "sha256": "6876ea524851d4b32f040e5cd3b756e11fbc512441c0d486c281dbd03265a0c3"
+      "lines": 45,
+      "sha256": "10319425ac3cc91609e4f01aa823ed4c6c2c6eb976851a66af0a6b50f9e8352c"
     },
     {
       "id": "science-script-expert",
@@ -4010,8 +4038,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 47,
-      "sha256": "00817a1ac48729cd245255e9ebb7a5d2ed49eb509ef44948a5b49d27a846c201"
+      "lines": 49,
+      "sha256": "c669ed79fd31cd0968fc03e70c07151699455acc61b65465f754d1a360548d9d"
     },
     {
       "id": "science-studio-expert",
@@ -4023,8 +4051,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 43,
-      "sha256": "98bc9b367e43768a6b15510b3c49162f2a7dc405e1628e46387dd7e885277ab7"
+      "lines": 45,
+      "sha256": "580329a5861ba801f3704bcbfc8ae4b6fd1e279fe97a96c9d8befdf1c14fd880"
     },
     {
       "id": "science-vfx-expert",
@@ -4036,8 +4064,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 47,
-      "sha256": "7e02819d15466a157ff1beecae7ecb1ceceaa84ba66af096a88694b6263eeef7"
+      "lines": 49,
+      "sha256": "fd5fd237867f18ba13026036e8008f085851c275a24a7418273a61d372ea5155"
     },
     {
       "id": "science-video-review-expert",
@@ -4049,8 +4077,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 43,
-      "sha256": "5a1d3dac3147eaa16512120254ad3f8aafa60b9d35c2a6f56be2e1c2028b0dd1"
+      "lines": 45,
+      "sha256": "298b9ac1bc6f5a3e3008e9546d0f8f3bddd03ad6efcac10c7416c2c887a66301"
     },
     {
       "id": "secret-redaction-specialist",
@@ -4062,8 +4090,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "e1b4e9f9f8fc017adb7adafbd079f51234ab5eab77b82f37fe41f45218090116"
+      "lines": 44,
+      "sha256": "8e54e2aa830b6a8ab73de680513cc95419f78e1a98a08da4e04b4138e111a2c5"
     },
     {
       "id": "security-audit",
@@ -4075,8 +4103,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 70,
-      "sha256": "0341887842aad49521552f8bda8ede260f5745f92c39bb06f68283f30265d8b5"
+      "lines": 72,
+      "sha256": "23da26db2b5082f17d6fc5e0ab9d46cb412360fa56c47fcb0da0b7e5ac5e8131"
     },
     {
       "id": "security-best-practices",
@@ -4088,8 +4116,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 57,
-      "sha256": "d825a58b5199b0ba86bf7c022dabe50daa768331a54a40f0444dcecae473925d"
+      "lines": 59,
+      "sha256": "37f644be86d8f5ce52a2afa9d537c17d3941f5e4f8d0308e026934930ddfc9f1"
     },
     {
       "id": "security-failure-map",
@@ -4101,8 +4129,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 36,
-      "sha256": "df7c9276f828c47936f013cd9bfb53061320b14800271e7abd608420b25b0def",
+      "lines": 38,
+      "sha256": "8f733a7c776df3567fcbfbb776abc7e2a8ab42860f795240e361391ef0fbce2e",
       "updated": "2026-12-10"
     },
     {
@@ -4115,8 +4143,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 58,
-      "sha256": "2f1f764bbcf6cb7a5eb1efc55a536599e3614da9941ab373c85942225868b166"
+      "lines": 60,
+      "sha256": "5b5065153128f1c4ae1264f258f375444800bb3029fd5f19f8199ae1ab7e42fe"
     },
     {
       "id": "security-threat-model",
@@ -4128,8 +4156,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 62,
-      "sha256": "58441ea3b59be23514f5e0438031b5be696f973e41ae0f4ef64b55ddd90d3dfd"
+      "lines": 64,
+      "sha256": "81d6e656b22419826ba04be221ecde4cde5405ca8e3f6e8ee3c53f72224419d3"
     },
     {
       "id": "sentry",
@@ -4141,8 +4169,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 44,
-      "sha256": "a77787d60c20ae44f85aebbc9245e1cf157b696290178cab5131006a8578eedc"
+      "lines": 46,
+      "sha256": "5a69622cf401a5a4e01198d7d5efb9ebc037d56aa39d07b0fcc02e90ce4990ae"
     },
     {
       "id": "seo",
@@ -4154,8 +4182,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 46,
-      "sha256": "cb6df5eea9630fef286f264fa082f5da4e03f545deacf37e7ebae00584607915"
+      "lines": 48,
+      "sha256": "c671cdf24ec33c5d61d27502188465acb47b8fcc4bb4b0918f9cfeede85f00d1"
     },
     {
       "id": "servicenow-incident-assistant",
@@ -4167,8 +4195,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 25,
-      "sha256": "4f5471ed9d767b58371eceed734df14dad1df55ae5a2af1793964c93a579b4c1"
+      "lines": 27,
+      "sha256": "ece32bb353e2ead8285628771c8907cfe43a1ace61e15d240fb7a1b9f4867b69"
     },
     {
       "id": "shopify-developer",
@@ -4180,8 +4208,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 43,
-      "sha256": "0c6858f0a0ffc84695dc72ee49192199b3cbc712b2866d16af35e6ed10cbc287"
+      "lines": 45,
+      "sha256": "cb18e35778b5f551095f100417c030669b790155a92b74bfef54202b237a4ed6"
     },
     {
       "id": "si-agent-graphs",
@@ -4193,8 +4221,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 45,
-      "sha256": "f6b981c1a63129d1c46bbd0aaf89382f8bf3c97efa55e066ecac5de85b8a0bfa",
+      "lines": 47,
+      "sha256": "603df2b4aa81548f5077da403835b9a69fcc09d5add276f323315e50bb695268",
       "updated": "2026-12-11"
     },
     {
@@ -4207,8 +4235,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 44,
-      "sha256": "5056afc773d82236871809b979b7dee2398a13f10f8840ee6a39275cc355b319",
+      "lines": 46,
+      "sha256": "ebb1d66081e4e0784adbd4f8bcea3b345965910a454197491cc06e34c7b290ce",
       "updated": "2026-12-11"
     },
     {
@@ -4221,8 +4249,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 44,
-      "sha256": "ea6d7a9bfc100eb37d2f858374e9e062aed6d03a065709e7578206f8b07a3022",
+      "lines": 46,
+      "sha256": "98d3041fb3cdf4c9361d467b679adbff54e9f1114d339dc939a783e57108ead9",
       "updated": "2026-12-11"
     },
     {
@@ -4235,8 +4263,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 44,
-      "sha256": "c864362e0e5bfcc86d7e9a63ff5a1e179ab3d3cf7de6677a18c214c28f75bcb5",
+      "lines": 46,
+      "sha256": "01943aa13fe38ecff069cfde0e9ff7a65860f80db4ecb20f37ff4c9a4e2b48be",
       "updated": "2026-12-11"
     },
     {
@@ -4249,8 +4277,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 45,
-      "sha256": "c55c66ee49eb748c9ddca36630807dd01f17cff68bfb4088243095a20ec70e30",
+      "lines": 47,
+      "sha256": "c1e684f5fb46c7b8a2c83142ed4e5b4a0cfa948541a35d5c25883d7e0aaa1758",
       "updated": "2026-12-11"
     },
     {
@@ -4263,8 +4291,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 44,
-      "sha256": "d89f5307050f4db946051532033c7e24dbb5202555d0fa16ee8a81da43817c6d",
+      "lines": 46,
+      "sha256": "5e6bf181b3c8b57e0cf7f7fea0aba09d7ad533dc7023455e960f4aebb9b7f7ea",
       "updated": "2026-12-11"
     },
     {
@@ -4277,8 +4305,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 44,
-      "sha256": "fc92da1ef9ef086cd5fbc55add848cb9db84bf4020b7664a530045f0c16c1ad6",
+      "lines": 46,
+      "sha256": "6c38213a4e5984c274a4fff9fadfaa0de8ac31d81bb5ba5129145eabbc64de5c",
       "updated": "2026-12-11"
     },
     {
@@ -4291,8 +4319,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 44,
-      "sha256": "8eb2aafe8ed8ed6bdc81501379bed7f3765e8bf80619b6a315b176196fcf8497",
+      "lines": 46,
+      "sha256": "7e42eea522084e3b53e098415f3c47e5069739c3f2fb1357faa950b00b63e209",
       "updated": "2026-12-11"
     },
     {
@@ -4305,8 +4333,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 44,
-      "sha256": "934c8e8576af0fbb57c0af2486b03a7ff31589866f8e180214cda7bfafde6f46",
+      "lines": 46,
+      "sha256": "77623a21b99c09cac3adb0d80183d5f646ad3aae99a02832550b81e847fc6414",
       "updated": "2026-12-11"
     },
     {
@@ -4319,8 +4347,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 44,
-      "sha256": "525338b4d230928deb8c89553437d7a5cb13c9a9478825f7898a31f5f8cda1cf",
+      "lines": 46,
+      "sha256": "567f3d4851b444da32b4fa3d807e8a623b6f6fdfa092b2eced667633033ce0b2",
       "updated": "2026-12-11"
     },
     {
@@ -4333,8 +4361,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 45,
-      "sha256": "5cb8401e71472508bdd6031e384599b0d92a3f3a5e7112d879287825ca7e5cff",
+      "lines": 47,
+      "sha256": "57ce209c2ad4f6dc91a0e59736416c3140d057752b096fa05e522e64fd616f40",
       "updated": "2026-12-11"
     },
     {
@@ -4347,8 +4375,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 44,
-      "sha256": "43bc4e3b372d1e1045fe00b12844c5ea3a2a683937bd0353f60f6aff6d252ddd",
+      "lines": 46,
+      "sha256": "3f0e007b2936d62308d4f46ac2acfac2cdb638aeec891430a4b428e0f1b8fe44",
       "updated": "2026-12-11"
     },
     {
@@ -4361,8 +4389,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 46,
-      "sha256": "587c83fc9d4141335a075ca10478b5af0f51b8533da05907fb3df1f0f9736046"
+      "lines": 48,
+      "sha256": "ddd1811fd83220d38e0ff34c424001ab08221026faec985c19818234c12c9da9"
     },
     {
       "id": "skill-architect",
@@ -4374,8 +4402,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 44,
-      "sha256": "31a7c471b46ae1ec5e6ab86bd01c83d70c6236a42de0bba993b1d305f3ebf149"
+      "lines": 46,
+      "sha256": "f6dd1679644472d602dfcc807e0c2b8990e146f251eca5fef7fb6e075a807bef"
     },
     {
       "id": "skill-factory",
@@ -4387,8 +4415,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "96d95a8be46afc70e6fa33137c0b5bebb5a76d2fba194f6e2622a3a014e76b72"
+      "lines": 44,
+      "sha256": "6c550f597ce4a466defc52b6a54fa9ccfe29588777d986e385a7fe692476a744"
     },
     {
       "id": "skill-factory-generator",
@@ -4400,8 +4428,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 72,
-      "sha256": "402214e31499ba7cabd913876471274e7df72f25f566ca80abeff233355acd99"
+      "lines": 74,
+      "sha256": "bb66934f4b8cadeebb57a9cac8f69cc0e6ce39364efb1eed66558e761c21b8fe"
     },
     {
       "id": "skill-hardener",
@@ -4413,8 +4441,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "87f8e5e655edaba10b1b8e178bf1309b8d0918346fd1bbca2e83b9d328789dd3"
+      "lines": 44,
+      "sha256": "a41c8b3cb533ec959e13e0a054fafeb095d44504331f3a119b1f909523a0b125"
     },
     {
       "id": "skill-validator",
@@ -4426,8 +4454,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc-auto-validated",
-      "lines": 29,
-      "sha256": "f0b936a93dd41b192568938530e3601d722fc4127fde6c0ba2e803c17d75cb3f"
+      "lines": 31,
+      "sha256": "bb43c77f2c22a167140a773524137fd446d0f7cc97ef8be0f8dae5800d73dbdb"
     },
     {
       "id": "slo-risk-analyzer",
@@ -4439,8 +4467,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "46af4b6ca3188a25e8a8866d609b7f1a5cb0e37a7805fbccc12db720f50b8147"
+      "lines": 44,
+      "sha256": "99d044e3a7420e57d03d4d63fa72433eefda67aeac686b65dac91893b38bc833"
     },
     {
       "id": "social-media-operator",
@@ -4452,8 +4480,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 48,
-      "sha256": "570d73e0ba319e33d31c2f55881dd6bd531223de358c31787aa5e2399ec2b9ce"
+      "lines": 50,
+      "sha256": "225e096cb3b9b6035d8f947f2eeb4f933910eda390a00309846fe2ed2b63a212"
     },
     {
       "id": "social-selling",
@@ -4465,8 +4493,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 58,
-      "sha256": "b7b7f8568594200cadd8440da77a61510a96b9a6fc2b7c7cdc003ab54ebcf556"
+      "lines": 60,
+      "sha256": "091e2799b77ff0079dacb8c10750f0ef3543e3bc169b22e49a178af26aa4c5d6"
     },
     {
       "id": "solo-founder-gtm",
@@ -4478,8 +4506,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 57,
-      "sha256": "8819b7906059a7b3a4336125e00b47cc81f7cd95bc491dfa234da01ebc723789"
+      "lines": 59,
+      "sha256": "b18732288305085ecaff20beebcae64c868d34803440abf1f21bae1661d820b2"
     },
     {
       "id": "solve-problems",
@@ -4491,8 +4519,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "352d118dc313ac4ae0d490f5dfcc111dc0c86d308eaea38f62866a340c6a0373"
+      "lines": 52,
+      "sha256": "f6d7fe1d9370d2fee01f73701ca5997d7f845df519e109f934e32d974da9ef0e"
     },
     {
       "id": "spec-driven",
@@ -4504,8 +4532,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "3bd4f48665a252137dbf85035450220611e5f95193db9145166560f6188c8d0b"
+      "lines": 52,
+      "sha256": "21df4b04ff20bceb49ab2e5a13bb93d81e4a6ae346212340f450a5bcf076901a"
     },
     {
       "id": "spec-driven-eval",
@@ -4517,8 +4545,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 50,
-      "sha256": "ea692388db3a00d560619eb767db2df9481e1b30bc68d1e86f17e2c7dbc9bd15"
+      "lines": 52,
+      "sha256": "6d8faa92be7bcf3753091edc6bab68835f129d67c04db6d89f25314deef58fc2"
     },
     {
       "id": "spec-driven-lean",
@@ -4530,8 +4558,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 45,
-      "sha256": "05f575bcc3bb9b4d12e1725c4ca4dc300a674d0b16db95b03a534f0397e2a04f"
+      "lines": 47,
+      "sha256": "059cf95baf341dd6d90cb227fb27c434c57f4b77a88f6186dc99ef909ea6256d"
     },
     {
       "id": "specs",
@@ -4543,8 +4571,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 54,
-      "sha256": "eb841f692437e5b4f3864694dfca50c1f18a00ee6763ae60137cb1e9274c3829"
+      "lines": 56,
+      "sha256": "04d494890277568d9c4a94a707d5102a88d6c57b37e150fbb0de49bb8fb4b040"
     },
     {
       "id": "splunk-observability-staff",
@@ -4556,8 +4584,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "ff29748fbee031f82ded41be9655be9dc8ff25c59692224014e1927e0193d2ca"
+      "lines": 52,
+      "sha256": "3ddc0ade0bfd6d14a6f2cb6dc69d44b511d21af9bfe12761ae490f078c3533d3"
     },
     {
       "id": "staff-iii-architecture-governor",
@@ -4569,8 +4597,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "c5658ffb9186b47fb2ba420bb7f1cfcc10be18ed3139dd4b96c7e48db8248c5e"
+      "lines": 52,
+      "sha256": "0720cc29a5435eec3c806e7893c5fc5768d860e11086a9975975a78d6dfc1276"
     },
     {
       "id": "staff-tdd-code-builder",
@@ -4582,8 +4610,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "b1e4d8cadf3a22f2a215cd2391f531ad80f7a6d721ca503242ac4362274000ee"
+      "lines": 52,
+      "sha256": "10c7c7011109b2331009314734b43f253a8e70ad499b9305fd3b833ed16028b0"
     },
     {
       "id": "studio-creation-tlc",
@@ -4595,8 +4623,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 40,
-      "sha256": "b93075d24d0655bbd90225e478e557be636ade42906413c58a30040c93b1040a"
+      "lines": 42,
+      "sha256": "05bf66bfb40bfe0312e2f0ebf61aad5ec129e6097dda0df7723313d96944c926"
     },
     {
       "id": "subagent-creator",
@@ -4608,8 +4636,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 44,
-      "sha256": "511d071ebfcc14e4270456b17dc4268f1ba5d88ab963f6fe98f894f699eaff1e"
+      "lines": 46,
+      "sha256": "867930b8dd6353bf1b948077d46ab1c20017f696b71a381e670980786371f885"
     },
     {
       "id": "supply-chain-auditor",
@@ -4621,8 +4649,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "7545858d1b26b8b9373c6b328871f4c6a47afb9da7f2a53539d100dc204fec68"
+      "lines": 44,
+      "sha256": "f4a91a704d9096898e89b61ae2e1931c367cc891c8dcce77893bd27ee404945e"
     },
     {
       "id": "tactical-ddd",
@@ -4634,21 +4662,21 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 41,
-      "sha256": "0ea726897433ec1647b6347ff042bba9540bc7486ae20df18982d179f080b9db"
+      "lines": 43,
+      "sha256": "b0734bc513a824726553247ca6a816b3bc351d8a831c4a8b94bc19e736beb915"
     },
     {
       "id": "tao-finetune-huggingface-model",
       "aliases": [],
       "path": "00_skills/(distributed-training)/tao-finetune-huggingface-model/SKILL.md",
       "category": "distributed-training",
-      "description": "Fine-tune a Hugging Face model with TAO. Use for tao finetune. Do NOT use for Megatron training.",
+      "description": "Fine-tune one Hugging Face model through the TAO workflow, naming host or Docker gaps instead of inventing them. Use when asked to fine-tune a Hugging Face model with TAO. Do NOT use for Megatron training.",
       "owner_agent": "codenavi-agent",
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "797d6e14f2886e8e60b794813d792f5a265834f2380e69556f45cf7ad2070050"
+      "lines": 47,
+      "sha256": "ef908c7e5bba0fad3f7200e2c0f2e6e41d0a65c5ac72ce332d9d98c405ba4377"
     },
     {
       "id": "task-graph-builder",
@@ -4660,8 +4688,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 63,
-      "sha256": "c368bee16236a7e9641da11f3a6eb65862803f3a6d2c3c69ca8b27533e661e3f"
+      "lines": 65,
+      "sha256": "fc3ff563ba900a88da2fe58539cdb86377f19553766aabff07f7f17c5d2875fb"
     },
     {
       "id": "telemetry-bug-root-cause-solver",
@@ -4673,8 +4701,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "6e0c4d70c016389c1e666aee3deeb88aca59e9a8c8b9ea330e433ebf14ba8a9f"
+      "lines": 52,
+      "sha256": "376a62e5979ab365fcfda9c12fc7f0236f71025740cdc6e492fd6546e1b19a92"
     },
     {
       "id": "test-expert",
@@ -4688,8 +4716,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 49,
-      "sha256": "d126ef21eca69123aef5e225c178919dda5fad096cdb2908da26133985821d8a"
+      "lines": 51,
+      "sha256": "0d3b99ea5954f6812e085af43661e6f56cd1c4b62a1929ab664e24fae76b0de4"
     },
     {
       "id": "test-gap-analyzer",
@@ -4701,8 +4729,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 79,
-      "sha256": "c58884d7f5efe5952d7da4a3ec8a37a4c13d870971dd30585b34dd88496fa27d"
+      "lines": 81,
+      "sha256": "6f4c826150b7f2876956f33802f68f14433745470974c0f32bd6ac359d26353c"
     },
     {
       "id": "test-generation",
@@ -4714,8 +4742,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 68,
-      "sha256": "0f8d67996af0972f522d55a9948aa8931c816619dcc4bfe2969870c32084cd8a"
+      "lines": 70,
+      "sha256": "b709b79b1c0c67e6de2910cca20d1c08c28f49bc90ef7a9d47c5d3e7aecb56ab"
     },
     {
       "id": "test-strategy-architect",
@@ -4727,8 +4755,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 42,
-      "sha256": "59b4625385e24dcd1cf725b361dea5c13c13413ddc4ad6af1e230bc4cd84a077"
+      "lines": 44,
+      "sha256": "d88a876900f86b94359204105aeb3eab472d2370499384a19ce2053a32960c9e"
     },
     {
       "id": "test-writer",
@@ -4740,8 +4768,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 90,
-      "sha256": "b6eb46bb894495364465de1a5567c768c83788aa8b51b3188c5682869fddfa6a"
+      "lines": 92,
+      "sha256": "642db2ce02f35bcdde60618af1cca328e43b6a2610c5bc56bd34d613e08a3e22"
     },
     {
       "id": "tests-expert",
@@ -4753,8 +4781,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 57,
-      "sha256": "1efcfa0cf115dd4b964b4c000f36989de1af55cdf8df6d9c66e3c61b7d508d70"
+      "lines": 59,
+      "sha256": "d156762963f79c35256f812a4f348873417f30c02ee462fba95e32e7f36d951f"
     },
     {
       "id": "the-fool",
@@ -4766,8 +4794,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 46,
-      "sha256": "add0f9e2b7f21c9c218491945c84dbdfb3c1192d86d03412ff4081882a101cfb"
+      "lines": 48,
+      "sha256": "ceb2025e8bd401495286ac05faabc8d3a3fa5f137851d18d717fea68c2df6541"
     },
     {
       "id": "the-judge",
@@ -4779,8 +4807,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 44,
-      "sha256": "7b302fcc3c8ffff1e0c863992ec8631c3fb1dd02cfd3355137f338fcf3dfda2b"
+      "lines": 46,
+      "sha256": "485076a638ca427b079cb47f406efa5f890c450c9f4f5aff1af1e4e3b8657874"
     },
     {
       "id": "the-jury",
@@ -4792,8 +4820,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 41,
-      "sha256": "5e13b1ce5f67eaa9d0608d87046bd1c9830e605bd4a21951b86407f9235e0fb1"
+      "lines": 43,
+      "sha256": "83e4bc62070adf738a30c838b64bcfef2bbd5fb28015e512811781c8755a7f5f"
     },
     {
       "id": "threat-modeler",
@@ -4805,21 +4833,21 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 68,
-      "sha256": "6b00bf954718ea09a95e7f760e3b301a6d58c03a4a6da81565dda4f8d72138c6"
+      "lines": 70,
+      "sha256": "11419a7929b38d48adf5ff2460177a34a55946d8790d45ce1594e3ed72722047"
     },
     {
       "id": "tilegym-adding-cutile-kernel",
       "aliases": [],
       "path": "00_skills/(gpu-data)/tilegym-adding-cutile-kernel/SKILL.md",
       "category": "gpu-data",
-      "description": "Add a cuTile kernel to TileGym. Use for cutile kernel or tilegym ops. Do NOT use for cuDF.",
+      "description": "Register, implement, export and test one new cuTile operator in TileGym. Use when asked to add a cuTile kernel or a TileGym op. Do NOT use for cuDF or other GPU dataframe work.",
       "owner_agent": "codenavi-agent",
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "260ab90b338612aaac2c747f114bdc67189b7400b94d655883021dcc2a462a89"
+      "lines": 47,
+      "sha256": "b97c5a04b79220ccaf3ff040858282fe39cb1134d2e0929fa382c4354013b34d"
     },
     {
       "id": "tlc-discover",
@@ -4831,8 +4859,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 40,
-      "sha256": "2d90d078868d09b592e25e1e0c38ee7a5fcd42773ed7183ff5aa2573c0265921"
+      "lines": 42,
+      "sha256": "170ebc0b4cafbaf01f510e32a9abd74de83746260d620337eeb90795a8b8b831"
     },
     {
       "id": "tlc-generative-engine-optimization",
@@ -4844,8 +4872,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 45,
-      "sha256": "b9d709ed584dc255bffbda4d6df3edf138da2b3d08e63f51fa061ec877207919"
+      "lines": 47,
+      "sha256": "f716ca1549cdb02bfd9a7b5015d54c4b04d8ff4e369036b717db241a06ca5cb8"
     },
     {
       "id": "tlc-implement",
@@ -4857,8 +4885,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 42,
-      "sha256": "043226ec6ac11df22d873d221634fe8d4e613466a99962c29bf1914a0aadfb11"
+      "lines": 44,
+      "sha256": "df52a4e37deb367d8618695fe29bd209104d2e4777dccf936bb928f7101cc1b5"
     },
     {
       "id": "tlc-plan",
@@ -4870,8 +4898,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 39,
-      "sha256": "b85481baa6dd413088f957d6181800f04be0d9aeeba81ecffd77974707af14c7"
+      "lines": 41,
+      "sha256": "99873911ddcf30e76d9d6c5fa7528a89e2ca1055cf5b570c88cd7cfa9b2c016e"
     },
     {
       "id": "tlc-prd",
@@ -4883,8 +4911,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc-auto-validated",
-      "lines": 33,
-      "sha256": "f313807e5bb8e72be39da31102e71e1754ac5cf33e321ff957c921946dcab22d"
+      "lines": 35,
+      "sha256": "ca02ee92cb54b5dd2c74fbda7bfe6273de77d28d90d2ac3042f99d82d06cf19b"
     },
     {
       "id": "tlc-spec-driven",
@@ -4896,8 +4924,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 50,
-      "sha256": "4b8a5afa5f4f50668d0524fc7d5254467231da77ffb5646b5f377e0a3785a96e"
+      "lines": 52,
+      "sha256": "8f80936abf7a29946b8f5a6f117e80ff5f2106197172f118c18e0657175d3c07"
     },
     {
       "id": "tlc-spec-lean",
@@ -4909,8 +4937,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 45,
-      "sha256": "d7f83a49269cbf4e324225d9747bd074e6c9b1f0723e0932acbf59ca7e313445"
+      "lines": 47,
+      "sha256": "7e5bf9387ef49e3ae2c52bd847a5ff87d1664b1cf7e98d9db7652486714ffd36"
     },
     {
       "id": "tlc-tickets",
@@ -4922,8 +4950,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc-auto-validated",
-      "lines": 29,
-      "sha256": "b0096dda8ab1d7cb5e771bf5275c53872284453afc6896b6cd8248e9ef696984"
+      "lines": 31,
+      "sha256": "34aff1b494e32d054a7fbe711736a3c5240fca8f162288931896a472123336c1"
     },
     {
       "id": "tlc-trace",
@@ -4935,8 +4963,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc-auto-validated",
-      "lines": 29,
-      "sha256": "4ec81d6ea5dc8fbaf82fab4d9f33308100ccda55ffb249456ef2f499de6deeaa"
+      "lines": 31,
+      "sha256": "da8566faba1fc22c7864b39e8534d34cc7c4e734259ad7118abbcb43ad134781"
     },
     {
       "id": "token-budget-governor",
@@ -4948,8 +4976,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 76,
-      "sha256": "68a010437d28ba14738b7b35ed5ed745133ce5fc51a2efd1518683fb1bcb65e0"
+      "lines": 78,
+      "sha256": "19405facfa2d1cd0625051a311be6aa6aecf78680b58118700a55966438f5914"
     },
     {
       "id": "tool-router-audit",
@@ -4961,8 +4989,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 47,
-      "sha256": "a5312f3ff329d13f262c6cc08fe7da8f1c9f3f7abcf77e81ca6326942be31470"
+      "lines": 49,
+      "sha256": "d5730447d0b43b54b0a3eb9818d0ade670eb310220620bc757b97ab429ff9de4"
     },
     {
       "id": "typesafe-ai",
@@ -4974,8 +5002,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 37,
-      "sha256": "71f6a76aff91a22ebfaf1bbb9b13a7676b40f544257cf80b672dabef8d61269d"
+      "lines": 39,
+      "sha256": "42d09f87ee11fe5a1cb6813a4881ef70bff8bdbbabcd4e36b28b5eda1c529d37"
     },
     {
       "id": "unique-environment-auditor",
@@ -4987,8 +5015,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 72,
-      "sha256": "534cf3b362dcb7ab5b6f1e805bcad8d3deae6caf75b9b5f8edc098ceddfc647b"
+      "lines": 74,
+      "sha256": "734a94bfc9810c0960e19a06775b496a77bfdf45c217749134a731440d4ffe12"
     },
     {
       "id": "universal-project-factory",
@@ -5000,8 +5028,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 41,
-      "sha256": "df61ed4ed796f1957f44140ed0f0838019b7f3dff8d312e107454d981adfa64c"
+      "lines": 43,
+      "sha256": "a7116a0ee1094768374896d3f8334e727b51c7d32d472698412b3aa26ede4abe"
     },
     {
       "id": "v1-readiness-auditor",
@@ -5013,8 +5041,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 68,
-      "sha256": "52cc4a95fda21ccb5e50aba9bbad9a97d1c1bd802f482e06273e1e1796e52ed8"
+      "lines": 70,
+      "sha256": "073e39f55924b9aab9efaa567e2ba5c39341e048adf6ac60bf4203e27900451e"
     },
     {
       "id": "vercel-deploy",
@@ -5026,8 +5054,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 87,
-      "sha256": "a7dadfcfeae1d5fac612ee63b185fa38d9ef7661f11acea106a5926a8e306e1c"
+      "lines": 89,
+      "sha256": "2c1e766fa4f01392bdcf68121d86af4caa5d910649d66f5bbed738685fc12165"
     },
     {
       "id": "video-outreach",
@@ -5039,8 +5067,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 57,
-      "sha256": "8580bb9d93bd0d2e08a6866c579b423da284ec0eb279caf2e7147d8dff12372c"
+      "lines": 59,
+      "sha256": "077086c19d6158c7ddd883928b5229885b8245f4bbfb3f332a32abcf2ec2e58c"
     },
     {
       "id": "voiceai",
@@ -5052,8 +5080,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 50,
-      "sha256": "a056035a8a5f3ef9e3269cc49a3ced2927e368a42e3aeef663e6d932281ad5ef"
+      "lines": 52,
+      "sha256": "5b380df6d5c79a8f32763cafab7c74df6343fec58afbc253ce69660c3bb53621"
     },
     {
       "id": "vox-aurum",
@@ -5065,8 +5093,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "photographic",
-      "lines": 37,
-      "sha256": "66b79677c93f6f629b56b56696c071442d0f8d627d56c6c074b7f6f73c92caf0"
+      "lines": 39,
+      "sha256": "4cf8c7ed205b8f79489504679c4d63f595201a216c8aebd8da38beda05bcd217"
     },
     {
       "id": "vss-ask-video",
@@ -5078,8 +5106,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "403f1931bba2b2a04369d7910ba68669e98f7821bda944e98de0f602ab87d3ac"
+      "lines": 47,
+      "sha256": "458e1b1caf85557051435e7d273bede75add7030345447c0ef89f83813114015"
     },
     {
       "id": "vss-query-analytics",
@@ -5091,8 +5119,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "5d6094d23d515290890d74231d845afec9e1173fbf639b1750d08d9d9fd51e24"
+      "lines": 47,
+      "sha256": "ea6644c3524fc394d62dd4adbc708fd0730bc0ed7682b786f6d4e31c19634241"
     },
     {
       "id": "vss-search-archive",
@@ -5104,8 +5132,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "0a22eb6873d55342b2fd31f402eb5fccf7e5ce5d5a7ad4704f36552e2fe16529"
+      "lines": 47,
+      "sha256": "60675a5ba8bcf885e78de92ddd943daa69bb557eedcfa9bdbad1b10f3092723d"
     },
     {
       "id": "vss-summarize-video",
@@ -5117,8 +5145,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "nvidia-skills",
-      "lines": 45,
-      "sha256": "0ff07401f021e0f0a5260eb2dfa2e4761c473fd51786611654079e53350cee8f"
+      "lines": 47,
+      "sha256": "bda87051e1028039401dee74db7bd4eabf9794d6fe4dec025f74ea4ed9b37b3e"
     },
     {
       "id": "vuln-obsol-recon",
@@ -5130,8 +5158,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "photographic",
-      "lines": 45,
-      "sha256": "6e05ab1ef958f5917357a30a03b47f600b2c341895d6299e8b4410d73fc53f79"
+      "lines": 47,
+      "sha256": "7d11ede72325f6d77db6f2cbf3adf529bec59b961e067961a40679a738215721"
     },
     {
       "id": "web-accessibility",
@@ -5145,8 +5173,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 46,
-      "sha256": "ac66b04131599f19f4c1c46873c8c16741c6f7b921306c940289d9402d0707e1"
+      "lines": 48,
+      "sha256": "4186323d4a9059b20826df4f0f1520aeecd6c693c6a6cc801fc0ff0b4eb595e4"
     },
     {
       "id": "web-best-practices",
@@ -5160,8 +5188,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 57,
-      "sha256": "8774f4904b2b406efc7f285acd010d9a2b88ee0416f6592f95e3118443c64a25"
+      "lines": 59,
+      "sha256": "fd20c3b7b8d9b30eedfcefea03c675a150efaf6304eab440b0f7a5f14eea7401"
     },
     {
       "id": "web-design-guidelines",
@@ -5173,8 +5201,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 79,
-      "sha256": "79fcee86d18b118a46b25729829dd736f03f130e3bd11a8f6d41bec1a6c0a2ed"
+      "lines": 81,
+      "sha256": "1244b7bf44692ef10bc73d6b9706e4a20606a011a0e807454dc912a22c63bab0"
     },
     {
       "id": "web-quality-audit",
@@ -5186,8 +5214,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "tlc",
-      "lines": 68,
-      "sha256": "472532c03691a423d49ffa14666a0a06691c5422e969bbfcdb250cff0906c8bb"
+      "lines": 70,
+      "sha256": "bc37c0f189a602198f439c6e179346f110564ca6a86737b9eae326f5fcf17b1b"
     },
     {
       "id": "whatsapp-simulator",
@@ -5199,8 +5227,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 25,
-      "sha256": "fcac3568f1783b109c4bfde84cfa1526cbf549dfbb589fe62d1beb102ac77296"
+      "lines": 27,
+      "sha256": "d7812ee050bbfee9d989fc5fbaf951bdebb9130a53e5c4e0069b527bf7402772"
     },
     {
       "id": "wordpress-expert",
@@ -5212,8 +5240,8 @@
       "risk_level": "high",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 51,
-      "sha256": "acc0735c0d3eafb32bc082522c89c4364eee122ec7746593698adc49c4a68e08"
+      "lines": 53,
+      "sha256": "98eb56f6404b6ea9d67e75e6612486936c0e8d50ecf23c7f8d8d8afd484c7f69"
     },
     {
       "id": "workbench-profile-resolver",
@@ -5225,8 +5253,8 @@
       "risk_level": "medium",
       "runtime_binding": "instruction_only",
       "source": "workspace",
-      "lines": 72,
-      "sha256": "fa263b94700a314a631191537e83fa650493f52f2223cafd98b01dfb131ba08d"
+      "lines": 74,
+      "sha256": "8351306754230fbb15fac94ba30b977110b12b45f723475fb832c456780d9ace"
     }
   ],
   "hash_normalization": "utf8-lf; binaries byte-exact"

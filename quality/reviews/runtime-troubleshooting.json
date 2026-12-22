@@ -1,0 +1,25 @@
+{
+  "skill": "runtime-troubleshooting",
+  "package_hash": "d17f32d57918f8beb4126bea508fd07d00fb15bed7919cf72c5dd50cfa55d338",
+  "positive_triggers": [
+    "Diagnose apps from read-only logs",
+    "Use for runtime failures",
+    "Diagnose"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/runtime-troubleshooting"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

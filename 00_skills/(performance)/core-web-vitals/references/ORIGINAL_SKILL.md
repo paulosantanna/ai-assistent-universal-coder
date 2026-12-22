@@ -11,6 +11,16 @@ metadata:
 
 Targeted optimization for the three Core Web Vitals metrics that affect Google Search ranking and user experience.
 
+## Contents
+
+- The three metrics
+- LCP: Largest Contentful Paint
+- INP: Interaction to Next Paint
+- CLS: Cumulative Layout Shift
+- Measurement tools
+- Framework quick fixes
+- References
+
 ## The three metrics
 
 | Metric  | Measures         | Good    | Needs work    | Poor    |

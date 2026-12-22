@@ -1,6 +1,6 @@
 {
   "skill": "tests-expert",
-  "package_hash": "ec10a1b8b80fcf636973e72c837bd7c00475d4e9d17d1b0bd4dbc9a78c02e815",
+  "package_hash": "c5d87ca8745d3bb9255bc2bb6186993e3ced687824fa0a42d371706e28451ece",
   "positive_triggers": [
     "functional and e2e",
     "new features",
@@ -12,13 +12,14 @@
     "edited expectation"
   ],
   "source": {
-    "repository": "local",
-    "retrieved": "2026-11-25"
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/tests-expert"
   },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
 }

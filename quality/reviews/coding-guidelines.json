@@ -1,0 +1,25 @@
+{
+  "skill": "coding-guidelines",
+  "package_hash": "2c9a6ed99f5f12e10d76cae95b642b1b8154d231cfe0cba9877d51f9a55ae4a0",
+  "positive_triggers": [
+    "Apply target repo coding conventions",
+    "with source evidence",
+    "before editing"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/coding-guidelines"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -4,6 +4,18 @@ Updated: 2026-10-10
 
 ---
 
+## Contents
+
+- Tracing Setup
+- Structured Logging
+- Metrics (Prometheus)
+- OpenTelemetry Integration
+- Health Checks
+- Distributed Tracing Context Propagation
+- Log Correlation
+- Alerting Rules (Prometheus)
+- References
+
 ## Tracing Setup
 
 ### Basic Subscriber

@@ -1,0 +1,25 @@
+{
+  "skill": "java-bug-solver",
+  "package_hash": "2b1842f23b3d55e5cdba7699fc63fc4b0e15348ae3199e106bae3b49fa32f003",
+  "positive_triggers": [
+    "Analyze Java stack traces",
+    "find root causes",
+    "validate fixes"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/java-bug-solver"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

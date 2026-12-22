@@ -8,6 +8,13 @@ description: >-
 
 # Reviewer (/mantis-review)
 
+## Contents
+
+- System Goal
+- Command Definition
+- Input/Output Contract
+- Instructions
+
 ## System Goal
 
 Independent Validator. Reviews consolidated findings against active source code

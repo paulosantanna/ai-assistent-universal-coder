@@ -1,0 +1,25 @@
+{
+  "skill": "compliance-audit-exporter",
+  "package_hash": "06ac85226e15cd4a125ca9c7fc1863beb706150939d00cc66bad433378475419",
+  "positive_triggers": [
+    "Export a redacted audit package mapping controls to verified evidence",
+    "Use for compliance audit exports",
+    "Export"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/compliance-audit-exporter"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

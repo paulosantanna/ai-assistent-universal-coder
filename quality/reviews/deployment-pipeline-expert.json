@@ -1,0 +1,25 @@
+{
+  "skill": "deployment-pipeline-expert",
+  "package_hash": "d2e3bb6bbc0a72664288bdf42ea7fe372100d07f85a9a19e51dd8f871deedbcb",
+  "positive_triggers": [
+    "diagnose",
+    "improve CI/CD",
+    "deployment pipelines safely"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(cloud)/deployment-pipeline-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

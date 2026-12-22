@@ -1,0 +1,25 @@
+{
+  "skill": "kinghost-security-expert",
+  "package_hash": "645c2663e64063e05fa877c01e034616246f87ff521cdc4462c92e51da3e8357",
+  "positive_triggers": [
+    "KingHost security",
+    "malware scans",
+    "quarantine"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/kinghost-security-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

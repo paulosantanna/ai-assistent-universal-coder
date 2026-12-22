@@ -1,0 +1,25 @@
+{
+  "skill": "ai-cold-outreach",
+  "package_hash": "ba339e2c594d5aa444270c0123a9c253244b0a29ac7c9575997d1350aaaf25b8",
+  "positive_triggers": [
+    "AI cold outreach",
+    "deliverability",
+    "personalization"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/ai-cold-outreach"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

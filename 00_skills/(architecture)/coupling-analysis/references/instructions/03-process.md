@@ -1,5 +1,9 @@
 <!-- Package: 00_skills/(architecture)/coupling-analysis; relative command/resource examples resolve from that package or workspace root. -->
 
+## Contents
+
+- Process
+
 ## Process
 
 ### PHASE 1 — Context Gathering

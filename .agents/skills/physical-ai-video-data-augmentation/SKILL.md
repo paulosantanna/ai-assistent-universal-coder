@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # physical-ai-video-data-augmentation
 
 Read and follow `00_skills/(synthetic-data)/physical-ai-video-data-augmentation/SKILL.md` and its relevant local modules.

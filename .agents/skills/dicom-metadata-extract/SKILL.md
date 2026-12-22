@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # dicom-metadata-extract
 
 Read and follow `00_skills/(clinical-ai)/dicom-metadata-extract/SKILL.md` and its relevant local modules.

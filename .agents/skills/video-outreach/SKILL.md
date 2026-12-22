@@ -11,6 +11,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # video-outreach
 
 Read and follow `00_skills/(gtm)/video-outreach/SKILL.md` and its relevant local modules.

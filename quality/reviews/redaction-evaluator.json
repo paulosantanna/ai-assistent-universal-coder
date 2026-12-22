@@ -1,0 +1,25 @@
+{
+  "skill": "redaction-evaluator",
+  "package_hash": "4545efedeb77743f221d0146bff3af519044e173f10c8d37a60e86e9c8d228ce",
+  "positive_triggers": [
+    "Evaluate redaction in authorized outputs for leakage",
+    "over-redaction",
+    "Use for redaction reviews"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/redaction-evaluator"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

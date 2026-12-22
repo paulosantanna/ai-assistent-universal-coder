@@ -1,0 +1,25 @@
+{
+  "skill": "ai-project-bootstrapper",
+  "package_hash": "b30405be2ffc765c0fade59cba9d4d7ce8b1d2d7899703e0f901addfa718802e",
+  "positive_triggers": [
+    "Bootstrap a real AI project from zero",
+    "rebuild one step by step",
+    "Use to bootstrap an AI project"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(creation)/ai-project-bootstrapper"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

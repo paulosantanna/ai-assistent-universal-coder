@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-critic",
+  "package_hash": "50d753474080868f1ea020ae8c85a6debf4c6e44b4411f357b5204b1d1ccc79a",
+  "positive_triggers": [
+    "Assess production viability of validated findings",
+    "filtering debug-only paths",
+    "Use for release-build triggerability"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-critic"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

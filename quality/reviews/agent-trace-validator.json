@@ -1,0 +1,25 @@
+{
+  "skill": "agent-trace-validator",
+  "package_hash": "ba0629eb0ca5d56d4e61479989f9a07537178146f14fcb040d4ac51a1b0a5006",
+  "positive_triggers": [
+    "Validate agent trace completeness",
+    "integrity",
+    "Use for trace validation"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/agent-trace-validator"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

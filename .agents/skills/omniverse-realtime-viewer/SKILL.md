@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # omniverse-realtime-viewer
 
 Read and follow `00_skills/(physical-ai)/omniverse-realtime-viewer/SKILL.md` and its relevant local modules.

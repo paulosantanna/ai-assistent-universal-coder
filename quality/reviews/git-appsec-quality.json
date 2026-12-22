@@ -1,6 +1,6 @@
 {
   "skill": "git-appsec-quality",
-  "package_hash": "a1e9a7176e8044defe9c8d06fa4c9634704ed723d84fa5c9376f860c63c5357d",
+  "package_hash": "a6fa76a79453000a5ad3e776e62efc94c48d45c8ed5362233b0287d994254e55",
   "positive_triggers": [
     "Review Git and application",
     "Use for repo security quality",
@@ -13,13 +13,13 @@
   ],
   "source": {
     "repository": "workspace",
-    "date": "2026-12-10",
+    "date": "2026-12-22",
     "path": "00_skills/(security)/git-appsec-quality"
   },
   "verification": {
     "kind": "structural-and-syntax",
-    "runtime_evaluated": true,
-    "routing": "Static wording assessment; no measured trigger accuracy. Helper behavior tests were executed for the scoring scripts."
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
 }

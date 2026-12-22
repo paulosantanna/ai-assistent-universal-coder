@@ -11,6 +11,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # ai-pricing
 
 Read and follow `00_skills/(gtm)/ai-pricing/SKILL.md` and its relevant local modules.

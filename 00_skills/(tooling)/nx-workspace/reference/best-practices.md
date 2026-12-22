@@ -1,5 +1,13 @@
 # Nx Best Practices
 
+## Contents
+
+- Do's ✅
+- Don'ts ❌
+- Troubleshooting
+- Performance Optimization
+- Migration Guide
+
 ## Do's ✅
 
 ### Use Tags Consistently

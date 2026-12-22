@@ -1,0 +1,25 @@
+{
+  "skill": "the-fool",
+  "package_hash": "a50bf462c689e26fcff6fcb288fe0c13d6d205ea3e1686dc83079ee65cfee397",
+  "positive_triggers": [
+    "Stress-test a pending decision",
+    "fragile assumptions",
+    "blind spots"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(decision-making)/the-fool"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

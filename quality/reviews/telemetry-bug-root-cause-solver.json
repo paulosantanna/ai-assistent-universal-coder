@@ -1,0 +1,25 @@
+{
+  "skill": "telemetry-bug-root-cause-solver",
+  "package_hash": "39a0d67444e98232d666fa119a36487d44e4ff0d14a0ad724286c72bf392402b",
+  "positive_triggers": [
+    "Resolve bugs from logs",
+    "traces via runtime evidence",
+    "Use for telemetry RCA"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(monitoring)/telemetry-bug-root-cause-solver"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

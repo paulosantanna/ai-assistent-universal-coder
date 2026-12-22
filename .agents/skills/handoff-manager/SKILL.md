@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # handoff-manager
 
 Read and follow `00_skills/(learning)/handoff-manager/SKILL.md` and its relevant local modules.

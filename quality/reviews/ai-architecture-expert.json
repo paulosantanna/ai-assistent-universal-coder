@@ -1,0 +1,25 @@
+{
+  "skill": "ai-architecture-expert",
+  "package_hash": "ebc2ab22d5f9e83d42547c919117979061b7d8bfb8d4d6030ab65579a42e0164",
+  "positive_triggers": [
+    "reconstruct production AI architecture with evidence",
+    "trade-offs",
+    "Use for AI architecture"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/ai-architecture-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

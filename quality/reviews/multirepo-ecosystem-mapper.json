@@ -1,0 +1,25 @@
+{
+  "skill": "multirepo-ecosystem-mapper",
+  "package_hash": "9706e57feacbe429c3f323add52814839c72bfb37c2f23cb1228b44defdaaab7",
+  "positive_triggers": [
+    "Map multi-repo ecosystems",
+    "Use for multi-repo mapping",
+    "multi-repo"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(mapping)/multirepo-ecosystem-mapper"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

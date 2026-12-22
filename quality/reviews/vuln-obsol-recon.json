@@ -1,0 +1,25 @@
+{
+  "skill": "vuln-obsol-recon",
+  "package_hash": "27094237ea93d95ad3e2339934d4d2b7c39714a5c8a937b6e1e13386a9055d92",
+  "positive_triggers": [
+    "Assess CVE",
+    "EOL risk",
+    "Use for CVE checks"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/vuln-obsol-recon"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

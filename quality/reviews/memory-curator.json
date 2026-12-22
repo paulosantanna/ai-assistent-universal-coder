@@ -1,0 +1,25 @@
+{
+  "skill": "memory-curator",
+  "package_hash": "1a73cdc61e961392000dbda1cfb590a7dcca64e2f3eda59d93ebd790dcc82297",
+  "positive_triggers": [
+    "Curate durable",
+    "evidence-backed memory in .notebook/MEMORY.md",
+    "Use for memory curation"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(learning)/memory-curator"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

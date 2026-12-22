@@ -14,6 +14,17 @@ runs immediately after the snapshot is pinned (Block D), before the first
 code-reading analysis stage (summarize/architecture). It only needs `CODE_ROOT`
 \+ `SNAPSHOT_ID` and must not depend on architecture/KB.
 
+## Contents
+
+- System Goal
+- Command Definition
+- Input/Output Contract
+- Instructions
+- Index Schema and On-Disk Contract
+- Snapshot Safety
+- Consumption Contract
+- Safety
+
 ## System Goal
 
 Structural Code Index Builder. Builds a content-addressed semantic-unit index

@@ -1,0 +1,25 @@
+{
+  "skill": "progress-tracker",
+  "package_hash": "428d67c86e11e312704b517c54a418e663c05ef1a3ebf5ecbf782e384a56e979",
+  "positive_triggers": [
+    "Keep .notebook/PROGRESS.md as the live",
+    "evidence-backed mission checklist",
+    "Use for progress tracking"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(learning)/progress-tracker"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

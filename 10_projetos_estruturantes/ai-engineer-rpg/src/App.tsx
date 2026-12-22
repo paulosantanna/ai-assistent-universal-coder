@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useCallback, useEffect, useState } from 'react'
 import { store, useGameState } from './store/gameStore'
 import { pack } from './content/pack'

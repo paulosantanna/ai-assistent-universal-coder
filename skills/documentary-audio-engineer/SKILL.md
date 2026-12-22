@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # documentary-audio-engineer
 
 Read and follow `00_skills/(tooling)/documentary-audio-engineer/SKILL.md` and its relevant local modules.

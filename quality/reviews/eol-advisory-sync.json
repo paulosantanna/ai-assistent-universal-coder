@@ -1,0 +1,25 @@
+{
+  "skill": "eol-advisory-sync",
+  "package_hash": "a6baa4fc719c522ce34635478b925ad824c52a773398377df1e75bc0439fdabc",
+  "positive_triggers": [
+    "Refresh end-of-life metadata from endoflife.date",
+    "maintainers",
+    "Use for EOL base sync"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/eol-advisory-sync"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

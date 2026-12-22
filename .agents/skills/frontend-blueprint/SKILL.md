@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # frontend-blueprint
 
 Read and follow `00_skills/(architecture)/frontend-blueprint/SKILL.md` and its relevant local modules.

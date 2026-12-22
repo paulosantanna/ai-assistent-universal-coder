@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # documentary-adversarial-judge
 
 Read and follow `00_skills/(tooling)/documentary-adversarial-judge/SKILL.md` and its relevant local modules.

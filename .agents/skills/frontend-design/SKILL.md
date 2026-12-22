@@ -9,6 +9,8 @@ metadata:
 source: https://github.com/pbakaus/impeccable
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # frontend-design
 
 Read and follow `00_skills/(design)/frontend-design/SKILL.md` and its relevant local modules.

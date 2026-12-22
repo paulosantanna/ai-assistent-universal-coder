@@ -1,0 +1,25 @@
+{
+  "skill": "kinghost-database-expert",
+  "package_hash": "f4a974da921fb30f846b61fefb7209e77b25d0b10ddc231e4d48c6000a6a454d",
+  "positive_triggers": [
+    "Governed KingHost MySQL work",
+    "query analysis",
+    "migration"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/kinghost-database-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

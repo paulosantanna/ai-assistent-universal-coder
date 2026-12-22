@@ -11,6 +11,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # positioning-icp
 
 Read and follow `00_skills/(gtm)/positioning-icp/SKILL.md` and its relevant local modules.

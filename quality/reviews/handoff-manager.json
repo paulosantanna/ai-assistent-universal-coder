@@ -1,0 +1,25 @@
+{
+  "skill": "handoff-manager",
+  "package_hash": "28d8e2959ca98849fc886cab919dbf22554cda596669868552444ea652896906",
+  "positive_triggers": [
+    "Maintain a concise .notebook/HANDOFF.md of the last verified state",
+    "Use for handoff updates",
+    "Maintain"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(learning)/handoff-manager"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

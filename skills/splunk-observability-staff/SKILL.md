@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [splunk-observability-staff](../../00_skills/(monitoring)/splunk-observability-staff/SKILL.md).

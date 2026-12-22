@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # angular-8-to-20-migration
 
 Read and follow `00_skills/(architecture)/angular-8-to-20-migration/SKILL.md` and its relevant local modules.

@@ -1,12 +1,14 @@
 ---
 name: digital-health-clinical-asr-finetune
-description: "Fine-tune Parakeet when KER stays high. Use for clinical asr finetune. Do NOT use for setup."
+description: "Run stock NeMo SFT on Parakeet TDT v2 only after a KER gate and explicit GPU cost confirmation. Use when asked for clinical ASR fine-tuning once KER stays high. Do NOT use for environment setup or for the manifest build."
 license: "Apache-2.0"
 metadata:
   author: NVIDIA Corporation
   version: "1.0.0"
   owner_agent: codenavi-agent
 ---
+
+RLAIF workspace memory loop: read the digest first.
 
 # Clinical ASR Fine-tune
 

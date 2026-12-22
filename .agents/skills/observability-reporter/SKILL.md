@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # observability-reporter
 
 Read and follow `00_skills/(monitoring)/observability-reporter/SKILL.md` and its relevant local modules.

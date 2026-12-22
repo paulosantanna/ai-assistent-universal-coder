@@ -1,0 +1,25 @@
+{
+  "skill": "spec-driven-eval",
+  "package_hash": "f3a5b1286472b893b7c0e88ffa107188c9e1fb881a7d98ff43428d3193fc27ee",
+  "positive_triggers": [
+    "Grade how fully an implementation fulfills a PRD",
+    "with one comparable score",
+    "Use when explicitly named"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/spec-driven-eval"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

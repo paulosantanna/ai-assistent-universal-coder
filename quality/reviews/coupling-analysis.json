@@ -1,0 +1,25 @@
+{
+  "skill": "coupling-analysis",
+  "package_hash": "d7f604ea9bcd8156be23f99425ff004257d8ef2c35ae38ebf743e7e8508907d8",
+  "positive_triggers": [
+    "Analyze module coupling (strength",
+    "distance",
+    "volatility)"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/coupling-analysis"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

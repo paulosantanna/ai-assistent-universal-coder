@@ -9,6 +9,16 @@ It is intentionally written as a set of **normative requirements** (“MUST/SHOU
 
 ---
 
+## Contents
+
+- 0) Safety, boundaries, and anti-abuse constraints (MUST FOLLOW)
+- 1) Operating modes
+- 2) Definitions and review guidance
+- 3) Secure baseline: minimum production configuration (MUST in production)
+- 4) Rules (generation + audit)
+- 5) Practical scanning heuristics (how to “hunt”)
+- 6) Sources (accessed 2026-01-26)
+
 ## 0) Safety, boundaries, and anti-abuse constraints (MUST FOLLOW)
 
 - MUST NOT request, output, log, or commit secrets (API keys, OAuth client secrets, private keys, session cookies, JWTs, signing keys).

@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-dedupe",
+  "package_hash": "18a2e23a63cd2c1ccec4a170177c01b82a68a3aa4575a79043bc4ef4df9b9010",
+  "positive_triggers": [
+    "Consolidate raw security findings to remove redundant reports",
+    "Use before review of raw findings",
+    "Consolidate"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-dedupe"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

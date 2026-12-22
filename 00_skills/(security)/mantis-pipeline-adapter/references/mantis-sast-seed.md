@@ -8,6 +8,19 @@ between Stage 6 (Research) and Stage 7 (Dedupe) to ingest external SAST tool
 findings as candidates that must earn their verdict through unchanged downstream
 gates.
 
+## Contents
+
+- System Goal
+- Command Definition
+- Input/Output Contract
+- Instructions
+- IR Format Specification (`sast_findings.jsonl`)
+- Allow-List Configuration (`workspace/sast_allowlist.json`)
+- Conversion Examples (Harness Responsibility)
+- Provenance Verification Detail
+- Pipeline Integration
+- Safety Properties
+
 ## System Goal
 
 SAST Finding Ingester. Reads the platform-agnostic `sast_findings.jsonl`

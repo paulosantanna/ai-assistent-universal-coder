@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # omniverse-cad-to-simready
 
 Read and follow `00_skills/(physical-ai)/omniverse-cad-to-simready/SKILL.md` and its relevant local modules.

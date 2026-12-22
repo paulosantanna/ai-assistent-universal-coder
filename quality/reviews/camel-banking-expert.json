@@ -1,0 +1,25 @@
+{
+  "skill": "camel-banking-expert",
+  "package_hash": "2d7c7cb2ae014f639d1ad0c52878c1adc2e51d3a3c271839ed27e6e8dcccdaba",
+  "positive_triggers": [
+    "implement Apache Camel flows with banking-grade reliability",
+    "idempotency",
+    "Use for Camel banking flows"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/camel-banking-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

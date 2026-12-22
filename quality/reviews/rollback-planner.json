@@ -1,0 +1,25 @@
+{
+  "skill": "rollback-planner",
+  "package_hash": "f20d59e56f363b4b8755bc5925bb4f4922c9c719feda5a84595eea4fdb3a0488",
+  "positive_triggers": [
+    "Generate rollback plans that define how to undo every operation safely",
+    "Use for rollback planning",
+    "Generate"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(cloud)/rollback-planner"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

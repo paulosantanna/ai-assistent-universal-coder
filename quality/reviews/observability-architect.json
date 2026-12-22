@@ -1,0 +1,25 @@
+{
+  "skill": "observability-architect",
+  "package_hash": "5321df3cad6b3e63c63aaf62e3f36ee867182db266be31867e647caf6567d0c4",
+  "positive_triggers": [
+    "Design logs",
+    "dashboards",
+    "alerting"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(monitoring)/observability-architect"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

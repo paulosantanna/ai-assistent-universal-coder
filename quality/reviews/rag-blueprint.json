@@ -1,6 +1,6 @@
 {
   "skill": "rag-blueprint",
-  "package_hash": "7489755bd07568ec9f1b76db363cc822013b4938f4a609945f2b73604fbbe960",
+  "package_hash": "3936d7e85c41e673ba5f82cceaa9815e7844d7dc7c59dacb15c5318c5ebc0361",
   "positive_triggers": [
     "rag blueprint",
     "deploy",
@@ -11,13 +11,17 @@
     "VSS video search",
     "clinical ASR"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(rag-systems)/rag-blueprint"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # aws-security-posture-map
 
 Read and follow `00_skills/(security)/aws-security-posture-map/SKILL.md` and its relevant local modules.

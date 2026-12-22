@@ -1,0 +1,25 @@
+{
+  "skill": "react-expert",
+  "package_hash": "b1d185f25c2772f128aa5169f07ee3cd3dff7c5e6ec0b8d0412b68c98da4c987",
+  "positive_triggers": [
+    "Implement",
+    "refactor React apps on the repo's exact React version",
+    "conventions"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/react-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

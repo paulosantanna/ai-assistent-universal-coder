@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # fine-tuning-expert
 
 Read and follow `00_skills/(development)/fine-tuning-expert/SKILL.md` and its relevant local modules.

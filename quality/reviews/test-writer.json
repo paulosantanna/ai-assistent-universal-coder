@@ -1,0 +1,25 @@
+{
+  "skill": "test-writer",
+  "package_hash": "253d5bf49ad8e615eb260de4a43b3a7b8f1f639e0db5e7fe4f3b454a38bc8383",
+  "positive_triggers": [
+    "Generate proposed tests in a sandbox from evidence",
+    "never real test dirs",
+    "Use for test proposals"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/test-writer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

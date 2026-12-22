@@ -1,6 +1,6 @@
 {
   "skill": "accelerated-computing-cudf",
-  "package_hash": "d736f35ce1e5bf51fd98b6d04716cd59d4746f8713fe428be5189287138afcc1",
+  "package_hash": "70eb703ee7e958533988c458833bafb570e01253867454c109f98d3509a2f746",
   "positive_triggers": [
     "cuDF",
     "dask-cuDF",
@@ -11,13 +11,17 @@
     "cuTile kernels",
     "Megatron training"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gpu-data)/accelerated-computing-cudf"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

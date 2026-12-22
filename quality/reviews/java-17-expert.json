@@ -1,0 +1,25 @@
+{
+  "skill": "java-17-expert",
+  "package_hash": "3bae45d8756d7f4c70ad42099f5c5a4de49a88bdca119b2270d5671d53d9464d",
+  "positive_triggers": [
+    "Implement",
+    "migrate LTS Java 17 applications safely",
+    "Use for Java 17 work"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/java-17-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

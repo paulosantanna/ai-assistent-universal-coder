@@ -1,6 +1,6 @@
 {
   "skill": "rag-eval",
-  "package_hash": "e580047537aa25a27ec017cb396aa9ae89d128e41fe76362139513f740964cde",
+  "package_hash": "dcfd2aadf59c9487d21120df9087c8822ec5167a64da4e58bc7982ed111e5170",
   "positive_triggers": [
     "rag eval",
     "train.json",
@@ -11,13 +11,17 @@
     "latency benchmarking",
     "model training"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(rag-systems)/rag-eval"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

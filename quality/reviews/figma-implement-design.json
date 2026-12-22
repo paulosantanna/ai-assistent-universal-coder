@@ -1,0 +1,25 @@
+{
+  "skill": "figma-implement-design",
+  "package_hash": "91eb1f9701baaeea38d36c1ffb71e04b52cb8df71d243b020492e1cdc963adf0",
+  "positive_triggers": [
+    "Translate Figma nodes into production code with 1:1 fidelity via Figma MCP",
+    "Use for Figma URLs to implement",
+    "Translate"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(design)/figma-implement-design"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

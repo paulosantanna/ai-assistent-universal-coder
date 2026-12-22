@@ -1,6 +1,6 @@
 {
   "skill": "nemo-automodel-distributed-training",
-  "package_hash": "3b5ce7c69099dcd1b209ef56ac5747ca8c44c8527161d5d425ea7809dee5a883",
+  "package_hash": "85665d8ea63d3342e490e0810e501a6958e68d1c2e87791cd3fe981c2468c2ba",
   "positive_triggers": [
     "automodel",
     "FSDP",
@@ -11,13 +11,17 @@
     "TAO fine-tune",
     "RAG serving"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(distributed-training)/nemo-automodel-distributed-training"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

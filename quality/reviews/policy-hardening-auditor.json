@@ -1,0 +1,25 @@
+{
+  "skill": "policy-hardening-auditor",
+  "package_hash": "13ff56f953ea44437bd16e9e0e7005ce5b41fed99264ec40ad37c346f914901d",
+  "positive_triggers": [
+    "Audit policies for unsafe paths",
+    "fail-closed behavior",
+    "Use for policy hardening"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/policy-hardening-auditor"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

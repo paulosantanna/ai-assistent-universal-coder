@@ -1,23 +1,27 @@
 {
   "skill": "tao-finetune-huggingface-model",
-  "package_hash": "a9b34a74e9f0ff8cce42e998045350033751ec98a3e46aa737ae4ece84a37740",
+  "package_hash": "470a986dfff3214fe4bc6f467cbb0618fc4bbf83673455e6e3df7db52e1bcf0d",
   "positive_triggers": [
-    "tao finetune",
-    "Hugging Face",
-    "TAO"
+    "Fine-tune one Hugging Face model through the TAO workflow",
+    "naming host",
+    "Docker gaps instead of inventing them"
   ],
   "negative_scope": [
     "Megatron training",
     "clinical ASR",
     "RAG blueprint deploy"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(distributed-training)/tao-finetune-huggingface-model"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

@@ -1,0 +1,25 @@
+{
+  "skill": "java-migration",
+  "package_hash": "27073e81ffe9b3c58b611caa3485739aa088406eb6dc50dcc8accc7ddf9129b9",
+  "positive_triggers": [
+    "Analyze Java projects",
+    "perform version migrations",
+    "API replacements"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/java-migration"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

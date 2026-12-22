@@ -12,4 +12,6 @@ metadata:
 
 Read and follow `00_skills/(quality)/the-judge/SKILL.md` and its relevant local modules.
 
+This gate runs inside the RLAIF workspace memory loop. Read `.notebook/rlaif-digest.md` first.
+
 Governance: CodENavi Full Workspace v2. Skill of `codenavi-agent`; no additional agent identity.

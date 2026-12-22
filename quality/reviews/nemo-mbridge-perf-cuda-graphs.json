@@ -1,6 +1,6 @@
 {
   "skill": "nemo-mbridge-perf-cuda-graphs",
-  "package_hash": "8de0d92641f68aaee811b56c6f1662f81de924f841e8bbad157a977ddb218156",
+  "package_hash": "726b1760a73a00639d23932c7443c390c52d0a82e7cf4c93ad028ad6551c6b23",
   "positive_triggers": [
     "cuda graphs",
     "graph capture",
@@ -11,13 +11,17 @@
     "CPU offload",
     "lint"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(distributed-training)/nemo-mbridge-perf-cuda-graphs"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

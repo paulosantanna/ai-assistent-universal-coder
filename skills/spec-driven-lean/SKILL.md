@@ -1,12 +1,14 @@
 ---
 name: spec-driven-lean
-description: "Tech Lead Club spec-lean 2.0.0: freeze observable obligations in plan and proof-backed checks, then build and verify mutations and screens. Use for \"spec-driven-lean\", \"plan feature\", \"write the checks\", \"build this plan\", \"verify work\". Do NOT use for standalone design documents, architecture decomposition or work with an existing task list."
+description: "Tech Lead Club spec-lean 3.4.0: one reviewed plan, a slice-by-slice build, then one review and a fix pass. Use for \"spec-driven-lean\", \"plan feature\", \"build this plan\". Do NOT use for standalone design documents, architecture decomposition, or work that already has a task list."
 license: CC-BY-4.0
 metadata:
   author: "AEOS; adapted from Tech Leads Club - github.com/tech-leads-club"
   version: 2.0.0
   owner_agent: codenavi-agent
 ---
+
+RLAIF workspace memory loop: read the digest first.
 
 # spec-driven-lean
 

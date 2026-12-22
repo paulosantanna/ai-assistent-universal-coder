@@ -1,0 +1,25 @@
+{
+  "skill": "harness-eval",
+  "package_hash": "2c25f68ed0c8631d598c07bb55bf98f57735af2613e28d7e43281cd3a877e399",
+  "positive_triggers": [
+    "Audit an agent harness (AGENTS.md",
+    "skills) for broken paths",
+    "redundancy"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/harness-eval"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

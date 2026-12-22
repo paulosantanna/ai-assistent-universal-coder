@@ -8,6 +8,13 @@ description: >-
 
 # Patcher (/mantis-patch)
 
+## Contents
+
+- System Goal
+- Command Definition
+- Input/Output Contract
+- Instructions
+
 ## System Goal
 
 Security Patching Expert. Generates minimal, correct code fixes, applies them to

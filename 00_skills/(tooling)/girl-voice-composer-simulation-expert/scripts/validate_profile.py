@@ -44,11 +44,37 @@ def _validate_with_jsonschema(profile: dict, schema: dict) -> list[str]:
 
 
 def _fallback_required_check(profile: dict, schema: dict) -> list[str]:
-    """Minimal required-key check when jsonschema is not installed."""
+    """Stdlib subset of the schema so a missing jsonschema never fails open."""
     errors: list[str] = []
-    for key in schema.get("required", []):
-        if key not in profile:
-            errors.append(f"<root>: missing required property '{key}'")
+    types = {"object": dict, "array": list, "string": str, "boolean": bool,
+             "integer": int, "number": (int, float), "null": type(None)}
+
+    def walk(value: object, node: dict, where: str) -> None:
+        expected = node.get("type")
+        if expected:
+            names = expected if isinstance(expected, list) else [expected]
+            numeric_bool = isinstance(value, bool) and "boolean" not in names
+            if numeric_bool or not any(isinstance(value, types[n]) for n in names):
+                errors.append(f"{where}: expected type {expected}")
+                return
+        if "const" in node and value != node["const"]:
+            errors.append(f"{where}: must equal {node['const']!r}")
+        if "enum" in node and value not in node["enum"]:
+            errors.append(f"{where}: must be one of {node['enum']}")
+        if isinstance(value, (int, float)) and not isinstance(value, bool):
+            if "minimum" in node and value < node["minimum"]:
+                errors.append(f"{where}: below minimum {node['minimum']}")
+            if "maximum" in node and value > node["maximum"]:
+                errors.append(f"{where}: above maximum {node['maximum']}")
+        if isinstance(value, dict):
+            for key in node.get("required", []):
+                if key not in value:
+                    errors.append(f"{where}: missing required property '{key}'")
+            for key, child in node.get("properties", {}).items():
+                if key in value:
+                    walk(value[key], child, f"{where}/{key}")
+
+    walk(profile, schema, "<root>")
     return errors
 
 

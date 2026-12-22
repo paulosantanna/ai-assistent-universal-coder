@@ -1,0 +1,25 @@
+{
+  "skill": "servicenow-incident-assistant",
+  "package_hash": "5493a7aa5d25cd4b12ecaf0de1b4566d009488c92c28e1baffafebd8f84b549e",
+  "positive_triggers": [
+    "Turn incident evidence into ServiceNow triage",
+    "Use for ServiceNow incident work",
+    "incident"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(monitoring)/servicenow-incident-assistant"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

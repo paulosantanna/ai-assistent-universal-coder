@@ -1,0 +1,25 @@
+{
+  "skill": "token-budget-governor",
+  "package_hash": "091a2f19e7ef9be4b537c03ddd67da61cb0a67b817507dcbc75cfd5768e71bc8",
+  "positive_triggers": [
+    "Prevent token waste with scoped prompts",
+    "compact context",
+    "narrow lenses"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(learning)/token-budget-governor"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

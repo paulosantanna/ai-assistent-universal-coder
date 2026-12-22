@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Skill Factory
 
 Governance: CodENavi Full Workspace v2 (BRIEFING→DEBRIEF); skill of `codenavi-agent`; inherits `AGENTS.md`. Lenses are internal; no new agent identities; no bypass of secret or permission gates.
@@ -19,7 +21,7 @@ Governance: CodENavi Full Workspace v2 (BRIEFING→DEBRIEF); skill of `codenavi-
 3. Create or update `00_skills/(category)/kebab-case-name/`. Frontmatter order: name, description, license, metadata.author/version; preserve supported invocation/dependency fields.
 4. Keep every physical line of SKILL.md within the 100-line cap. Put procedures/examples/schemas in local references, deterministic helpers in scripts, deliverable templates in templates/assets. Link each module with its load condition.
 5. Preserve real operational invariants, actual user choices, runtime secret providers and permissions. Roles are internal lenses, never separate agents; no speculative files, fictional scripts or broad activation.
-6. Run skill-architect `scripts/validate_skill.py` on the package, then `python "00_skills/(creation)/skill-factory/scripts/validate-workspace.py"` for workspace coverage and links. Run changed helpers and the smallest relevant functional behavior checks.
+6. Run the skill-architect `validate_skill.py` script on the package, then `python "00_skills/(creation)/skill-factory/scripts/validate-workspace.py"` for workspace coverage and links. Run changed helpers and the smallest relevant functional behavior checks.
 7. Record source/license/version provenance, hashes and explicit tool limitations. Update the catalog/discovery entries and durable continuity facts only after verification.
 
 ## Inputs and outputs

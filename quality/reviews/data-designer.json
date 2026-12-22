@@ -1,6 +1,6 @@
 {
   "skill": "data-designer",
-  "package_hash": "0510288e888f43db13283d25741c1fb0d0c5f696a33fa5e135403adde327cba7",
+  "package_hash": "5baa9546352957e32742f6642093b8c3af67a474e7cc259d1436018f9ca40eee",
   "positive_triggers": [
     "Data Designer",
     "synthetic data",
@@ -11,13 +11,17 @@
     "DICOM extraction",
     "RAG deployment"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(synthetic-data)/data-designer"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

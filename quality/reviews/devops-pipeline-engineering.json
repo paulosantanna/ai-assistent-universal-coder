@@ -1,0 +1,25 @@
+{
+  "skill": "devops-pipeline-engineering",
+  "package_hash": "874539c49f3d58fa88ad58d823b1085dbef189cb7754ca30bf4d36395c7767f6",
+  "positive_triggers": [
+    "Governed DevOps",
+    "Actions lifecycle",
+    "CI recovery"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(cloud)/devops-pipeline-engineering"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

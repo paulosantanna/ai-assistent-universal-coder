@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # cursor-subagent-creator
 
 Read and follow `00_skills/(creation)/cursor-subagent-creator/SKILL.md` and its relevant local modules.

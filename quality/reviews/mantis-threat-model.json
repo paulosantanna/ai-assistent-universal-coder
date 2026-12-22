@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-threat-model",
+  "package_hash": "b4866ee7371613a155bbadb8ba82545072d677fa7f82a7f20873bd2398a0d311",
+  "positive_triggers": [
+    "Synthesize trust boundaries",
+    "attack surfaces",
+    "attackers into a living threat model"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-threat-model"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

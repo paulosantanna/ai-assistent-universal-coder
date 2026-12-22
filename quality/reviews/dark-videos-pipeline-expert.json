@@ -1,0 +1,25 @@
+{
+  "skill": "dark-videos-pipeline-expert",
+  "package_hash": "a9ed07671a271ef3cf87ea902f3c0c7e897820dda3223df3226e9b5e12517fed",
+  "positive_triggers": [
+    "Run the dark-videos pipeline",
+    "publish via dispatch",
+    "Use for shorts posting"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/dark-videos-pipeline-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

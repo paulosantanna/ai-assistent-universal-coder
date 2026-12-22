@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # not-your-babysitter
 
 Read and follow `00_skills/(development)/not-your-babysitter/SKILL.md` and its relevant local modules.

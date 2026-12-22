@@ -1,6 +1,6 @@
 {
   "skill": "dynamo-recipe-runner",
-  "package_hash": "1b37905b5b66759b795ca2c8fb5dfa81aa9e2de466045497090431b467d81e76",
+  "package_hash": "e05aeb8908066bf556ff3cef9b50abaed3368191c21d09b04f955f74dc2e34d8",
   "positive_triggers": [
     "dynamo recipe",
     "GPU serving",
@@ -11,13 +11,17 @@
     "RAG evaluation",
     "video analytics"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(inference-serving)/dynamo-recipe-runner"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

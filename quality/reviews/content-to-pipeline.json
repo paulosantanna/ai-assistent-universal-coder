@@ -1,0 +1,25 @@
+{
+  "skill": "content-to-pipeline",
+  "package_hash": "c6fbe4b20ae582ff6a919d0a37f69f4a5d879fab2c0b97532e718c9f4a9729fc",
+  "positive_triggers": [
+    "Turn content into pipeline",
+    "content-led GTM",
+    "distribution"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/content-to-pipeline"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

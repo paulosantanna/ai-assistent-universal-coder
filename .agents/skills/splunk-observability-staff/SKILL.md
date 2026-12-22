@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # splunk-observability-staff
 
 Read and follow `00_skills/(monitoring)/splunk-observability-staff/SKILL.md` and its relevant local modules.

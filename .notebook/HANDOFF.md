@@ -1,3 +1,59 @@
+## RLAIF workspace memory loop - 2026-12-22
+
+Updated: 2026-12-22. Entry point: `00_skills/(learning)/rlaif-cycle/SKILL.md`.
+
+- Toda skill e agent vivo dos dois workspaces lê o digest primeiro e fica no loop RLAIF.
+- Os quatro gates entram no packet. Gate ausente ou falho força audit, inclusive na rodada 3.
+- Verificado: RLAIF ECC 12/12; Universal 12/12; `validate-workspace.py` PASS. Tester cego independente: PASS 10/10 após FAIL e redo.
+- Live Haiku audit bloqueado: `ANTHROPIC_API_KEY` ausente. Sem commit.
+
+## Gates obrigatórios e blind-tester 10/10 - 2026-12-22
+
+Updated: 2026-12-22. Entry point: `00_skills/(quality)/blind-tester/SKILL.md`.
+
+- Toda tarefa de agent exige `spec-driven`, `the-judge`, `the-fool` e `blind-tester`. Gate ausente ou falho devolve `redo` e um novo agent.
+- Blind-tester: só 10/10. Sem teste inventado, trapaça, bypass ou PASS enganoso.
+- Verificado: helper ECC 6/6; Universal helper passou; `validate-workspace.py` PASS. Tester cego independente: PASS 10/10 após três FAIL e redo.
+- Sem commit.
+
+## Blind tester - 2026-12-22
+
+Updated: 2026-12-22. Entry point: `00_skills/(quality)/blind-tester/SKILL.md`.
+
+- Dois papéis: a janela atual implementa; `blind-tester` testa às cegas pelo pedido original da tela de contexto.
+- `the-fool` e `the-judge` entram em toda tarefa material via `.cursor/rules/blind-tester.md`.
+- Helper: `node "00_skills/(quality)/blind-tester/scripts/blind-tester.js"`. Probe só em loopback. Packet recusa resumo do implementador.
+- Verificado: helper AEOS passou; `validate_skill.py` PASS; `validate-workspace.py` PASS com 401 skills. Tester cego independente: PASS. Probe loopback status 418 com body.
+- ECC espelha o contrato em `skills/blind-tester/` e `agents/blind-tester.md`. Sem commit.
+
+## Ciclo RLAIF - 2026-12-21
+
+Updated: 2026-12-21. Entry point: `00_skills/(learning)/rlaif-cycle/SKILL.md`.
+
+- Gate: pergunta sem arquivo sai `skip`. Três arquivos e 90 linhas saem `audit`. Teto de duas rodadas.
+- Pedido legal: `claude-haiku-5-5`, `thinking.disabled`, effort `high`. `max` + thinking off é ilegal.
+- Verificado: `py -3 test_rlaif_cycle.py` 9 OK; ECC `node tests/skills/rlaif-cycle.test.js` 9/9; `validate-workspace.py` PASS.
+- Bloqueio: `ANTHROPIC_API_KEY` ausente. Login do Claude Code não desliga thinking no Haiku 5.5. Auditoria ao vivo não rodou.
+- Próximo: exportar a chave no runtime e repetir `audit` numa tarefa pesada. Não commitar.
+
+## DeepSeek V4.1 - linhagem científica from-scratch - 2026-12-18
+
+Updated: 2026-12-18. Entry point: `D:\Git\DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8\scientific\README.md`.
+
+- Pacote `scientific/` no checkout do modelo. Não apaga shards nem troca `inference/model.py`. `SCIENTIFIC_FROM_SCRATCH` recusa pesos e `tokenizer.json`. O config de 40 camadas não é alocado.
+- Verificado: `python -m unittest scientific.tests.test_scientific` 12 OK em 1,167 s. `python -m scientific self-check` saiu 0. Perda laboratory 4,8348 → 3,2695 em 12 passos num lote sintético. RMSE do RK4 2,85e-6. Metas de qualidade não marcadas como atingidas. Evidência: `scientific/evidence/laboratory-self-check.json`.
+- JEV usado: `compute_soviet_score` / `calculate_noul` em `E:\Github\DiabeticsresearchJEV\src\diabeticsresearchjev\domain\judgment.py`. Limiar 0,90.
+- Próximo, se Paulo pedir: treino laboratory com um corpus já admitido pelo ledger, ou hardware que caiba o perfil lançado. Não baixar shards faltantes sem espaço.
+
+## DeepSeek V4.1 - mapa do runtime - 2026-12-18
+
+Updated: 2026-12-18. Entry point: `07_mapeamentos/deepseek-v41-2026-12-18/README.md`.
+
+- Runtime local gravado nos dois repos. Clones em `D:/Git` no main. Checkpoint continua com 29/48 shards.
+- Proximo, se Paulo pedir: completar shards ou compilar o SGLang. Nao baixar pesos sem espaco em disco.
+- Evidencia: `runtime.json` sha256 `ea76d850484af725e00935245f5fb6f3947a703c37a5f1343d9faa263dc8fcb7`.
+
+
 ## Curriculo si- de engenharia de IA — 2026-12-11
 
 Updated: 2026-12-11. Entry point: `00_skills/(development)/si-curriculum-index/SKILL.md`.

@@ -1,0 +1,25 @@
+{
+  "skill": "learning-curator",
+  "package_hash": "0078c9dc21cab9f0ca928e611b1e19dbd89b1cf1ac2f7ec68c08de10d1646c13",
+  "positive_triggers": [
+    "Promote verified",
+    "reusable engineering lessons into .notebook/LEARNING.md",
+    "Use for learning promotion"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(learning)/learning-curator"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

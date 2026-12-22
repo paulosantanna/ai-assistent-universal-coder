@@ -1,0 +1,25 @@
+{
+  "skill": "task-graph-builder",
+  "package_hash": "bc95fa1d79ed9245bb0590d50206fb6b43abba0bc9b1b1f82c3c0beb5e3fd861",
+  "positive_triggers": [
+    "Build a deterministic task graph from a playbook",
+    "objective",
+    "Use for task graphs"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/task-graph-builder"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

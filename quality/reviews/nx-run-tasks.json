@@ -1,0 +1,25 @@
+{
+  "skill": "nx-run-tasks",
+  "package_hash": "803e5d0deb16b3fb9b4aacb0d6406d0a2a426609c8d42e4cf1c029cb7f5ec125",
+  "positive_triggers": [
+    "Run Nx build",
+    "affected tasks in a workspace",
+    "Use for 'run tests'"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/nx-run-tasks"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -1,0 +1,25 @@
+{
+  "skill": "github-operations",
+  "package_hash": "8ca31f549fa4a29ad0440e1cda08e2541a085fe6cb68dd37949d2a25e61b883d",
+  "positive_triggers": [
+    "Governed Git",
+    "GitHub operations",
+    "branches"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/github-operations"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

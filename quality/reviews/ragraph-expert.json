@@ -1,10 +1,10 @@
 {
   "skill": "ragraph-expert",
-  "package_hash": "cbe3867e98755f7534d2ee4c2c9550ba079ff182909cfe58dd77a86e97e21f96",
+  "package_hash": "1e8bfb1938d328b9ab829635d8b2965c32182a9baa9ab3e97c748874493e946b",
   "positive_triggers": [
-    "RAGraph-expert",
-    "GraphRAG expert",
-    "grafo RAG"
+    "evaluate source-backed knowledge-graph retrieval (GraphRAG)",
+    "Use for GraphRAG",
+    "entity resolution"
   ],
   "negative_scope": [
     "generic diagram drawing",
@@ -14,9 +14,9 @@
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; not measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Runtime test evidence is reported separately; no enterprise accuracy claim",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {
@@ -45,5 +45,10 @@
       "verification": "references/evaluation.md plus runtime README/verification ledger; no generalized enterprise score"
     },
     "limit": "Diagnostic instruction-quality rubric; no measured routing accuracy or deployment authorization"
+  },
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/ragraph-expert"
   }
 }

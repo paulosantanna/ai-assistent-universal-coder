@@ -1,0 +1,25 @@
+{
+  "skill": "core-web-vitals",
+  "package_hash": "4cf950c29ddda46e5f7965e8bb4e18662eb9bbcd26274cefdeb6cfcdc1ad2a21",
+  "positive_triggers": [
+    "CLS to current Google thresholds",
+    "Use for Core Web Vitals",
+    "layout shifts"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(performance)/core-web-vitals"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

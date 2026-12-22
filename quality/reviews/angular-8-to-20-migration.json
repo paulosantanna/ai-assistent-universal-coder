@@ -1,0 +1,25 @@
+{
+  "skill": "angular-8-to-20-migration",
+  "package_hash": "8f86a74a4e5c3e70c980e3c15fd717b0d60a229f452ad65458bd2857e0bc0ef2",
+  "positive_triggers": [
+    "Migrate Angular 8 to 20 one major per step",
+    "keeping UI",
+    "async behavior"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/angular-8-to-20-migration"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -1,0 +1,25 @@
+{
+  "skill": "evaluation-runner",
+  "package_hash": "2bc1be2fee6d9b10dd5e2dccd85abb76bf435b0957cf3d8f092b53790e5161e1",
+  "positive_triggers": [
+    "Run a supplied evaluation suite",
+    "report reproducible results",
+    "Use for running a named eval suite"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/evaluation-runner"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

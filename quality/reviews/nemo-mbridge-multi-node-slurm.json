@@ -1,6 +1,6 @@
 {
   "skill": "nemo-mbridge-multi-node-slurm",
-  "package_hash": "a7a6b299ad261a46afa75eac4d7498b716b756c7868a546021cc1db7a330dffe",
+  "package_hash": "ca38e747fc3eb4fead223e0e42fa346438b45d3ecb6d60d4e57e0b22358ba3a1",
   "positive_triggers": [
     "multi-node",
     "slurm",
@@ -11,13 +11,17 @@
     "Kubernetes Dynamo recipes",
     "clinical fine-tune"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(distributed-training)/nemo-mbridge-multi-node-slurm"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

@@ -1,0 +1,25 @@
+{
+  "skill": "v1-readiness-auditor",
+  "package_hash": "6503deb50b6f5a2fb3295bcd9975d7b1c7a5f7598e7a591be62ad8ee0ee4c56b",
+  "positive_triggers": [
+    "Validate AEOS against v1.0 release gates",
+    "generate a blocking report",
+    "Use for v1 readiness checks"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/v1-readiness-auditor"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

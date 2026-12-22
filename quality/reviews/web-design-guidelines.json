@@ -1,0 +1,25 @@
+{
+  "skill": "web-design-guidelines",
+  "positive_triggers": [
+    "Review UI code against Web Interface Guidelines",
+    "interaction patterns",
+    "Use for 'review my UI'"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "package_hash": "2a2addddb552de1982a81e2b6d062e16c4a6bcdf9ec7c1f0e70f107449b29d34",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(design)/web-design-guidelines"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

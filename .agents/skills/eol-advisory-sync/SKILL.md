@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # eol-advisory-sync
 
 Read and follow `00_skills/(security)/eol-advisory-sync/SKILL.md` and its relevant local modules.

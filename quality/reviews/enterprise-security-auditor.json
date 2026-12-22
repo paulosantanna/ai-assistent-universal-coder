@@ -1,0 +1,25 @@
+{
+  "skill": "enterprise-security-auditor",
+  "package_hash": "8dad1684cbd9d7fa6a73e5af36e05ecefb5f4698d36c30ccc7775432c928da74",
+  "positive_triggers": [
+    "Audit repo",
+    "integration security from trust boundaries",
+    "Use for security audits"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/enterprise-security-auditor"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

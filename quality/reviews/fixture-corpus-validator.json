@@ -1,0 +1,25 @@
+{
+  "skill": "fixture-corpus-validator",
+  "package_hash": "80b5d0ae7750add6e6b125c75be2143f607cfb9eef4eb0ed336a799874a6746b",
+  "positive_triggers": [
+    "Validate fixture corpus structure",
+    "provenance",
+    "expected-output contracts"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/fixture-corpus-validator"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

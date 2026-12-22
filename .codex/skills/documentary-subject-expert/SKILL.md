@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # documentary-subject-expert
 
 Read and follow `00_skills/(tooling)/documentary-subject-expert/SKILL.md` and its relevant local modules.

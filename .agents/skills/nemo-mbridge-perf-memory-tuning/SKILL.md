@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # nemo-mbridge-perf-memory-tuning
 
 Read and follow `00_skills/(distributed-training)/nemo-mbridge-perf-memory-tuning/SKILL.md` and its relevant local modules.

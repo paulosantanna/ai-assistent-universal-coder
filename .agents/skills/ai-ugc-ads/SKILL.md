@@ -11,6 +11,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # ai-ugc-ads
 
 Read and follow `00_skills/(gtm)/ai-ugc-ads/SKILL.md` and its relevant local modules.

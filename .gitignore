@@ -20,6 +20,7 @@ target/
 !.tools/bin/gradle
 # Local execution artifacts, browser profiles, fixtures and source backups.
 .work/
+.rlaif/
 /chromatic-runs/
 /.codex/reidoabc-image-fix/
 /.pytest_cache/

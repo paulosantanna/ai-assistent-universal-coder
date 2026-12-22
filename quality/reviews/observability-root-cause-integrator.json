@@ -1,0 +1,25 @@
+{
+  "skill": "observability-root-cause-integrator",
+  "package_hash": "47b1aa0a9937f089e498f8b2ff7b65cade5c39c980df6838ce97f19d3472dfb2",
+  "positive_triggers": [
+    "Merge observability",
+    "code evidence into a root-cause plan",
+    "Use for root-cause integration"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(monitoring)/observability-root-cause-integrator"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

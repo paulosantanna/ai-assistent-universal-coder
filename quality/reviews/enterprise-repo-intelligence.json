@@ -1,0 +1,25 @@
+{
+  "skill": "enterprise-repo-intelligence",
+  "package_hash": "0cdcac062716626e4ea6126aabbe99b1d0606e457a93cce5778aad50ca14f62e",
+  "positive_triggers": [
+    "Map enterprise repos with budgets",
+    "evidence",
+    "Use for repo mapping"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(mapping)/enterprise-repo-intelligence"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -1,0 +1,25 @@
+{
+  "skill": "ai-engineering-expert",
+  "package_hash": "045e75e440761da766d8ba9c65eb1de1ff8971a3874055dc2acdc662f5f219c2",
+  "positive_triggers": [
+    "refactor production AI systems from requirements to monitored deployment",
+    "Use for AI engineering",
+    "Build"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/ai-engineering-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -1,0 +1,25 @@
+{
+  "skill": "repo-scanner",
+  "package_hash": "1d20e345ed15fb9c0b1158d9b0cffce3f8ce1c57632a02c4a43a56dbf5a96a90",
+  "positive_triggers": [
+    "Map repositories into factual ecosystems",
+    "Use for repo scans",
+    "repositories"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(mapping)/repo-scanner"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

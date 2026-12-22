@@ -1,0 +1,25 @@
+{
+  "skill": "ai-continuous-training-maintainer",
+  "package_hash": "67f7576587f6efecf1f377f212a4e2008633600b1e28b91255bbdb9372025634",
+  "positive_triggers": [
+    "Maintain the aidiabetic-research training pipeline (ML practices",
+    "CVE-free deps",
+    "Use for it"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/ai-continuous-training-maintainer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -1,0 +1,25 @@
+{
+  "skill": "web-best-practices",
+  "package_hash": "ea817f523b76aff133bf2ea591662fa2cfb8afa5ac341fbcbcf8b7049288ffc1",
+  "positive_triggers": [
+    "Apply modern web security",
+    "compatibility",
+    "code-quality checks"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/web-best-practices"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

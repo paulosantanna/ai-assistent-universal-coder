@@ -1,0 +1,25 @@
+{
+  "skill": "fable-domain",
+  "package_hash": "82aaab0044898139a26e53feae9887664427b25ebb244eb1c370d27436fa5c75",
+  "positive_triggers": [
+    "Research a domain",
+    "build a Fable adapter",
+    "flowchart"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/fable-domain"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

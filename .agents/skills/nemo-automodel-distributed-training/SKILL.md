@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # nemo-automodel-distributed-training
 
 Read and follow `00_skills/(distributed-training)/nemo-automodel-distributed-training/SKILL.md` and its relevant local modules.

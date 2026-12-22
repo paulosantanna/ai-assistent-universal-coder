@@ -1,6 +1,6 @@
 {
   "skill": "nemo-mbridge-perf-moe-hardware-configs",
-  "package_hash": "9dcdfddf4a9fca5083c3a526f7e2f954965b20d74f05a07a3738730d91f60e32",
+  "package_hash": "194946bfeec8738886ab4a33bc62b70747f90583b1f6447f77e804f677cc3f14",
   "positive_triggers": [
     "moe hardware",
     "playbook",
@@ -11,13 +11,17 @@
     "optimization workflow",
     "clinical models"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(distributed-training)/nemo-mbridge-perf-moe-hardware-configs"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

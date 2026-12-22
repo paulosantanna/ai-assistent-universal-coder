@@ -1,0 +1,25 @@
+{
+  "skill": "excalidraw-studio",
+  "package_hash": "fbe4c62703e937c436d27c636c167c1e7888ff07b95b3ff2e3b09d4f6610c793",
+  "positive_triggers": [
+    "Generate .excalidraw diagrams from text",
+    "flowcharts",
+    "architecture"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/excalidraw-studio"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

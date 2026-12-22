@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # revisar-seguranca-pr
 
 Read and follow `00_skills/(security)/revisar-seguranca-pr/SKILL.md` and its relevant local modules.

@@ -1,0 +1,25 @@
+{
+  "skill": "resolver-comentarios",
+  "package_hash": "9ff0fd8fa1a5539401dc9a5c9744f8ba099582f5c15e7c4760b85d690f1df1d6",
+  "positive_triggers": [
+    "Resolve concrete PR review comments after inspecting code",
+    "verifying fixes",
+    "Use for PR comment fixes"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/resolver-comentarios"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

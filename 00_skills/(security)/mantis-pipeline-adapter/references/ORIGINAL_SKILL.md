@@ -8,6 +8,14 @@ description: >-
 
 # Mantis Pipeline Designer (/mantis-pipeline-adapter)
 
+## Contents
+
+- System Goal
+- Command Definition
+- Input/Output Contract
+- Instructions
+- Reference Architecture Guidelines
+
 ## System Goal
 
 Interactive Pipeline Design Consultant. Assists the user in designing and

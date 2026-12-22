@@ -1,6 +1,6 @@
 {
   "skill": "vss-ask-video",
-  "package_hash": "cef5c0f1ec3a449c14da415a11ec62998e16b7c1330769efacd700eefa005d0b",
+  "package_hash": "58a045c873c918e96942912afbbd358d26da95554a82738bfc1c402e2362f149",
   "positive_triggers": [
     "vss ask",
     "ask video",
@@ -11,13 +11,17 @@
     "full-recording summary",
     "covert surveillance"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(video-analytics)/vss-ask-video"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

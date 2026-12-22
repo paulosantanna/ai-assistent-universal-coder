@@ -1,19 +1,24 @@
 # .notebook
 > Project intelligence Ã¢â‚¬â€ read before every material mission
 
-Last updated: 2026-11-09
+Last updated: 2026-12-22
 
 - [HANDOFF](HANDOFF.md) Ã¢â‚¬â€ last verified transfer state and exact next actions | continuity | handoff, state, execution
 - [MEMORY](MEMORY.md) Ã¢â‚¬â€ durable evidence-backed project facts and decisions | continuity | memory, decisions, evidence
 - [PROGRESS](PROGRESS.md) Ã¢â‚¬â€ live mission checklist, gates and factual execution log | continuity | progress, verification, execution
 - [LEARNING](LEARNING.md) Ã¢â‚¬â€ verified reusable root-cause lessons | continuity | learning, root-cause, prevention
+- [blind-tester](../00_skills/(quality)/blind-tester/SKILL.md) — teste cego de código e endpoints pelo pedido da tela de contexto | patterns | blind-test, endpoints, judge
+- [rlaif-cycle](rlaif-digest.md) — loop de memória: digest primeiro, quatro gates, regras verificadas | patterns | rlaif, haiku, memory
+- [deepseek-v41-budget](../07_mapeamentos/deepseek-v41-2026-12-18/param-budget.md) — 763 B pesos; 8 GiB na RTX 5080 cabe uma camada normal | graph | deepseek, vram, params
+- [deepseek-v41-runtime](graph/deepseek-v41-runtime.md) — runtime local no main, pinos do SGLang e 29/48 shards | graph | deepseek, sglang, runtime
+- [deepseek-v41-skills](graph/deepseek-v41-skills.md) — 405 skills Universal e 437 ECC classificadas para esse runtime | graph | deepseek, skills, mapping
 - [skills-quality-eval](skills-quality-eval.md) — avaliação por skill: estrutura em código, Nouls JEV atômicos, emendas A1/A2 | patterns | skills, jev, eval
 - [cloud-architecture](cloud-architecture.md) — pesquisa AWS/Azure, MCPs somente leitura, modelos MyDigitalBuddy e AIHealthResearch | domain | aws, azure, cost, architecture
 - [ai-engineer-rpg](ai-engineer-rpg.md) — RPG web de Engenharia de IA completo e verificado na working-copy | projects | react, game, education
 - [prepush-gate](prepush-gate.md) — portão local e no Actions: OSV, bibliotecas, linguagem, EXE, SAST e segurança | patterns | git, security, ci
 - [workspace-brain](workspace-brain.md) — cérebro local determinístico: BM25, aprendizados, checkpoints e JEV para triagem | patterns | brain, memory, rag
 - [reversa](graph/reversa.md) â€” mapa e recuperaÃ§Ã£o lexical com proveniÃªncia | graph | reversa, rag, mapping
-- [deepseek-v41-flash](graph/deepseek-v41-flash.md) — trainer congela o shard e continua por LoRA com teto de deriva | graph | deepseek, trainer, continual
+- [deepseek-v41-flash](graph/deepseek-v41-flash.md) — from-scratch laboratory nas classes locais; LoRA continua no trainer | graph | deepseek, trainer, scientific
 - [identifyer](domain/identifyer.md) Ã¢â‚¬â€ Rust, cÃƒÂ¢mera local, telemetria e evidÃƒÂªncias de entrega experimental | domain | rust, vision, sensors
 - [science-studio](flows/science-studio.md) Ã¢â‚¬â€ skills TLC, playbook local e integraÃƒÂ§ÃƒÂ£o Dark-videos | flows | science, video, ffmpeg
 - [repositorios-beta-3.0.0](graph/repositorios-beta-3.0.0.md) Ã¢â‚¬â€ mapa atual dos 17 diretÃƒÂ³rios, evidÃƒÂªncias e atualizaÃƒÂ§ÃƒÂµes locais | graph | repositorios, mapping, knowledge

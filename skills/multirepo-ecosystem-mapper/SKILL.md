@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [multirepo-ecosystem-mapper](../../00_skills/(mapping)/multirepo-ecosystem-mapper/SKILL.md).

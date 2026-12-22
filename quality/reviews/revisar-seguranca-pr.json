@@ -1,0 +1,25 @@
+{
+  "skill": "revisar-seguranca-pr",
+  "package_hash": "cf1ecfc7432fbed59a25f69434877463ca2e3b0c7be9fa54e775654631b5a5bc",
+  "positive_triggers": [
+    "Review a PR diff for authorization",
+    "sensitive data",
+    "security failures"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/revisar-seguranca-pr"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

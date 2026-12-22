@@ -1,0 +1,25 @@
+{
+  "skill": "patch-planner",
+  "package_hash": "bf26c8a8a4c3c2a21ee1d9336ffa1b40feff5ee769ab68ff17e6252d392112df",
+  "positive_triggers": [
+    "Generate patch proposals",
+    "rollback plans without applying them",
+    "Use for patch planning"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/patch-planner"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

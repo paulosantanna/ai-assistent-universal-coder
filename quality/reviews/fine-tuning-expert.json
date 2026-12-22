@@ -1,0 +1,25 @@
+{
+  "skill": "fine-tuning-expert",
+  "package_hash": "d525cffef87f598f65aa9fb75fd884aad2057b96a48b982dd53d9563a6a77697",
+  "positive_triggers": [
+    "Decide if fine-tuning is justified",
+    "build a governed training pipeline",
+    "Use for fine-tuning decisions"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/fine-tuning-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

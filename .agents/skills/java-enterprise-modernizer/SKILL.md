@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # java-enterprise-modernizer
 
 Read and follow `00_skills/(development)/java-enterprise-modernizer/SKILL.md` and its relevant local modules.

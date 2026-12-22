@@ -1,0 +1,25 @@
+{
+  "skill": "architecture-decision-record",
+  "package_hash": "94903a4afb09e72b689289056cfd411b1ddb5f0dfe86bd02166be8651e05da45",
+  "positive_triggers": [
+    "supersede",
+    "review one ADR (MADR",
+    "Y-statement)"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/architecture-decision-record"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

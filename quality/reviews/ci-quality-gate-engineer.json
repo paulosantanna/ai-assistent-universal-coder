@@ -1,0 +1,25 @@
+{
+  "skill": "ci-quality-gate-engineer",
+  "package_hash": "22ac0bb0af63c00f14a1cd5bf7c2b8005c574ed8e5d94ca00afa9c46592e0801",
+  "positive_triggers": [
+    "Create CI/CD quality gates for AEOS",
+    "target projects",
+    "Use when asked for CI quality gates"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/ci-quality-gate-engineer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

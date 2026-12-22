@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # llm-calibration-temperature-expert
 
 Read and follow `00_skills/(development)/llm-calibration-temperature-expert/SKILL.md` and its relevant local modules.

@@ -1,0 +1,25 @@
+{
+  "skill": "confluence-assistant",
+  "package_hash": "80c095d35b3e2d505afb1c91ca441ec2aaf4614c290e8ba156dbd5036698ae48",
+  "positive_triggers": [
+    "Confluence operations via Atlassian MCP",
+    "update pages",
+    "comments"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/confluence-assistant"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # servicenow-incident-assistant
 
 Read and follow `00_skills/(monitoring)/servicenow-incident-assistant/SKILL.md` and its relevant local modules.

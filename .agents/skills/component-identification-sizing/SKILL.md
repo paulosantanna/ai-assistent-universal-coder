@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # component-identification-sizing
 
 Read and follow `00_skills/(architecture)/component-identification-sizing/SKILL.md` and its relevant local modules.

@@ -1,0 +1,25 @@
+{
+  "skill": "component-common-domain-detection",
+  "package_hash": "159f9bffa3fbbd7e88ff168abcc66c79a665885deed17b88a46039a40ff08801",
+  "positive_triggers": [
+    "Find duplicated business logic across components",
+    "Use for overlap before refactoring",
+    "duplicated"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/component-common-domain-detection"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

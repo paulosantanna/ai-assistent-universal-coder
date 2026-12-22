@@ -1,0 +1,25 @@
+{
+  "skill": "test-strategy-architect",
+  "package_hash": "c7ea5596f190bb59a8e313f56a73b7cfff14b0bcaa2f791eb784e60cffac6593",
+  "positive_triggers": [
+    "Build test strategy",
+    "contract",
+    "security"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/test-strategy-architect"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

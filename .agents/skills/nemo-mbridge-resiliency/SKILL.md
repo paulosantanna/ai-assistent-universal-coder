@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # nemo-mbridge-resiliency
 
 Read and follow `00_skills/(distributed-training)/nemo-mbridge-resiliency/SKILL.md` and its relevant local modules.

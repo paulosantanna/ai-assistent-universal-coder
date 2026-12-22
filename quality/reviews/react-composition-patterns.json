@@ -1,0 +1,25 @@
+{
+  "skill": "react-composition-patterns",
+  "package_hash": "33b549c3e56a7d56598a06b684f67d71e9ae45caeee4950929c07f714090b674",
+  "positive_triggers": [
+    "React composition",
+    "compound components",
+    "render props"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/react-composition-patterns"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

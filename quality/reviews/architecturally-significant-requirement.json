@@ -1,0 +1,25 @@
+{
+  "skill": "architecturally-significant-requirement",
+  "package_hash": "8edf9b2aeb1fea6036058bae9ff067ce0ea057b10b081995dc7f861d8275f3a7",
+  "positive_triggers": [
+    "Judge if a requirement is architecturally significant (ASR)",
+    "Use for ASR triage",
+    "Judge"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/architecturally-significant-requirement"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

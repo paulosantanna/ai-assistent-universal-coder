@@ -2,6 +2,15 @@
 
 Complete CI/CD configurations for Nx workspaces.
 
+## Contents
+
+- GitHub Actions
+- GitLab CI
+- Azure Pipelines
+- CircleCI
+- Jenkins
+- Best Practices for CI/CD
+
 ## GitHub Actions
 
 ### Basic CI Workflow

@@ -9,9 +9,9 @@
     "smoke": "node index.mjs --self-test"
   },
   "dependencies": {
-    "mysql2": "3.26.6",
+    "mysql2": "3.27.0",
     "pg": "8.23.1",
-    "ssh2": "1.17.0"
+    "ssh2": "2.0.0"
   },
   "engines": {
     "node": ">=26"

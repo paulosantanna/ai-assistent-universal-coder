@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # slo-risk-analyzer
 
 Read and follow `00_skills/(performance)/slo-risk-analyzer/SKILL.md` and its relevant local modules.

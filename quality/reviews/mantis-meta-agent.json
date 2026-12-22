@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-meta-agent",
+  "package_hash": "704e482e9f7030da3faf6496c9c70b3c8a92c61b527308ca9fcbadae052d8759",
+  "positive_triggers": [
+    "Supervise a long-running automated security review campaign",
+    "Use for autonomous campaigns",
+    "Supervise"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-meta-agent"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

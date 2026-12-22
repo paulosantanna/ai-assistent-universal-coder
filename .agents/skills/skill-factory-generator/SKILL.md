@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # skill-factory-generator
 
 Read and follow `00_skills/(creation)/skill-factory-generator/SKILL.md` and its relevant local modules.

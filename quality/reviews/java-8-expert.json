@@ -1,0 +1,25 @@
+{
+  "skill": "java-8-expert",
+  "package_hash": "40bbe6d92eb93fad824abf1c42975ffefe36226a9850ca9b1f00b2c9c53a2cb1",
+  "positive_triggers": [
+    "Implement",
+    "diagnose",
+    "modernize Java 8 systems without later-version APIs"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/java-8-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

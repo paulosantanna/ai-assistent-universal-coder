@@ -1,0 +1,25 @@
+{
+  "skill": "compatibility-analyzer",
+  "package_hash": "20ebf64ba61dedaaf7ea69deefa193a46678fd10bb648e622c2b318f8b4e3182",
+  "positive_triggers": [
+    "Analyze dependency compatibility",
+    "version conflicts",
+    "peer deps"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/compatibility-analyzer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

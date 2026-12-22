@@ -1,0 +1,25 @@
+{
+  "skill": "pr-reviewer",
+  "package_hash": "41d38cee267d93c26c1e7be236c3fbf6c478a6cdc9c9f3215c9bb5f9a7860010",
+  "positive_triggers": [
+    "Review pull requests as an independent",
+    "evidence-based reviewer",
+    "Use for PR reviews"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/pr-reviewer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

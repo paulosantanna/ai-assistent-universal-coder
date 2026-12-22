@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # si-inference-serving
 
 Read and follow `00_skills/(development)/si-inference-serving/SKILL.md` and its relevant local modules.

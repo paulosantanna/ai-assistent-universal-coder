@@ -1,6 +1,6 @@
 {
   "skill": "mcore-linting-and-formatting",
-  "package_hash": "0768a3c2c773103ad941432e3b3c681d2296142212a43437181be7e68bbbbc25",
+  "package_hash": "bc167983f0655381dccd4d4ee0dedbbafa268d7dd9ba5bad09a1027d5bb62043",
   "positive_triggers": [
     "mcore lint",
     "autoformat.sh",
@@ -11,13 +11,17 @@
     "cuDF work",
     "clinical models"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(distributed-training)/mcore-linting-and-formatting"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

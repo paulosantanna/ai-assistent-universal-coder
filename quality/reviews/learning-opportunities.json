@@ -1,0 +1,25 @@
+{
+  "skill": "learning-opportunities",
+  "package_hash": "f2236fe949a41a311b122b84415a154db6992dc9d38936cfce55d3e4a49c6927",
+  "positive_triggers": [
+    "Identify reusable lessons",
+    "promotion candidates from finished work",
+    "Use for session reviews"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(learning)/learning-opportunities"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

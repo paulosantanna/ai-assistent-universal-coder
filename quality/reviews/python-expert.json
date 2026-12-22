@@ -1,0 +1,25 @@
+{
+  "skill": "python-expert",
+  "package_hash": "ca94147e1d73d5fcd228709a45001f7582fb1542deff4b8900c1bee29320a192",
+  "positive_triggers": [
+    "Implement",
+    "diagnose",
+    "modernize Python projects with version-correct APIs"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/python-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

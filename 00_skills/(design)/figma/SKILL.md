@@ -8,11 +8,13 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Figma MCP
 
 Governance: CodENavi Full Workspace v2 (BRIEFING→DEBRIEF); skill of `codenavi-agent`; inherits `AGENTS.md`. Lenses are internal; no new agent identities; no bypass of secret or permission gates.
 
-Use the Figma MCP server for Figma-driven implementation. For setup and debugging details (env vars, config, verification), see `references/figma-mcp-config.md`.
+Use the Figma MCP server for Figma-driven implementation. For setup and debugging details (env vars, config, verification), see `references/tlc/references/figma-mcp-config.md`.
 
 ## Figma MCP Integration Rules
 
@@ -51,8 +53,8 @@ These rules define how to translate Figma inputs into code for this project and 
 
 ## References
 
-- `references/figma-mcp-config.md` — setup, verification, troubleshooting, and link-based usage reminders.
-- `references/figma-tools-and-prompts.md` — tool catalog and prompt patterns for selecting frameworks/components and fetching metadata.
+- `references/tlc/references/figma-mcp-config.md` — setup, verification, troubleshooting, and link-based usage reminders.
+- `references/tlc/references/figma-tools-and-prompts.md` — tool catalog and prompt patterns for selecting frameworks/components and fetching metadata.
 
 ## TLC source
 

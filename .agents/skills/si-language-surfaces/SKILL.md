@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # si-language-surfaces
 
 Read and follow `00_skills/(development)/si-language-surfaces/SKILL.md` and its relevant local modules.

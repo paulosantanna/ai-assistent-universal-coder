@@ -1,0 +1,25 @@
+{
+  "skill": "continuity-bootstrapper",
+  "positive_triggers": [
+    "Bootstrap",
+    "validate the CodENavi quartet without inventing project state",
+    "Use for continuity setup"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "package_hash": "b044b27eec0336e1dc0dc5791f7d3165b32ba80d24b3cc6436e7306f45a0d912",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(learning)/continuity-bootstrapper"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

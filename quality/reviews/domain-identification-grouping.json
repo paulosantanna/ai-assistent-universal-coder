@@ -1,0 +1,25 @@
+{
+  "skill": "domain-identification-grouping",
+  "package_hash": "be7ac02a178bd249ab75d42020b842942b7ffc1d1f28dc6a2a8f6fc958b413f1",
+  "positive_triggers": [
+    "Group existing components into domains for service planning",
+    "Use for component-to-domain mapping",
+    "Group"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/domain-identification-grouping"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

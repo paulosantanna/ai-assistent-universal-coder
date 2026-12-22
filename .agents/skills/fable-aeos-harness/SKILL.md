@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # fable-aeos-harness
 
 Read and follow `00_skills/(development)/fable-aeos-harness/SKILL.md` and its relevant local modules.

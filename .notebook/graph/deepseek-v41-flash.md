@@ -1,5 +1,8 @@
 # DeepSeek V4.1 Flash UNCENSORED FP8
-Updated: 2026-11-03. Entry point: `D:/Git/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8/trainer/README.md`.
+Updated: 2026-12-18. Runtime: `.notebook/graph/deepseek-v41-runtime.md`. Trainer abaixo, entry `D:/Git/DeepSeek-V4.1-Flash-1017-UNCENSORED-FP8/trainer/README.md`. Linhagem from-scratch: `scientific/README.md` no mesmo checkout.
+
+- `scientific/` inicializa as classes de `inference/model.py` sem ler shards. Perfil executável: laboratory, 79 388 parâmetros. O config lançado é recusado. TileLang continua ausente; o treino não chama os GEMMs FP8/FP4.
+- Verificado em 2026-12-18: unittest `scientific.tests.test_scientific` 12 OK; self-check saiu 0. Relatório `scientific/evidence/laboratory-self-check.json`. Não é qualidade do checkpoint de 29/48 shards.
 
 - Continual trainer em `trainer/`. A matriz do shard fica congelada em bf16; só o LoRA treina. EWC, replay, gate `1/(1+F)` depois do Adam e teto `||ΔW||_F/||W||_F` (padrão 0,02). Shards não são abertos para escrita. Experts FP4 roteados e Engram ficam de fora.
 - Verificado em 2026-11-03: `python -m unittest trainer.tests.test_continual` — 15 testes OK. Fumaça CPU em `layers.10.attn.wo_b.weight` (`model-00013`, `[5120, 8192]` F8_E4M3): 1 passo, drift 0,000114, base sem gradiente. `model-00003` continua ausente; a camada 0 desse nome não inicializa neste checkout. 29 shards presentes. Não é avaliação de qualidade do modelo.

@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # accelerated-computing-cudf
 
 Read and follow `00_skills/(gpu-data)/accelerated-computing-cudf/SKILL.md` and its relevant local modules.

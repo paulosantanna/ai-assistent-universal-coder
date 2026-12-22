@@ -1,0 +1,25 @@
+{
+  "skill": "threat-modeler",
+  "package_hash": "b6f341a8bd35ede7f30854a9cc6c91df072546ce668e6f0a542145cbb736e161",
+  "positive_triggers": [
+    "Produce AEOS threat models for prompt injection",
+    "tool poisoning",
+    "secret leakage"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/threat-modeler"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

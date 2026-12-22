@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # approval-requester
 
 Read and follow `00_skills/(security)/approval-requester/SKILL.md` and its relevant local modules.

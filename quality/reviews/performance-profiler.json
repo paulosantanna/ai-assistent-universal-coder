@@ -1,0 +1,25 @@
+{
+  "skill": "performance-profiler",
+  "package_hash": "1d545edbe48d3ec436fcfcd6ce628e50e131bc99a9c9f904e371e4df9954d5e5",
+  "positive_triggers": [
+    "Profile AEOS runs",
+    "repo scans",
+    "package verification"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(performance)/performance-profiler"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

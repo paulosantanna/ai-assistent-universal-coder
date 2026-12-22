@@ -1,0 +1,25 @@
+{
+  "skill": "workbench-profile-resolver",
+  "package_hash": "f87f654f0db2aea11ad5fa8afb42446b98040ac7e3abe4f29826ba209e51e339",
+  "positive_triggers": [
+    "Resolve the smallest compatible workbench profile from scope",
+    "constraints",
+    "Use for profile selection"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/workbench-profile-resolver"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

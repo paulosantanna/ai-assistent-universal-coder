@@ -1,0 +1,25 @@
+{
+  "skill": "architecture-knowledge-management",
+  "package_hash": "8d033f8b9dbaf07111290ffa8478afba92aeea48e0f2487188b973b69e23b583",
+  "positive_triggers": [
+    "Govern architecture knowledge",
+    "audit missing",
+    "stale decisions"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/architecture-knowledge-management"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

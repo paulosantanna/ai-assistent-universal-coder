@@ -1,0 +1,25 @@
+{
+  "skill": "legacy-risk-mapper",
+  "package_hash": "0ddeaa43b71cb228c86fda37ccfa3f96fb4b802f8a257d4769ed2592b62290c5",
+  "positive_triggers": [
+    "Map legacy risks",
+    "modernization blockers",
+    "migration strategy"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/legacy-risk-mapper"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

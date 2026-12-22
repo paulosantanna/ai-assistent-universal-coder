@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # perf-web-optimization
 
 Read and follow `00_skills/(performance)/perf-web-optimization/SKILL.md` and its relevant local modules.

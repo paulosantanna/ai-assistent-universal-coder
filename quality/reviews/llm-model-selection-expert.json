@@ -1,0 +1,25 @@
+{
+  "skill": "llm-model-selection-expert",
+  "package_hash": "a5f1a911a8a94362b33fa0305c7c0de6267260b54f633cac9402b4194e7da5bf",
+  "positive_triggers": [
+    "Select the best current model for a workload",
+    "using live capability data",
+    "Use for model selection"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/llm-model-selection-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

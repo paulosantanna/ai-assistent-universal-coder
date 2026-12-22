@@ -1,6 +1,6 @@
 {
   "skill": "dicom-series-preflight",
-  "package_hash": "ff1e37669feba37ebbe5f9bd7ac448074c330b663f71694cd36b30294a81e2fc",
+  "package_hash": "93548d53089ccbc638405a81da8a779874a82acb79225ad1eff1dadf938276fa",
   "positive_triggers": [
     "dicom series",
     "preflight",
@@ -11,13 +11,17 @@
     "diagnosis",
     "MRI generation"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(clinical-ai)/dicom-series-preflight"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

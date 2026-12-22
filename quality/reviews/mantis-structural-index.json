@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-structural-index",
+  "package_hash": "1125db72ab64fcb0de02e8e51d87a004e683f5deb5ae705053d3db1505089e7f",
+  "positive_triggers": [
+    "Build a content-addressed semantic index of source units",
+    "Use when a pinned codebase is available",
+    "Build"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-structural-index"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

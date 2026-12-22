@@ -1,0 +1,25 @@
+{
+  "skill": "acta-aurea",
+  "package_hash": "7ec618634383f9f613b179fab8c238c1b153373d608040e4dc22ebf9b4a8fde0",
+  "positive_triggers": [
+    "Authorized meeting video to offline pack",
+    "transcript",
+    "speakers"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/acta-aurea"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

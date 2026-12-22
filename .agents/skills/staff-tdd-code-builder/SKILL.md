@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # staff-tdd-code-builder
 
 Read and follow `00_skills/(development)/staff-tdd-code-builder/SKILL.md` and its relevant local modules.

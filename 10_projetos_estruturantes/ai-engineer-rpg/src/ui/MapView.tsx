@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import type { GameState } from '../engine/types'
 import { pack } from '../content/pack'
 import { realmProgressList, capstoneUnlocked, missionComplete } from '../engine/progress'

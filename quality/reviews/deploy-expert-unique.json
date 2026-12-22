@@ -1,0 +1,25 @@
+{
+  "skill": "deploy-expert-unique",
+  "package_hash": "e8587180f7835606370a036fb692cf414fff6809aea96ac0d980d3690815bb20",
+  "positive_triggers": [
+    "AIHealthResearch AWS deploy contract",
+    "branch promotion",
+    "validators"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/deploy-expert-unique"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

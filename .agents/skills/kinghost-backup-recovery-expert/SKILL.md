@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # kinghost-backup-recovery-expert
 
 Read and follow `00_skills/(cloud)/kinghost-backup-recovery-expert/SKILL.md` and its relevant local modules.

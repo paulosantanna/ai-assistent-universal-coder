@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # repo-scanner
 
 Read and follow `00_skills/(mapping)/repo-scanner/SKILL.md` and its relevant local modules.

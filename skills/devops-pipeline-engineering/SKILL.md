@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [devops-pipeline-engineering](../../00_skills/(cloud)/devops-pipeline-engineering/SKILL.md).

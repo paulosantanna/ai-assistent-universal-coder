@@ -1,6 +1,6 @@
 {
   "skill": "digital-health-clinical-asr-setup",
-  "package_hash": "b630ba3a3e13fb7d0992f06db4fd48cfd3819b6a0bc7cfbd05367cb581309ce4",
+  "package_hash": "61da793845ac9fe5fa67aa8daf12788d05de169b30a2eb92d1814aeb9d9812d8",
   "positive_triggers": [
     "clinical asr setup",
     "flywheel",
@@ -11,13 +11,17 @@
     "fine-tune",
     "term manifest build"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(clinical-ai)/digital-health-clinical-asr-setup"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

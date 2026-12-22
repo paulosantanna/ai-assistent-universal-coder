@@ -1,0 +1,25 @@
+{
+  "skill": "skill-factory",
+  "positive_triggers": [
+    "refactor",
+    "validate workspace skills with precise routing",
+    "Use for criar"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "package_hash": "cbbfb2a8a28839195faa3219cd82dea88e5db8289e994f8d9eba9dcb24138acc",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(creation)/skill-factory"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

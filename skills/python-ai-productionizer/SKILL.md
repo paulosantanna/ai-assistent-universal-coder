@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [python-ai-productionizer](../../00_skills/(development)/python-ai-productionizer/SKILL.md).

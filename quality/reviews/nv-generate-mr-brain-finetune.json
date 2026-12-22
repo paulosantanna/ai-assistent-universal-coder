@@ -1,6 +1,6 @@
 {
   "skill": "nv-generate-mr-brain-finetune",
-  "package_hash": "fd105fba120a065c242c92a1486b0b35a88319f381cbbb5cc8f76f87302fed66",
+  "package_hash": "5c13dce45cb893361704c66070b5e2538368eb1e569faddca62c41a1279b7f4a",
   "positive_triggers": [
     "mr brain finetune",
     "NIfTI",
@@ -11,13 +11,17 @@
     "inference-only generation",
     "clinical approval"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(clinical-ai)/nv-generate-mr-brain-finetune"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

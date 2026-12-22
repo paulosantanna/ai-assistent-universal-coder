@@ -1,6 +1,6 @@
 {
   "skill": "deepstream-dev",
-  "package_hash": "5786de61f57e84db87bf91f788ea6d9388bf427149ca1eb6377819d35ca9c650",
+  "package_hash": "af41ffdf191d500a4cef6e4891d44a207f0cbe62e1509315d4f34e9efb8328bc",
   "positive_triggers": [
     "deepstream",
     "pyservicemaker",
@@ -11,13 +11,17 @@
     "Omniverse USD",
     "clinical ASR"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(video-analytics)/deepstream-dev"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

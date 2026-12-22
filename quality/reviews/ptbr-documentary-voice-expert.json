@@ -1,21 +1,25 @@
 {
   "skill": "ptbr-documentary-voice-expert",
-  "package_hash": "db389127b6c4ff72624cb3de6217ddc70c87f6d6b38736cd283cc5690c0f4ece",
+  "package_hash": "6c4b710cb00301b327f094bf77d19034c7f564ec31d9f64df2005dadfe604cee",
   "positive_triggers": [
-    "Narração grave sobre cosmologia em PT-BR",
-    "A voz não cabe em dez segundos",
-    "Quero a voz exata de um apresentador"
+    "Deep male PT-BR documentary narration",
+    "scientific pronunciation",
+    "Use for narrador de documentário"
   ],
   "negative_scope": [
     "corrigir bug Java",
     "publicar sem revisão",
     "transcrever reunião"
   ],
-  "source": "Original workspace package; TLC local format; user requirements 2026-10-27",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/ptbr-documentary-voice-expert"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {

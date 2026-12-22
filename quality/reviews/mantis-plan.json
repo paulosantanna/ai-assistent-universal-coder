@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-plan",
+  "package_hash": "5c30d2b16e8752f59b676b50532c9b21840a955ae3cd297064f68e4c62d9f5c1",
+  "positive_triggers": [
+    "Formulate a targeted defensive review plan from the threat model",
+    "learnings",
+    "Use when starting a campaign"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-plan"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

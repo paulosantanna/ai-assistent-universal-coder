@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # anti-hallucination-evaluator
 
 Read and follow `00_skills/(quality)/anti-hallucination-evaluator/SKILL.md` and its relevant local modules.

@@ -1,0 +1,25 @@
+{
+  "skill": "render-deploy",
+  "positive_triggers": [
+    "Deploy apps to Render",
+    "analyze code",
+    "generate render.yaml Blueprints"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "package_hash": "d6396d2585ddbdffcfaa1f14422bf1cb9c7821015935298ca2cfdd0072d01cbe",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(cloud)/render-deploy"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

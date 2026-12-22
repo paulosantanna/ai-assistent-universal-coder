@@ -1,0 +1,25 @@
+{
+  "skill": "simulator-ai",
+  "package_hash": "f86a5d8a2c94e0ce428d87e686c33581c25bcafd6f34aa9cb5525ab2b089e223",
+  "positive_triggers": [
+    "Build a governed AI medical simulator",
+    "Use for simulator construction",
+    "Never hallucinates"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/simulator-ai"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

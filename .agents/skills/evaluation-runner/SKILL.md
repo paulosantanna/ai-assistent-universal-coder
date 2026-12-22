@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # evaluation-runner
 
 Read and follow `00_skills/(quality)/evaluation-runner/SKILL.md` and its relevant local modules.

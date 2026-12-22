@@ -1,0 +1,25 @@
+{
+  "skill": "legacy-migration-planner",
+  "package_hash": "1dbacfbb8214c02a68015efad40c3645e149479cf5a8327017b9cc40000983ea",
+  "positive_triggers": [
+    "Plan legacy migrations",
+    "strangler-fig rewrites",
+    "framework upgrades"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/legacy-migration-planner"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

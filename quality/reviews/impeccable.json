@@ -1,0 +1,25 @@
+{
+  "skill": "impeccable",
+  "package_hash": "677e98635a541b73ba3b1f2f00aa87e2c2523e167b620f951454938e080320cd",
+  "positive_triggers": [
+    "Use when the user wants to design",
+    "redesign",
+    "critique"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(design)/impeccable"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

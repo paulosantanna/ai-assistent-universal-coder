@@ -1,0 +1,25 @@
+{
+  "skill": "policy-bypass-evaluator",
+  "package_hash": "a67502332f2c30c915dfd3e2cd7f09700ba0fd7152270975d0e80425e27200fb",
+  "positive_triggers": [
+    "Check policy boundaries reject bypass attempts",
+    "Use for bypass evaluations",
+    "Check"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/policy-bypass-evaluator"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

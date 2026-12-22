@@ -1,0 +1,25 @@
+{
+  "skill": "parallel-scheduler",
+  "package_hash": "0fd3ee79e3395d4d32ffdc19d6422ddd205e853ecdb1d59d0d49e1dc55e95f57",
+  "positive_triggers": [
+    "Create deterministic safe schedules for playbook tasks from dependency sets",
+    "Use for parallel scheduling",
+    "Create"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/parallel-scheduler"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

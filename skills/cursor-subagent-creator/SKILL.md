@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [cursor-subagent-creator](../../00_skills/(creation)/cursor-subagent-creator/SKILL.md).

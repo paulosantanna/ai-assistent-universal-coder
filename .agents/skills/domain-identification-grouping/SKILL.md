@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # domain-identification-grouping
 
 Read and follow `00_skills/(architecture)/domain-identification-grouping/SKILL.md` and its relevant local modules.

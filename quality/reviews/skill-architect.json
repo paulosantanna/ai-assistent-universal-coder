@@ -1,0 +1,25 @@
+{
+  "skill": "skill-architect",
+  "package_hash": "85f812426daf0a1eb2aedceea73e1d860bb46fa9ac73b3b655f2c0433abb65fc",
+  "positive_triggers": [
+    "improve reusable skills with minimal evidence-based edits",
+    "Use for creating",
+    "reviewing skills"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(creation)/skill-architect"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

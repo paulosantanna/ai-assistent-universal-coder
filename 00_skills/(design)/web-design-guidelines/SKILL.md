@@ -9,6 +9,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Web Interface Guidelines
 
 Governance: CodENavi Full Workspace v2 (BRIEFING→DEBRIEF); skill of `codenavi-agent`; inherits `AGENTS.md`. Lenses are internal; no new agent identities; no bypass of secret or permission gates.
@@ -17,7 +19,7 @@ Review files for compliance with Web Interface Guidelines.
 
 ## How It Works
 
-1. Read the guidelines from `#[[file:references/guideline.md]]`
+1. Read the guidelines from `#[[file:references/tlc/references/guideline.md]]`
 2. Read the specified files (or prompt user for files/pattern)
 3. Check against all rules in the guidelines
 4. Output findings in the terse `file:line` format
@@ -27,7 +29,7 @@ Review files for compliance with Web Interface Guidelines.
 All rules and output format instructions are in:
 
 ```
-#[[file:references/guideline.md]]
+#[[file:references/tlc/references/guideline.md]]
 ```
 
 The guidelines cover:
@@ -51,7 +53,7 @@ The guidelines cover:
 
 When a user provides a file or pattern argument:
 
-1. Read the guidelines from `references/guideline.md`
+1. Read the guidelines from `references/tlc/references/guideline.md`
 2. Read the specified files
 3. Apply all rules from the guidelines
 4. Output findings using the format specified in the guidelines

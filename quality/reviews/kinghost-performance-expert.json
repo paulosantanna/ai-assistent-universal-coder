@@ -1,0 +1,25 @@
+{
+  "skill": "kinghost-performance-expert",
+  "package_hash": "cb05ca5cbfcde3adb426bf7f071fd574fe10a6fa21d9be03cc61e87ec66e795d",
+  "positive_triggers": [
+    "Measured KingHost performance",
+    "resources",
+    "PHP runtime"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(cloud)/kinghost-performance-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

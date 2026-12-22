@@ -33,7 +33,7 @@ render --version
 If not installed, offer to install:
 
 - macOS: `brew install render`
-- Linux/macOS: `curl -fsSL https://raw.githubusercontent.com/render-oss/cli/main/bin/install.sh | sh`
+- Linux/macOS: download `bin/install.sh` from the render-oss/cli repository, inspect it and verify its checksum, then run it as a separate step. Do not pipe it into `sh`.
 
 **4. MCP Setup (if MCP isn't configured)**
 

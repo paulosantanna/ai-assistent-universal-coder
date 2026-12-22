@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # v1-readiness-auditor
 
 Read and follow `00_skills/(quality)/v1-readiness-auditor/SKILL.md` and its relevant local modules.

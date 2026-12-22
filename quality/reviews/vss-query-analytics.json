@@ -1,6 +1,6 @@
 {
   "skill": "vss-query-analytics",
-  "package_hash": "89cc5ca2cc7dcab25a3a607d6b77082df285d154b297d61ae77088ccd5fee4a6",
+  "package_hash": "ae8b838cbaf0da409c19bf63c949a03d13fdf249dba3b14dbc8e5dddb5b1e35a",
   "positive_triggers": [
     "vss query analytics",
     "incidents",
@@ -11,13 +11,17 @@
     "archive embedding search",
     "sensor mutation"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(video-analytics)/vss-query-analytics"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-review",
+  "package_hash": "e0b1e8237a0acc1ae1a2194ea6483fb78d181cc6549be7a711bfb48f5d7b2c50",
+  "positive_triggers": [
+    "Independently review findings",
+    "filter false positives against source",
+    "Use for source validation of findings"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-review"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

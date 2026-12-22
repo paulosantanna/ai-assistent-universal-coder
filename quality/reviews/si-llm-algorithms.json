@@ -1,6 +1,6 @@
 {
   "skill": "si-llm-algorithms",
-  "package_hash": "6c13e2de97ce951d4909e358a1f9924e358085a9927a2e614be9f1da07f089ca",
+  "package_hash": "5ef001c55b2b18eefaefaf442ba22ddd3bd2f7b99228e999e9ce0d2802ef9a1d",
   "positive_triggers": [
     "from-scratch LLM algorithms",
     "Transformer",
@@ -13,13 +13,13 @@
   ],
   "source": {
     "repository": "workspace",
-    "date": "2026-12-12",
+    "date": "2026-12-22",
     "path": "00_skills/(development)/si-llm-algorithms"
   },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
 }

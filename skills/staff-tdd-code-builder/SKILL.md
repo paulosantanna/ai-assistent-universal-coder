@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [staff-tdd-code-builder](../../00_skills/(development)/staff-tdd-code-builder/SKILL.md).

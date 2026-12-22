@@ -1,0 +1,25 @@
+{
+  "skill": "solo-founder-gtm",
+  "package_hash": "4dbd8195c1d92457f27df315435abd0ec8469ded4011e6bfd2ff8bede113f4bf",
+  "positive_triggers": [
+    "GTM playbook for solo founders",
+    "AI agent team",
+    "revenue stages"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/solo-founder-gtm"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

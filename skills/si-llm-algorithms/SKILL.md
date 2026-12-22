@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # si-llm-algorithms
 
 Read and follow `00_skills/(development)/si-llm-algorithms/SKILL.md` and its relevant local modules.

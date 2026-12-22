@@ -1,0 +1,25 @@
+{
+  "skill": "decomposition-planning-roadmap",
+  "package_hash": "e958449e52af97dc3d2de30f70f5f7c5da8ffa1a93d48da8bafac2388f5c2122",
+  "positive_triggers": [
+    "Create decomposition plans",
+    "migration roadmaps for splitting monoliths",
+    "Use for extraction order"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/decomposition-planning-roadmap"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

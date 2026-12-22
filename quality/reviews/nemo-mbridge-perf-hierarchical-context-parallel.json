@@ -1,6 +1,6 @@
 {
   "skill": "nemo-mbridge-perf-hierarchical-context-parallel",
-  "package_hash": "01c9257a1297f7e29352b3c68b96cdac65336716d58d3da50fa572e05701c189",
+  "package_hash": "2070b0549e80b4a9b7e7f83f4476fe49a83d8e17dfe947ca5cdfa4c55f064cdd",
   "positive_triggers": [
     "hierarchical context parallel",
     "context parallel",
@@ -11,13 +11,17 @@
     "TP overlap",
     "lint"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(distributed-training)/nemo-mbridge-perf-hierarchical-context-parallel"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

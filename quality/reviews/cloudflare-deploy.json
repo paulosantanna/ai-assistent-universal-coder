@@ -1,0 +1,25 @@
+{
+  "skill": "cloudflare-deploy",
+  "package_hash": "dcfaa96516e89c9e01bc36e2fc9c8c858fd9315bc5f7a6fa3896779fd2a9bbf7",
+  "positive_triggers": [
+    "Deploy apps",
+    "infrastructure to Cloudflare (Workers",
+    "Use to deploy"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(cloud)/cloudflare-deploy"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

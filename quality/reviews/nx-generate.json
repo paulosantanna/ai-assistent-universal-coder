@@ -1,0 +1,25 @@
+{
+  "skill": "nx-generate",
+  "package_hash": "381366e0a726e4f9078b51b6d293bde5ad0b027a7b3f20fbfe9f95f79f580ef1",
+  "positive_triggers": [
+    "Scaffold code with Nx generators",
+    "projects",
+    "libraries"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/nx-generate"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

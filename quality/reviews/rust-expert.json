@@ -1,0 +1,25 @@
+{
+  "skill": "rust-expert",
+  "package_hash": "e31d8e77d9183754d87af03313d35c26ab69fda82792f704a0b99a211a3e76f8",
+  "positive_triggers": [
+    "Implement",
+    "diagnose",
+    "modernize"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/rust-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

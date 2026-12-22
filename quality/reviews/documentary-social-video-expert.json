@@ -1,0 +1,25 @@
+{
+  "skill": "documentary-social-video-expert",
+  "package_hash": "69d8a13038d4d45c28b327d29b02a9c0200c725522d04f4c4f0f5edfd8a2900c",
+  "positive_triggers": [
+    "Publication pack",
+    "chapters",
+    "thumbnails"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/documentary-social-video-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

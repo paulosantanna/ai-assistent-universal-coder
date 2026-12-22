@@ -1,6 +1,6 @@
 {
   "skill": "nv-segment-ct-finetune",
-  "package_hash": "0b024fae1790e7705c3da9bd3b72028ffd1fbab6c790bc19aa4458af842c63c0",
+  "package_hash": "48a1d3fbb6b3d401e69db29787f73f5b76e1cc3deb8893287d8ea42d3e9e50f2",
   "positive_triggers": [
     "ct segmentation",
     "VISTA3D",
@@ -11,13 +11,17 @@
     "diagnosis",
     "Megatron training"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(clinical-ai)/nv-segment-ct-finetune"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

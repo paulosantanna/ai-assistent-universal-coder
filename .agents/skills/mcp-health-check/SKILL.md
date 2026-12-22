@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # mcp-health-check
 
 Read and follow `00_skills/(tooling)/mcp-health-check/SKILL.md` and its relevant local modules.

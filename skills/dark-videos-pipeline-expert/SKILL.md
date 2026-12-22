@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [dark-videos-pipeline-expert](../../00_skills/(development)/dark-videos-pipeline-expert/SKILL.md).

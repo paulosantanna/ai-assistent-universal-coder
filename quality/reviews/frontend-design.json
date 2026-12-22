@@ -1,0 +1,25 @@
+{
+  "skill": "frontend-design",
+  "package_hash": "19fe387b628354eae0269ef2af5c615b8c98635a7893234d4b49bfa9b7517bff",
+  "positive_triggers": [
+    "Create distinctive production UIs",
+    "avoiding generic AI looks",
+    "Use for pages"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(design)/frontend-design"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

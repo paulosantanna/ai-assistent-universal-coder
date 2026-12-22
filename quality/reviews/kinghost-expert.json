@@ -1,0 +1,25 @@
+{
+  "skill": "kinghost-expert",
+  "package_hash": "fd21d66bbe2881d8ca62c9fec1df178521485fb5c4b22dd4fb34d09929155049",
+  "positive_triggers": [
+    "KingHost hosting super-skill",
+    "FTP/SSH publish",
+    "WordPress"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(cloud)/kinghost-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

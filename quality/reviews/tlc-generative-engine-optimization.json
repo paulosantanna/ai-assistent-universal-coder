@@ -1,0 +1,25 @@
+{
+  "skill": "tlc-generative-engine-optimization",
+  "package_hash": "3fe2a661805d4219f322fdf55b4393602eb8d9f199d4c8f40489add884af5b3e",
+  "positive_triggers": [
+    "Make pages citable by AI answer engines (GEO)",
+    "llms.txt",
+    "structure"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/tlc-generative-engine-optimization"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

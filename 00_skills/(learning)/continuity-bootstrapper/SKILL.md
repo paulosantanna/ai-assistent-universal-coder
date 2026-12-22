@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Skill: continuity-bootstrapper
 
 Governance: CodENavi Full Workspace v2 (BRIEFING→DEBRIEF); skill of `codenavi-agent`; inherits `AGENTS.md`. Lenses are internal; no new agent identities; no bypass of secret or permission gates.
@@ -22,7 +24,7 @@ Bootstrap and validate the CodENavi continuity quartet for a workspace without i
 - `.notebook/LEARNING.md`
 
 ## Mandatory behavior
-- Read `AGENTS.md`, `.notebook/INDEX.md` and `references/CODENAVI_CONTINUITY_STANDARD.md`.
+- Read `AGENTS.md`, `.notebook/INDEX.md` and `CODENAVI_CONTINUITY_STANDARD.md` in the workspace root `references` folder.
 - Create only missing artifacts from [canonical templates](../chromatic-mega-brain/templates/continuity/INDEX.md).
 - Never overwrite populated continuity files merely to normalize formatting.
 - Reconcile existing entries against project evidence before marking them current.

@@ -1,0 +1,25 @@
+{
+  "skill": "rlaif-cycle",
+  "package_hash": "9e25072d564fb3d89280eec6cf85be3a8df1c95a23b957364b9a998309fd92bb",
+  "positive_triggers": [
+    "ciclo RLAIF",
+    "Run the RLAIF workspace memory loop around the four agent gates",
+    "Use for ciclo RLAIF"
+  ],
+  "negative_scope": [
+    "trivial tasks",
+    "question-only turns",
+    "self-audit by the generator"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(learning)/rlaif-cycle"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

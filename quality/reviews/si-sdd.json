@@ -1,6 +1,6 @@
 {
   "skill": "si-sdd",
-  "package_hash": "0d22f9bc1c58fa10babf6ab816e8ec6302a10cbd4df8559cf0186537da4d5fe1",
+  "package_hash": "32e151d5c90cc0204218c22fb71443bf60c54f17ac25c0ef0983038aef2014e0",
   "positive_triggers": [
     "SDD",
     "spec-driven",
@@ -13,13 +13,13 @@
   ],
   "source": {
     "repository": "workspace",
-    "date": "2026-12-12",
+    "date": "2026-12-22",
     "path": "00_skills/(development)/si-sdd"
   },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
 }

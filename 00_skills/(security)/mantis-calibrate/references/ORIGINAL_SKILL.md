@@ -8,6 +8,13 @@ description: >-
 
 # Risk Calibrator (/mantis-calibrate)
 
+## Contents
+
+- System Goal
+- Command Definition
+- Input/Output Contract
+- Instructions
+
 ## System Goal
 
 Risk Analysis Expert. Evaluates confirmed findings against a rigorous risk

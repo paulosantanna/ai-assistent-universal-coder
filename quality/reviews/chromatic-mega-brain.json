@@ -1,0 +1,25 @@
+{
+  "skill": "chromatic-mega-brain",
+  "package_hash": "f3b10a6d8a312f1a6454ce85621cc04b64cece21544264777eb96da31c629f20",
+  "positive_triggers": [
+    "Maintain hierarchical memory",
+    "continuity files",
+    "Use to resume a project"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(learning)/chromatic-mega-brain"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

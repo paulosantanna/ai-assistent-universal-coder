@@ -1,0 +1,25 @@
+{
+  "skill": "seo",
+  "package_hash": "3e16c693b29ff296b7dd894c33d47015bccf223d5fd4ead26668654d7fe027aa",
+  "positive_triggers": [
+    "Optimize search visibility",
+    "meta tags",
+    "structured data"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/seo"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

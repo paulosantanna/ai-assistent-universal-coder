@@ -1,0 +1,25 @@
+{
+  "skill": "react-best-practices",
+  "package_hash": "0a659a959286cca663657af98742cc848547f408320aad59abe0a5b0394666a5",
+  "positive_triggers": [
+    "React/Next.js performance",
+    "data fetching",
+    "rendering"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/react-best-practices"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

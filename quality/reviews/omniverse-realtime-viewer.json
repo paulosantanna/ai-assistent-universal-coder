@@ -1,6 +1,6 @@
 {
   "skill": "omniverse-realtime-viewer",
-  "package_hash": "1d76c61007a68740f2cd3482cd80f880c73c533a56eaee7c0b4fce9594ef250f",
+  "package_hash": "2a9d0299097f690857568d3d40510f9a323e85d892e8b2066cc804e277d6ecd1",
   "positive_triggers": [
     "realtime viewer",
     "XR",
@@ -11,13 +11,17 @@
     "NuRec training",
     "video analytics search"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(physical-ai)/omniverse-realtime-viewer"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

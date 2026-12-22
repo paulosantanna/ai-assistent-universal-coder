@@ -1,0 +1,25 @@
+{
+  "skill": "modular-design-principles",
+  "package_hash": "f72fb59aac38c7688db61480cb17866ba8a3cd2a678c8c3633caeea32ef2c572",
+  "positive_triggers": [
+    "Modular design principles",
+    "bounded contexts",
+    "boundaries"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/modular-design-principles"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

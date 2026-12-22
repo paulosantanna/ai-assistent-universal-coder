@@ -1,0 +1,25 @@
+{
+  "skill": "the-judge",
+  "package_hash": "98c36e83b65c84af918bd3816fc5de0e415f6f7caec24f817d9bd1c8198b6f61",
+  "positive_triggers": [
+    "Evidence-first PR judge",
+    "repo checks",
+    "correctness"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/the-judge"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

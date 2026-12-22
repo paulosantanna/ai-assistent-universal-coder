@@ -1,0 +1,25 @@
+{
+  "skill": "evidence-cache-auditor",
+  "package_hash": "84fda96a9f3f56864fb8912c3a7a549dda1c932af7a089493f2f4ef0e5e6d82f",
+  "positive_triggers": [
+    "Audit evidence cache keys",
+    "invalidation",
+    "stale-cache risks"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/evidence-cache-auditor"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # devops-pipeline-engineering
 
 Read and follow `00_skills/(cloud)/devops-pipeline-engineering/SKILL.md` and its relevant local modules.

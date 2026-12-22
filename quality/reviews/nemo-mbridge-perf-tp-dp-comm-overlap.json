@@ -1,23 +1,27 @@
 {
   "skill": "nemo-mbridge-perf-tp-dp-comm-overlap",
-  "package_hash": "a75652f96f4715d7d360d35410bb268d110d88bc579d539ee83f241d9d95a60c",
+  "package_hash": "c57f2fd8281ef02d0484245f5e2954768b617157ff3791b0ed3ee9654da80c77",
   "positive_triggers": [
-    "comm overlap",
-    "TP",
-    "PP"
+    "Enable one tensor",
+    "pipeline communication-overlap setting that the checkout still implements",
+    "Use when asked to overlap TP"
   ],
   "negative_scope": [
     "CUDA graphs",
     "CPU offload",
     "lint"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(distributed-training)/nemo-mbridge-perf-tp-dp-comm-overlap"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

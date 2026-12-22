@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # tlc-spec-lean
 
 Read and follow `00_skills/(development)/tlc-spec-lean/SKILL.md` and its relevant local modules.

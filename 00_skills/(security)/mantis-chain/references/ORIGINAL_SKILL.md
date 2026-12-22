@@ -8,6 +8,13 @@ description: >-
 
 # Vulnerability Chainer (/mantis-chain)
 
+## Contents
+
+- System Goal
+- Command Definition
+- Input/Output Contract
+- Instructions
+
 ## System Goal
 
 Exploit Chain Architect. Analyzes isolated, individually-validated security

@@ -1,0 +1,25 @@
+{
+  "skill": "bm25-expert",
+  "package_hash": "cbdf0238dc596cd88c13da8e8026e34f4d9b89985acd987c6e704e2e1bae5b35",
+  "positive_triggers": [
+    "evaluate BM25",
+    "hybrid lexical retrieval",
+    "Use for BM25"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/bm25-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

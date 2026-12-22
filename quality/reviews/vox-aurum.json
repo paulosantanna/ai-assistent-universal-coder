@@ -1,0 +1,25 @@
+{
+  "skill": "vox-aurum",
+  "package_hash": "073bfb5a520c91391eeb841eb55910761e6b8fb371a40668a324a5bcc3d253ba",
+  "positive_triggers": [
+    "Transcribe authorized bare audio offline with local Whisper",
+    "Use for offline transcription",
+    "Transcribe"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/vox-aurum"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

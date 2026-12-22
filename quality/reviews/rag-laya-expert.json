@@ -1,10 +1,10 @@
 {
   "skill": "rag-laya-expert",
-  "package_hash": "6433554aadd8641775d263eb9f21ba6dfe569325a92a5d87e69766b91241d462",
+  "package_hash": "13eaa3a389d0adeca63ca7bb5f6f18ae6fcc2ec47a8f98ab8ac483f5fdc60708",
   "positive_triggers": [
-    "RAG-Laya-expert",
-    "RAG com Laya",
-    "GraphRAG com Laya"
+    "Orchestrate evaluated RAG",
+    "GraphRAG with Laya decisions",
+    "Use for RAG"
   ],
   "negative_scope": [
     "standalone graph drawing",
@@ -14,9 +14,9 @@
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; not measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Runtime test evidence is reported separately; no enterprise accuracy claim",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {
@@ -45,5 +45,10 @@
       "verification": "references/evaluation.md plus runtime README/verification ledger; no generalized enterprise score"
     },
     "limit": "Diagnostic instruction-quality rubric; no measured routing accuracy or deployment authorization"
+  },
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/rag-laya-expert"
   }
 }

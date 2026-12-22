@@ -1,0 +1,25 @@
+{
+  "skill": "java-11-expert",
+  "package_hash": "e11d816a39e885b7219b5c5094dc03678c78972b85fa9117ee18d464ba44a5c1",
+  "positive_triggers": [
+    "modernize Java 11 systems with Java 8-to-11 compatibility analysis",
+    "Use for Java 11 work",
+    "Build"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/java-11-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

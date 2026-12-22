@@ -1,0 +1,25 @@
+{
+  "skill": "fable-loop",
+  "package_hash": "9d468a2e6e72c632ad414d648751c076487d42d711b7dedb7438a7ada3c66c64",
+  "positive_triggers": [
+    "Multi-stage workflow",
+    "evidence lenses",
+    "one plan"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/fable-loop"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

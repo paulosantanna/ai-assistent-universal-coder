@@ -9,6 +9,8 @@ metadata:
 disable-model-invocation: true
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # spec-driven-eval
 
 Read and follow `00_skills/(development)/spec-driven-eval/SKILL.md` and its relevant local modules.

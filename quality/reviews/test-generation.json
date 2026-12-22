@@ -1,0 +1,25 @@
+{
+  "skill": "test-generation",
+  "package_hash": "23ac1bebd8ae15019fac9f1e72b9753c7e96fc03cc4736dd33cd0f8e4d62e0df",
+  "positive_triggers": [
+    "Detect test gaps",
+    "generate proposed tests in a sandbox",
+    "Use for test generation"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/test-generation"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

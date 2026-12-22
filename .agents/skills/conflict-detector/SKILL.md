@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # conflict-detector
 
 Read and follow `00_skills/(tooling)/conflict-detector/SKILL.md` and its relevant local modules.

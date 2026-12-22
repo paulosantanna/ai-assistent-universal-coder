@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [mcp-risk-controller](../../00_skills/(tooling)/mcp-risk-controller/SKILL.md).

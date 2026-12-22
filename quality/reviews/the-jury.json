@@ -1,0 +1,25 @@
+{
+  "skill": "the-jury",
+  "package_hash": "26ce3f65110202ba5141af79ae53a063adb4c0c38f409bc998f629b1c0e29486",
+  "positive_triggers": [
+    "Tally a verdict on a decidable question through 3",
+    "5 orthogonal lenses",
+    "Use for decision panels"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(decision-making)/the-jury"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -1,0 +1,25 @@
+{
+  "skill": "whatsapp-simulator",
+  "package_hash": "7cbfc7b6090acca9d8eb397fb57f5eeba1645f5da738a83f5b9c733c66419bf3",
+  "positive_triggers": [
+    "Generate synthetic WhatsApp-style conversation fixtures for testing",
+    "Use for chat fixtures",
+    "Generate"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/whatsapp-simulator"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -1,23 +1,27 @@
 {
   "skill": "tilegym-adding-cutile-kernel",
-  "package_hash": "5f29abb4cddd8a238997e91fd7724787dc1f7203e17077a190e269738515e3ad",
+  "package_hash": "2ffd561b240c99434dab6c03dc0a894be541ad97aa9825f889a37d43d93caeeb",
   "positive_triggers": [
-    "cuTile",
-    "tilegym",
-    "kernel"
+    "Register",
+    "implement",
+    "test one new cuTile operator in TileGym"
   ],
   "negative_scope": [
     "cuDF dataframes",
     "DALI pipelines",
     "Megatron training"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gpu-data)/tilegym-adding-cutile-kernel"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

@@ -11,6 +11,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # sales-motion-design
 
 Read and follow `00_skills/(gtm)/sales-motion-design/SKILL.md` and its relevant local modules.

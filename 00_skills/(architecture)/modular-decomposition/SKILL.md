@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Modular Decomposition
 
 Governance: CodENavi Full Workspace v2 (BRIEFING→DEBRIEF); skill of `codenavi-agent`; inherits `AGENTS.md`. Lenses are internal; no new agent identities; no bypass of secret or permission gates.
@@ -30,7 +32,7 @@ If the user only wants **extraction order, phases, or migration roadmap** after 
 2. **Order:** Run patterns **1 → 2 → 3 → 4 → 5** in that order. Do not skip a step unless the user explicitly limits scope; if they do, state which patterns were skipped and how that limits later conclusions.
 3. **Load references:** For each pattern, open the matching `references/pattern-NN-*.md` file and follow its instructions. Use the optional `*-quick-reference.md` for the same number when a short checklist is enough.
 4. **Carry context forward:** Reuse outputs from earlier patterns in later ones (e.g. component inventory from Pattern 1 informs coupling in 4 and grouping in 5). Reference concrete paths, modules, or tables from previous steps.
-5. **Domain language (Pattern 5):** If subdomains or bounded contexts need grounding beyond structure, read `references/domain-analysis.md` **before or alongside** Pattern 5. Optionally open `references/domain-analysis-quick-reference.md` or `references/domain-analysis-examples.md` for condensed rules or illustrations.
+5. **Domain language (Pattern 5):** If subdomains or bounded contexts need grounding beyond structure, read `references/tlc/references/domain-analysis.md` **before or alongside** Pattern 5. Optionally open that skill's quick reference or examples for condensed rules or illustrations.
 6. **Deliver:** Produce clear, actionable findings per pattern or one consolidated report—always tied to evidence from the repository (files, dependencies, metrics), not generic advice.
 
 ### Usage examples
@@ -56,23 +58,23 @@ Agent: If no prior inventory exists in the thread, either run Pattern 1 briefly 
 ```
 User: "Map bounded contexts and language, then group components into domains."
 
-Agent: Read references/domain-analysis.md (and optional quick reference/examples) in parallel with or immediately before Pattern 5; align Pattern 5 groupings with linguistic boundaries where evidence supports it.
+Agent: Read `references/tlc/references/domain-analysis.md` (and its optional quick reference/examples) in parallel with or immediately before Pattern 5; align Pattern 5 groupings with linguistic boundaries where evidence supports it.
 ```
 
 ## Prerequisites
 
 - Complete **Pattern N** before starting Pattern N+1 unless the user explicitly narrows scope. Later patterns depend on earlier results (for example, inventory and structure inform coupling and grouping).
-- If business vocabulary, subdomains, or bounded contexts are uncertain, use `references/domain-analysis.md` **before or alongside Pattern 5** (see Bounded contexts below).
+- If business vocabulary, subdomains, or bounded contexts are uncertain, use `references/tlc/references/domain-analysis.md` **before or alongside Pattern 5** (see Bounded contexts below).
 
 ## Ordered workflow (Patterns 1–5)
 
 | Step | Pattern | Primary reference |
 | ---- | ---------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| 1 | Identify and size components | `references/pattern-01-identify-and-size.md` (optional: `pattern-01-identify-and-size-quick-reference.md`) |
-| 2 | Common domain detection | `references/pattern-02-common-domain.md` (optional: `pattern-02-common-domain-quick-reference.md`) |
-| 3 | Flattening / hierarchy | `references/pattern-03-flattening.md` (optional: `pattern-03-flattening-quick-reference.md`) |
-| 4 | Coupling analysis | `references/pattern-04-coupling.md` |
-| 5 | Domain identification and grouping | `references/pattern-05-domain-grouping.md` (optional: `pattern-05-domain-grouping-quick-reference.md`) |
+| 1 | Identify and size components | `references/tlc/references/pattern-01-identify-and-size.md` (optional: `pattern-01-identify-and-size-quick-reference.md`) |
+| 2 | Common domain detection | `references/tlc/references/pattern-02-common-domain.md` (optional: `pattern-02-common-domain-quick-reference.md`) |
+| 3 | Flattening / hierarchy | `references/tlc/references/pattern-03-flattening.md` (optional: `pattern-03-flattening-quick-reference.md`) |
+| 4 | Coupling analysis | `references/tlc/references/pattern-04-coupling.md` |
+| 5 | Domain identification and grouping | `references/tlc/references/pattern-05-domain-grouping.md` (optional: `pattern-05-domain-grouping-quick-reference.md`) |
 
 ## Pattern 6 — planning and extraction
 
@@ -82,7 +84,7 @@ Agent: Read references/domain-analysis.md (and optional quick reference/examples
 
 - **Patterns 1–4** focus on **structural** inventory, duplication, hierarchy, and **coupling** between parts of the codebase.
 - **Pattern 5** produces **candidate** groupings aligned with **solution-space** boundaries (which components belong together as services).
-- **Strategic DDD** (subdomains, bounded contexts, ubiquitous language) is covered in `references/domain-analysis.md`, with optional `domain-analysis-quick-reference.md` and `domain-analysis-examples.md`. Use it when you need to validate or refine boundaries against business language, not only folder structure.
+- **Strategic DDD** (subdomains, bounded contexts, ubiquitous language) is covered in `references/tlc/references/domain-analysis.md`, with its optional quick reference and examples. Use it when you need to validate or refine boundaries against business language, not only folder structure.
 
 ## TLC source
 

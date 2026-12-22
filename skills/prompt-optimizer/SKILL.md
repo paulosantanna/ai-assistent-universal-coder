@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [prompt-optimizer](../../00_skills/(tooling)/prompt-optimizer/SKILL.md).

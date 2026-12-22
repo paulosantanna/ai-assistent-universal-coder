@@ -1,23 +1,27 @@
 {
   "skill": "digital-health-clinical-asr-finetune",
-  "package_hash": "76a3c85253a3e816612017f6cf097369d78cd6eb89822663dd2855031d21433a",
+  "package_hash": "efdd4396fdc574cd26d278d32a6ca7f356fa585c48e87aa60d5efb11adfdd0a5",
   "positive_triggers": [
-    "clinical asr finetune",
-    "Parakeet",
-    "KER"
+    "Run stock NeMo SFT on Parakeet TDT v2 only after a KER gate",
+    "explicit GPU cost confirmation",
+    "Use when asked for clinical ASR fine-tuning once KER stays high"
   ],
   "negative_scope": [
     "setup",
     "first-pass scoring",
     "generic word boosting"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(clinical-ai)/digital-health-clinical-asr-finetune"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

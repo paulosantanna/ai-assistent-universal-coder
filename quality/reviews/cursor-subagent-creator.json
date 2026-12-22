@@ -1,0 +1,25 @@
+{
+  "skill": "cursor-subagent-creator",
+  "package_hash": "b622bda119f48602ae1fc88d15e99bc0f93fbbebf54e2fb1ed4fd69bd2c16d47",
+  "positive_triggers": [
+    "Design Cursor work units",
+    "isolated workflows",
+    "verifiers"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(creation)/cursor-subagent-creator"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

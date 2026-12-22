@@ -1,0 +1,25 @@
+{
+  "skill": "production-deployment-planner",
+  "package_hash": "7bbea4b17209e73b818c096169442c0b512095e0050c661601b6d1435041d0f2",
+  "positive_triggers": [
+    "Plan production packaging",
+    "deployment",
+    "observability"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(cloud)/production-deployment-planner"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

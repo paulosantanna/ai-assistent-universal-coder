@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [approval-governance-auditor](../../00_skills/(security)/approval-governance-auditor/SKILL.md).

@@ -1,6 +1,6 @@
 {
   "skill": "nemo-mbridge-perf-parallelism-strategies",
-  "package_hash": "220a4dbc71e2b7317f5ed3966a76f0540b2ad6999afa24083ad5c11d6554e4d9",
+  "package_hash": "ea427998b8d71e04fef80b6faea0bca0b56c69a768d8686edd6ac931a9fb8f41",
   "positive_triggers": [
     "parallelism strategies",
     "TP",
@@ -11,13 +11,17 @@
     "CUDA graph enablement",
     "Slurm script conversion"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(distributed-training)/nemo-mbridge-perf-parallelism-strategies"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

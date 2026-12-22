@@ -1,0 +1,25 @@
+{
+  "skill": "specs",
+  "package_hash": "f93eb27d07f0d2d4e67b39bed515470f1f0a7dbbe932458decf28d067ffbe03c",
+  "positive_triggers": [
+    "Require a spec before implementation",
+    "Use for pre-implementation contracts",
+    "Require"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/specs"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

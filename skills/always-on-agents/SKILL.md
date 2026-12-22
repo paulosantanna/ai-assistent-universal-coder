@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # always-on-agents
 
 Read and follow `00_skills/(tooling)/always-on-agents/SKILL.md` and its relevant local modules.

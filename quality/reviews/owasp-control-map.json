@@ -1,6 +1,6 @@
 {
   "skill": "owasp-control-map",
-  "package_hash": "3af9ea70c01e1883eb8c58aa73eea886a18aa737e44922f5f63d775de7e4e126",
+  "package_hash": "2380c4c069c7d5ffeb7080be774624faebb6e64c02d0c15e8c5079e1654cd6ed",
   "positive_triggers": [
     "Route an OWASP review",
     "revisão OWASP",
@@ -13,13 +13,13 @@
   ],
   "source": {
     "repository": "workspace",
-    "date": "2026-12-10",
+    "date": "2026-12-22",
     "path": "00_skills/(security)/owasp-control-map"
   },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy. Helper behavior tests were executed where a script exists."
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
 }

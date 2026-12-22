@@ -1,0 +1,25 @@
+{
+  "skill": "ai-pricing",
+  "package_hash": "d6e81cd6816e9e3cbb2252640a2efd062b16975a439e263b47d0d9dcd23c07a7",
+  "positive_triggers": [
+    "Price AI products",
+    "charge metric",
+    "packaging"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/ai-pricing"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

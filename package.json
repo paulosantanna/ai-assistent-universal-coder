@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "next": "16.5.1"
+    "next": "^16.5.3"
   },
   "engines": {
     "node": ">=26"

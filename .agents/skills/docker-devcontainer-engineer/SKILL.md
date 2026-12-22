@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # docker-devcontainer-engineer
 
 Read and follow `00_skills/(cloud)/docker-devcontainer-engineer/SKILL.md` and its relevant local modules.

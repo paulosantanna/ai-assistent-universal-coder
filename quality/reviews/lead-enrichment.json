@@ -1,0 +1,25 @@
+{
+  "skill": "lead-enrichment",
+  "package_hash": "51534d75de85e84950c6cde33571f29216d0c3c6cabe01095ae1d98d4bd1c890",
+  "positive_triggers": [
+    "Lead enrichment waterfalls",
+    "ICP scoring",
+    "contact verification (Clay"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/lead-enrichment"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

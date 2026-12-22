@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [anti-hallucination-evaluator](../../00_skills/(quality)/anti-hallucination-evaluator/SKILL.md).

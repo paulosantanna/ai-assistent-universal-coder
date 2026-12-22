@@ -8,6 +8,8 @@ metadata:
   owner_agent: "codenavi-agent"
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # security-best-practices
 
 Read and follow `00_skills/(security)/security-best-practices/SKILL.md` and its relevant local modules.

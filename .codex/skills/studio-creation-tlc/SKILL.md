@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # studio-creation-tlc
 
 Read and follow `00_skills/(tooling)/studio-creation-tlc/SKILL.md` and its relevant local modules.

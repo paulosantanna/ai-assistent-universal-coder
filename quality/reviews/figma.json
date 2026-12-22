@@ -1,0 +1,25 @@
+{
+  "skill": "figma",
+  "positive_triggers": [
+    "Fetch Figma context",
+    "screenshots",
+    "assets via MCP"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "package_hash": "7eb68a933f8bddd54e25e5a6fdd6374d93ab066dce000fb9e4ee6ed3132cbc94",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(design)/figma"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # nx-run-tasks
 
 Read and follow `00_skills/(tooling)/nx-run-tasks/SKILL.md` and its relevant local modules.

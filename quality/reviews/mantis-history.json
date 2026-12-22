@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-history",
+  "package_hash": "3bb697f177c5c90b111b9cabaf3d671c2068f776731e77be5d537cfe98c16e83",
+  "positive_triggers": [
+    "Mine VCS history for past vulnerabilities",
+    "Use as first Mantis pre-processing step",
+    "history"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-history"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

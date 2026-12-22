@@ -11,6 +11,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # partner-affiliate
 
 Read and follow `00_skills/(gtm)/partner-affiliate/SKILL.md` and its relevant local modules.

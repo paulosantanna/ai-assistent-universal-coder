@@ -1,0 +1,25 @@
+{
+  "skill": "ai-ugc-ads",
+  "package_hash": "3404562541bcad324454457949e33aa4e88e27ba99a0b3c862ef4ecbfef798ed",
+  "positive_triggers": [
+    "UGC ad campaigns",
+    "creator recruitment",
+    "AI UGC content"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/ai-ugc-ads"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

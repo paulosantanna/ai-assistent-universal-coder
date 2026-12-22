@@ -1,0 +1,25 @@
+{
+  "skill": "dependency-analyzer",
+  "package_hash": "3b257a21b28d98e2afd34984ae167b9b2fb193d6f3e57f85f38be2e6ec560a4f",
+  "positive_triggers": [
+    "Analyze dependencies",
+    "upgrade candidates",
+    "compatibility"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/dependency-analyzer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

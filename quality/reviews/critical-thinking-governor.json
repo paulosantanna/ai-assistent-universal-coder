@@ -1,0 +1,25 @@
+{
+  "skill": "critical-thinking-governor",
+  "package_hash": "9f5577cd6bef5a908e3d62bf01d0dd817c1d944a7c950d8f0ef6a1b568216055",
+  "positive_triggers": [
+    "Governs AEOS runs with 20 internal critical-thinking lenses",
+    "never agent identities",
+    "Use for critical review"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/critical-thinking-governor"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

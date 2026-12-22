@@ -1,0 +1,25 @@
+{
+  "skill": "python-ai-productionizer",
+  "package_hash": "0f1163aaf6c528c799fe9aaf67f7a79deb7ebae0e1a50265a476a4fa78df0a24",
+  "positive_triggers": [
+    "Analyze Python AI/RAG systems for production readiness",
+    "Use for Python AI productionization",
+    "Analyze"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/python-ai-productionizer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

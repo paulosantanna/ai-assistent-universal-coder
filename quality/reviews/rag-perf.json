@@ -1,6 +1,6 @@
 {
   "skill": "rag-perf",
-  "package_hash": "743370f7bbbee6c3e99fd14ad8780ebbf1cc3f1bb332d3444c23693df6d18290",
+  "package_hash": "3f835132c015f858126a075a43a4b5f274213c3fc54f734e29e876cfb9f7afb7",
   "positive_triggers": [
     "rag perf",
     "latency",
@@ -11,13 +11,17 @@
     "blueprint deploy",
     "clinical ASR"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(rag-systems)/rag-perf"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

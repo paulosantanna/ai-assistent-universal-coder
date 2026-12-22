@@ -1,0 +1,25 @@
+{
+  "skill": "approval-requester",
+  "package_hash": "c03cb480a10df3f616578c44a4d3dfe7a03dd7300031820e823dde8b45538b72",
+  "positive_triggers": [
+    "Determine approvals",
+    "create requests",
+    "track status"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/approval-requester"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

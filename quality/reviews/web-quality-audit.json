@@ -1,0 +1,25 @@
+{
+  "skill": "web-quality-audit",
+  "package_hash": "6d8f0a0f93dbcc453574244bcfa9e50bf84e1fa23cfe42694a05e9c7f99e77be",
+  "positive_triggers": [
+    "Multi-area web audit",
+    "performance",
+    "accessibility"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/web-quality-audit"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

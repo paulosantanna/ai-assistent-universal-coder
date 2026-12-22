@@ -1,0 +1,25 @@
+{
+  "skill": "tool-router-audit",
+  "package_hash": "f6685bceb1ba2c424207b403d5f57a8620c8fee50924d6f96a82491b83843922",
+  "positive_triggers": [
+    "Audit whether AEOS code",
+    "playbooks enforce Tool Router for external actions",
+    "Use for Tool Router audits"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/tool-router-audit"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

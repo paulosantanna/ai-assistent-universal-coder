@@ -1,0 +1,25 @@
+{
+  "skill": "partner-affiliate",
+  "package_hash": "73b804b009e634cbdca9a031bebf8df0229b578de04af3721b98e8136a8d867f",
+  "positive_triggers": [
+    "Design partner",
+    "affiliate programs",
+    "recruitment"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/partner-affiliate"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

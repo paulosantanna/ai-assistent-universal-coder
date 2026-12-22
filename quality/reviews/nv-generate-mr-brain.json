@@ -1,6 +1,6 @@
 {
   "skill": "nv-generate-mr-brain",
-  "package_hash": "7596386129c95947ed284d2fb7ac879a0541eef4dae100319fa2d2cf37066e58",
+  "package_hash": "761be415da5f6082d2844a3eb428760e270db738088ee802688518ddda9d3c78",
   "positive_triggers": [
     "mr brain",
     "synthetic",
@@ -11,13 +11,17 @@
     "CT segmentation",
     "real PHI training approval"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(clinical-ai)/nv-generate-mr-brain"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

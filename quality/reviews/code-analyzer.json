@@ -1,0 +1,25 @@
+{
+  "skill": "code-analyzer",
+  "package_hash": "2d02accc9f9ec9359e05bc37aab839b5b3b11ed3c179c341d1e605b9745b0df7",
+  "positive_triggers": [
+    "Analyze change impact",
+    "risks in code",
+    "Use for proposed changes"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(mapping)/code-analyzer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

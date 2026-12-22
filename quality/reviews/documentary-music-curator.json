@@ -1,0 +1,25 @@
+{
+  "skill": "documentary-music-curator",
+  "package_hash": "234ddbfbea5b97fc42d4afd58abb8c221d73d642e5d1aa67728695b1b425fbf9",
+  "positive_triggers": [
+    "Select calm documentary music with verified license",
+    "no Content ID risk",
+    "Use for track licensing"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/documentary-music-curator"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [mcp-poisoning-evaluator](../../00_skills/(security)/mcp-poisoning-evaluator/SKILL.md).

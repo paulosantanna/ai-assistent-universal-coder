@@ -1,0 +1,25 @@
+{
+  "skill": "paid-creative-ai",
+  "package_hash": "2b3adafe0bde72ad70ff997ea0c075cf727cf5a57982c2373cc812abb11e8e47",
+  "positive_triggers": [
+    "AI paid ad creative",
+    "generation",
+    "Use for ad creative"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/paid-creative-ai"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

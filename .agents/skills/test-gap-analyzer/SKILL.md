@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # test-gap-analyzer
 
 Read and follow `00_skills/(quality)/test-gap-analyzer/SKILL.md` and its relevant local modules.

@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-researcher",
+  "package_hash": "11b323bad573c3b3eaac8b4125077c5dac8fa4b26571b5508f79675cfd727e90",
+  "positive_triggers": [
+    "Audit production source files per the review plan with static analysis",
+    "deep dives",
+    "Use when a plan exists"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-researcher"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

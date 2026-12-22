@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # python-rag-audit
 
 Read and follow `00_skills/(development)/python-rag-audit/SKILL.md` and its relevant local modules.

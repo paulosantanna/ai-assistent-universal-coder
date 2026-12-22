@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-reflect",
+  "package_hash": "587fae3fb3bed307f3a902a74ca64ebd8d76f17092f01b33d6add2f1377dda66",
+  "positive_triggers": [
+    "Extract learnings from finished review runs",
+    "successes",
+    "failures"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-reflect"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

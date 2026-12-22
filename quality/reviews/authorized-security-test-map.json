@@ -1,6 +1,6 @@
 {
   "skill": "authorized-security-test-map",
-  "package_hash": "756df88beb3ad730754d396080e2e6a84b2b596a6e65f83c135000100070442a",
+  "package_hash": "8ed1532530337ded199b0e22a7d5421a2f5e32628809ed23f39f22bdc43b9cbb",
   "positive_triggers": [
     "Map an authorized security test",
     "Use for pentest findings",
@@ -13,13 +13,13 @@
   ],
   "source": {
     "repository": "workspace",
-    "date": "2026-12-10",
+    "date": "2026-12-22",
     "path": "00_skills/(security)/authorized-security-test-map"
   },
   "verification": {
     "kind": "structural-and-syntax",
-    "runtime_evaluated": true,
-    "routing": "Static wording assessment; no measured trigger accuracy. Helper behavior tests were executed for the scoring scripts."
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
 }

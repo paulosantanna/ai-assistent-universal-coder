@@ -1,0 +1,25 @@
+{
+  "skill": "component-identification-sizing",
+  "package_hash": "bacb16bc1d29a0bab1edd5935560d0c88f78d355d430e11e58fda620b7eb25be",
+  "positive_triggers": [
+    "Map components",
+    "measure their size to pick what to extract first",
+    "Use for module sizing"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(architecture)/component-identification-sizing"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

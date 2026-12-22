@@ -7,6 +7,16 @@ description: Guide for creating AI subagents with isolated context for complex m
 
 This skill provides guidance for creating effective, agent-agnostic subagents.
 
+## Contents
+
+- What are Subagents?
+- Subagent Structure
+- Subagent Creation Process
+- Common Subagent Patterns
+- Best Practices
+- Quality Checklist
+- Output Messages
+
 ## What are Subagents?
 
 Subagents are specialized assistants that an AI agent can delegate tasks to. Characteristics:

@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [kubernetes-code-context-mapper](../../00_skills/(cloud)/kubernetes-code-context-mapper/SKILL.md).

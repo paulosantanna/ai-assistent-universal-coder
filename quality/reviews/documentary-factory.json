@@ -1,0 +1,25 @@
+{
+  "skill": "documentary-factory",
+  "package_hash": "31eaa98ad028b3d3f95335d44c0ff9fafefa21ad554eb14bee47810d70b374d7",
+  "positive_triggers": [
+    "Runs the documentary factory",
+    "six gated roles",
+    "a reject-restart loop"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/documentary-factory"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

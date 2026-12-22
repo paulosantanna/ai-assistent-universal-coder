@@ -1,0 +1,25 @@
+{
+  "skill": "evidence-integrity-engineer",
+  "package_hash": "0ed6c05abfca4c35780adf8f7279c17b5e3d6902dbdcd309151ce4b63620ec8b",
+  "positive_triggers": [
+    "Validate manifests",
+    "hash chains",
+    "tamper resistance"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/evidence-integrity-engineer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

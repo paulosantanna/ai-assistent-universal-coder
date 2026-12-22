@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # change-trace-auditor
 
 Read and follow `00_skills/(quality)/change-trace-auditor/SKILL.md` and its relevant local modules.

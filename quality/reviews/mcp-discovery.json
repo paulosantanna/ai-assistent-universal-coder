@@ -1,0 +1,25 @@
+{
+  "skill": "mcp-discovery",
+  "package_hash": "c8b22ca84e08365d3317cbd7d835fd1b0196cea057d16b0229688a3a0a72c1aa",
+  "positive_triggers": [
+    "Discover",
+    "validate MCP tools",
+    "capabilities against AEOS policies"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/mcp-discovery"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

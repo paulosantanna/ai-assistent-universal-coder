@@ -1,0 +1,25 @@
+{
+  "skill": "fable-judge",
+  "package_hash": "6dba7c77814aac4c5fb386c1ef6fb9f4a8b592f03cee8f99e474c2bd0012cd67",
+  "positive_triggers": [
+    "Adversarial verification of finished work",
+    "reruns checks",
+    "catches false claims"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/fable-judge"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

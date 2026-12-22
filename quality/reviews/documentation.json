@@ -1,0 +1,25 @@
+{
+  "skill": "documentation",
+  "package_hash": "b002ff02ce8c4454acfc86e4a03268211486d10d472501e68f9f2329a2e74d2c",
+  "positive_triggers": [
+    "Generate evidence-based documentation in a sandbox",
+    "Use for documentation requests",
+    "Generate"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/documentation"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

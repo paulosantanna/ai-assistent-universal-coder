@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # vss-ask-video
 
 Read and follow `00_skills/(video-analytics)/vss-ask-video/SKILL.md` and its relevant local modules.

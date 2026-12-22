@@ -2,6 +2,14 @@
 
 Complete configuration templates and options for Nx workspaces.
 
+## Contents
+
+- nx.json Configuration
+- Project Configuration
+- Module Boundary Rules
+- Remote Caching
+- Custom Generator Example
+
 ## nx.json Configuration
 
 Full nx.json template with all common options:

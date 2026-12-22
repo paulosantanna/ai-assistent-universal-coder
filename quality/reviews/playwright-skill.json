@@ -1,0 +1,25 @@
+{
+  "skill": "playwright-skill",
+  "package_hash": "5b80ec70f2cb2f5a5028827a76796f6592af40340ac3032aa934dc95bb23222d",
+  "positive_triggers": [
+    "Browser automation",
+    "E2E tests with Playwright",
+    "responsive checks"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(web-automation)/playwright-skill"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

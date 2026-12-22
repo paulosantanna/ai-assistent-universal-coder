@@ -1,0 +1,25 @@
+{
+  "skill": "kotlin-expert",
+  "package_hash": "3a2aa98e24a6ac0cc265321a3ceebaa5d15979cdd1c64427d65b4dcc9c274be6",
+  "positive_triggers": [
+    "implement Kotlin systems on the current stable release",
+    "Use for Kotlin work",
+    "Design"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/kotlin-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

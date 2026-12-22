@@ -1,0 +1,25 @@
+{
+  "skill": "positioning-icp",
+  "package_hash": "d247bac64ac2cd170651534292627454363fdc68ee84e80280d61bf163a5c081",
+  "positive_triggers": [
+    "ICP definition",
+    "market positioning",
+    "messaging"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/positioning-icp"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

@@ -1,6 +1,6 @@
 {
   "skill": "aws-security-posture-map",
-  "package_hash": "1813408c269fcfff596d76ae314a2a32ff32b73a26e6b9c68151c1d511a477b6",
+  "package_hash": "53b5c23ddf910fc797fcf882c3e00db835226331993aef81c01a47e5ac05b320",
   "positive_triggers": [
     "Map IAM, network exposure",
     "Use for AWS posture",
@@ -13,13 +13,13 @@
   ],
   "source": {
     "repository": "workspace",
-    "date": "2026-12-10",
+    "date": "2026-12-22",
     "path": "00_skills/(security)/aws-security-posture-map"
   },
   "verification": {
     "kind": "structural-and-syntax",
-    "runtime_evaluated": true,
-    "routing": "Static wording assessment; no measured trigger accuracy. Helper behavior tests were executed for the scoring scripts."
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
 }

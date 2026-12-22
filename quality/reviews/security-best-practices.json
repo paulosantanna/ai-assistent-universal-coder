@@ -1,0 +1,25 @@
+{
+  "skill": "security-best-practices",
+  "package_hash": "72bcc56ed4497fa6c666ad194b1cf4525c60b79cd5b99987b1d4cf60ba6131b3",
+  "positive_triggers": [
+    "Review secure-by-default code (Java",
+    "Use for secure coding",
+    "Review"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/security-best-practices"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

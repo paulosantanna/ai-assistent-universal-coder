@@ -1,0 +1,25 @@
+{
+  "skill": "fable-aeos-harness",
+  "package_hash": "0ba7c111c0d358e6de4c2e085162ad241d1eecb41aa6ebad34c1d2808140acde",
+  "positive_triggers": [
+    "Execution harness wrapping all AEOS skills with the Fable problem-solving loop",
+    "Use to run AEOS skills under Fable",
+    "Execution"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/fable-aeos-harness"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

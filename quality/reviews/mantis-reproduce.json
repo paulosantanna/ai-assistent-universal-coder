@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-reproduce",
+  "package_hash": "ebb34cba950e26a20480f8b04670fbca0ede2a4eb8f51382f241d61446d9eb52",
+  "positive_triggers": [
+    "run crash reproducers to verify security flaws",
+    "Use when viable findings exist",
+    "Write"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-reproduce"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

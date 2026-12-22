@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [pr-comment-resolver](../../00_skills/(development)/pr-comment-resolver/SKILL.md).

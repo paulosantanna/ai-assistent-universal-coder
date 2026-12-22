@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # ai-evals-expert
 
 Read and follow `00_skills/(quality)/ai-evals-expert/SKILL.md` and its relevant local modules.

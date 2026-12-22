@@ -1,0 +1,25 @@
+{
+  "skill": "ai-seo",
+  "package_hash": "cf11536e02a71d8ca0c73f34485e813dfc43c4111e3f7402f83e14b1438081b5",
+  "positive_triggers": [
+    "Programmatic SEO",
+    "competitor pages",
+    "AI Overviews/GEO"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/ai-seo"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

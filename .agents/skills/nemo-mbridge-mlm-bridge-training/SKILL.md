@@ -1,12 +1,14 @@
 ---
 name: nemo-mbridge-mlm-bridge-training
-description: "Run Megatron-LM and Bridge correlation training. Use for mlm bridge training. Do NOT use for lint."
+description: "Run a paired Megatron-LM and Megatron Bridge correlation check, or return the commands unrun. Use when asked for MLM and Bridge training correlation. Do NOT use for lint or style checks."
 license: Apache-2.0
 metadata:
   author: "NVIDIA Corporation"
   version: 1.0.0
   owner_agent: codenavi-agent
 ---
+
+RLAIF workspace memory loop: read the digest first.
 
 # nemo-mbridge-mlm-bridge-training
 

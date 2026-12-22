@@ -1,0 +1,25 @@
+{
+  "skill": "fleet-mapping",
+  "package_hash": "1c56d00b17731480319d6a04b0e94c81efd17679e9f8faa560cdf02550d713ce",
+  "positive_triggers": [
+    "Map sigla fleet dependencies",
+    "Use for mapear a sigla",
+    "sigla"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(mapping)/fleet-mapping"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

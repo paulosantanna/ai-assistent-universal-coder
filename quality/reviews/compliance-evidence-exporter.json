@@ -1,0 +1,25 @@
+{
+  "skill": "compliance-evidence-exporter",
+  "package_hash": "07ac224f41de01ef9cf520a8b5d646cea4e3164f7ba5cbe94bc7aa8798a81e62",
+  "positive_triggers": [
+    "Export compliance evidence without leaking secrets",
+    "Use for compliance evidence exports",
+    "Export"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/compliance-evidence-exporter"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

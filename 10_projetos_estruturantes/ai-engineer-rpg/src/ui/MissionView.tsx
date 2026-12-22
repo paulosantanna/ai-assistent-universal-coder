@@ -1,3 +1,4 @@
+import type { JSX } from 'react';
 import { useMemo, useState } from 'react'
 import type { GameState, Mission } from '../engine/types'
 import { pack } from '../content/pack'

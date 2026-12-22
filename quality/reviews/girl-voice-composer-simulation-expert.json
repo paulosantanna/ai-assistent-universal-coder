@@ -1,0 +1,25 @@
+{
+  "skill": "girl-voice-composer-simulation-expert",
+  "package_hash": "4e91ce68a14118c56dc500b2cc06372dcb22d97543e2caf636892ac1601f3625",
+  "positive_triggers": [
+    "Direct TTS to synthesize a generic fictional child voice (6-8)",
+    "Use for synthetic voice profiles",
+    "Direct"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/girl-voice-composer-simulation-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

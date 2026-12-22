@@ -11,6 +11,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # content-to-pipeline
 
 Read and follow `00_skills/(gtm)/content-to-pipeline/SKILL.md` and its relevant local modules.

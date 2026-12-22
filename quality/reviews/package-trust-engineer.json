@@ -1,0 +1,25 @@
+{
+  "skill": "package-trust-engineer",
+  "package_hash": "e0ebb6885e3b9a65c9fedf498c2e2ae4a9d87f879be4b0e4ced289aca7158f06",
+  "positive_triggers": [
+    "Verify packages",
+    "manifests",
+    "quarantine"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/package-trust-engineer"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

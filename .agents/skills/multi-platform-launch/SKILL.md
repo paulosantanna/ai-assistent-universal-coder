@@ -11,6 +11,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # multi-platform-launch
 
 Read and follow `00_skills/(gtm)/multi-platform-launch/SKILL.md` and its relevant local modules.

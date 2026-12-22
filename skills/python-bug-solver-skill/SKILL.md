@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [python-bug-solver-skill](../../00_skills/(development)/python-bug-solver-skill/SKILL.md).

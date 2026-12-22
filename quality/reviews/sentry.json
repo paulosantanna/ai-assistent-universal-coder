@@ -1,0 +1,25 @@
+{
+  "skill": "sentry",
+  "package_hash": "618718b6dffaa8912d10f4349184565c56fa18356780b30258c3b2006256ad49",
+  "positive_triggers": [
+    "Inspect Sentry issues",
+    "production errors via the read-only API",
+    "Use for 'check Sentry' reports"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(monitoring)/sentry"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

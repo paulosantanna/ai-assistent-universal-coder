@@ -1,0 +1,25 @@
+{
+  "skill": "universal-project-factory",
+  "package_hash": "4041e89ecbe8a5058818079c9e58698f3b2cc4c448646d288dc9c6c05f9df0a8",
+  "positive_triggers": [
+    "generate sandbox-first projects from zero to production for any stack",
+    "Use for project generation",
+    "generate"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(creation)/universal-project-factory"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

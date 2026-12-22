@@ -1,0 +1,25 @@
+{
+  "skill": "ai-evals-expert",
+  "package_hash": "275982e98c2979e8335e3b1a2d3982dc623d3aa02e31df1633b7820d66156022",
+  "positive_triggers": [
+    "Turn AI quality claims into reproducible eval evidence",
+    "Use for AI quality evaluation",
+    "quality"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/ai-evals-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

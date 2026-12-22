@@ -1,0 +1,25 @@
+{
+  "skill": "report-design",
+  "package_hash": "73d6840d62d76815ff8087aa346eadd7044288c4d00de915c27e122ac9143387",
+  "positive_triggers": [
+    "Apply the offline report layout",
+    "drill-down",
+    "Use for HTML report fixes"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(design)/report-design"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

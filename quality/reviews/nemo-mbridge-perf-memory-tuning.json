@@ -1,6 +1,6 @@
 {
   "skill": "nemo-mbridge-perf-memory-tuning",
-  "package_hash": "0ce490b033c73bc50636ea5c759c6ffa51293c389a35e7d8158c89ba439bdb43",
+  "package_hash": "1abd320aaf8348cd798061bbd0c4bdd76b3a088ce2a094f1a26c02bdd0fb7759",
   "positive_triggers": [
     "memory tuning",
     "OOM",
@@ -11,13 +11,17 @@
     "speed-only tuning",
     "lint"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(distributed-training)/nemo-mbridge-perf-memory-tuning"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

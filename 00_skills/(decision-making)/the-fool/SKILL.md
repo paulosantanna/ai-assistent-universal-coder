@@ -12,6 +12,8 @@ metadata:
 
 Governance: CodENavi Full Workspace v2 (BRIEFING→DEBRIEF); skill of `codenavi-agent`; inherits `AGENTS.md`. Lenses are internal; no new agent identities; no bypass of secret or permission gates.
 
+This gate runs inside the RLAIF workspace memory loop. Read `.notebook/rlaif-digest.md` first.
+
 ## Workflow
 
 1. Obtain the decision, rationale, discarded alternatives and reversibility from supplied evidence. If rationale/alternatives are absent, return REPENSAR for missing basis; never invent an argument to defeat it.

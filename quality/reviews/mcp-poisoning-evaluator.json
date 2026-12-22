@@ -1,0 +1,25 @@
+{
+  "skill": "mcp-poisoning-evaluator",
+  "package_hash": "683127ba3510bccc0f9f9b6962dce7ef50bf4b7a70e0681642a5e5fa20957360",
+  "positive_triggers": [
+    "Evaluate MCP descriptions",
+    "responses for injection",
+    "poisoning"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mcp-poisoning-evaluator"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

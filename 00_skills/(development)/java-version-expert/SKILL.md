@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Skill: java-version-expert
 
 Governance: CodENavi Full Workspace v2 (BRIEFING→DEBRIEF); skill of `codenavi-agent`; inherits `AGENTS.md`. Lenses are internal; no new agent identities; no bypass of secret or permission gates.
@@ -34,7 +36,7 @@ Route Java work to the exact verified JDK profile without loading unrelated vers
 **DEBRIEF** — evidence, changed files, test/build result, residual compatibility risks and notebook updates.
 
 ## Token contract
-Read this file first. Then read `references/INDEX.md`. Load only the references selected by mission/version. Do not load all JDK profiles into one context.
+Read this file first. No version index is bundled in this package; verify the target version against the official JDK release notes, then load only the references selected by mission/version. Do not load all JDK profiles into one context.
 
 ## Stop conditions
 - JDK source/target/runtime cannot be established;

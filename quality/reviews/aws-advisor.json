@@ -1,0 +1,25 @@
+{
+  "skill": "aws-advisor",
+  "package_hash": "3e3b9701522001122e8e03f307ac686c1ab69209f54fe67de72771b5fd5aa983",
+  "positive_triggers": [
+    "AWS architecture",
+    "security",
+    "service choice"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(cloud)/aws-advisor"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

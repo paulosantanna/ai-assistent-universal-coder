@@ -1,6 +1,6 @@
 {
   "skill": "spec-driven",
-  "package_hash": "d505535c7ad8dadc66f72611f32a28c04cb15297935b85e0bce4df4e9984a3d4",
+  "package_hash": "fc4600b88730711b1b8d64209f17e4aa915b4c19107b90882e52566b92dcbb3b",
   "positive_triggers": [
     "specify feature",
     "implement",
@@ -12,15 +12,14 @@
     "creating additional agent identities"
   ],
   "source": {
-    "repository": "tech-leads-club/agent-skills",
-    "commit": "790fa0e270b08398d381de1d759c1883d7daf810",
-    "version": "4.0.0",
-    "path": "packages/skills-catalog/skills/(development)/tlc-spec-driven"
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/spec-driven"
   },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
 }

@@ -1,23 +1,27 @@
 {
   "skill": "nemo-mbridge-perf-cpu-offloading",
-  "package_hash": "bb6dbe2f0ea2802cae43012ff39d5ce731321911b60409d5d1db9bcf9d02e91d",
+  "package_hash": "be6180558d1d17572a9ec2dbc93ac7dde4c9cb3e42ff3e9afee34e5a0f1cf0fb",
   "positive_triggers": [
-    "cpu offloading",
-    "optimizer",
-    "activations"
+    "Enable a documented CPU offload path for optimizer state",
+    "activations that fits the rest of the run",
+    "Use when asked to offload optimizer"
   ],
   "negative_scope": [
     "CUDA graphs",
     "sequence packing",
     "Slurm conversion"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(distributed-training)/nemo-mbridge-perf-cpu-offloading"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

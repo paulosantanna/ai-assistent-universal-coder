@@ -1,0 +1,25 @@
+{
+  "skill": "java-26-expert",
+  "package_hash": "3d8ff169876ab1fcd8a54fa71d9f56504a6383f283ab0aa80e44289a98abbfb7",
+  "positive_triggers": [
+    "migrate Java 26 projects",
+    "handle preview status",
+    "verify runtime compatibility"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/java-26-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

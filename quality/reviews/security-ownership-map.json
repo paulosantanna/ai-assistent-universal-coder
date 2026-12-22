@@ -1,0 +1,25 @@
+{
+  "skill": "security-ownership-map",
+  "package_hash": "d350b79f0f20cf49a817dc59c061290f4cc5d138f9c3ba56bd6bbdf6f008cd5f",
+  "positive_triggers": [
+    "Map git ownership",
+    "people-to-file",
+    "bus factor"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/security-ownership-map"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

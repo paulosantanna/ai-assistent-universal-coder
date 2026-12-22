@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # evolutionary-modular-architecture
 
 Read and follow `00_skills/(architecture)/evolutionary-modular-architecture/SKILL.md` and its relevant local modules.

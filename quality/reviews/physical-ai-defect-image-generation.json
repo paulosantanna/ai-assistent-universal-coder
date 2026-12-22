@@ -1,6 +1,6 @@
 {
   "skill": "physical-ai-defect-image-generation",
-  "package_hash": "8f26aa91d60f3b9f752869ea4e198c63850bd9f2192cd93cc9ea4f63dbdabb6c",
+  "package_hash": "09bde493ad4844ca0ceb3fd93d2abb178a03b685e98ec81fd68d292032d0c9f5",
   "positive_triggers": [
     "defect image",
     "inspection",
@@ -11,13 +11,17 @@
     "MRI generation",
     "live surveillance"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(synthetic-data)/physical-ai-defect-image-generation"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

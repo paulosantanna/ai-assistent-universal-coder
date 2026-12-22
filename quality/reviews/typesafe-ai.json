@@ -1,0 +1,25 @@
+{
+  "skill": "typesafe-ai",
+  "package_hash": "9db04253135d3d0d9251f18c5f2ed3be0403867c2e28d937ffdc827b7cbf726d",
+  "positive_triggers": [
+    "Build AI features with TypeSafe models (Jev)",
+    "typed judgments as code primitives",
+    "Use for programmable AI decisions"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/typesafe-ai"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

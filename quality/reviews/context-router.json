@@ -1,0 +1,25 @@
+{
+  "skill": "context-router",
+  "package_hash": "50cd68dbe8cb1e5193e3d438d6d518613a18348b7c0629298930ff1d628eff57",
+  "positive_triggers": [
+    "Resolve minimal context packets from task",
+    "memory rules",
+    "Use for context packets"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(learning)/context-router"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

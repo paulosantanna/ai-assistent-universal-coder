@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # gh-fix-ci
 
 Read and follow `00_skills/(tooling)/gh-fix-ci/SKILL.md` and its relevant local modules.

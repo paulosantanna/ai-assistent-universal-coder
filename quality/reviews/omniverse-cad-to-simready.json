@@ -1,6 +1,6 @@
 {
   "skill": "omniverse-cad-to-simready",
-  "package_hash": "11d51cd3929decd974019f9dc1cf4d80636e437c775fa17147562fe4af9a7fa4",
+  "package_hash": "3cac8d4688e6270269da3cd975c8910a9f9f1e82e08653d80f9a3d078307b09d",
   "positive_triggers": [
     "cad to simready",
     "SimReady",
@@ -11,13 +11,17 @@
     "realtime viewer routing",
     "Megatron training"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(physical-ai)/omniverse-cad-to-simready"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

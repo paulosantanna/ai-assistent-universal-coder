@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # ci-quality-gate-engineer
 
 Read and follow `00_skills/(development)/ci-quality-gate-engineer/SKILL.md` and its relevant local modules.

@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [docker-devcontainer-engineer](../../00_skills/(cloud)/docker-devcontainer-engineer/SKILL.md).

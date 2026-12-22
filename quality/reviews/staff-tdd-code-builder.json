@@ -1,0 +1,25 @@
+{
+  "skill": "staff-tdd-code-builder",
+  "package_hash": "ab0a771acbc66a0e17be13d90b089c795a38bb1689d9ad1eb6917e88f8875e96",
+  "positive_triggers": [
+    "change code from an architecture plan using TDD by default",
+    "Use for TDD builds from a plan",
+    "Create"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/staff-tdd-code-builder"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

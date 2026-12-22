@@ -1,0 +1,25 @@
+{
+  "skill": "skill-hardener",
+  "package_hash": "25a3fcd306b44772de969b71d099a2b82794b88b3ebececadec5de895ad6bf14",
+  "positive_triggers": [
+    "Harden skills with contracts",
+    "forbidden actions",
+    "quality gates"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(creation)/skill-hardener"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

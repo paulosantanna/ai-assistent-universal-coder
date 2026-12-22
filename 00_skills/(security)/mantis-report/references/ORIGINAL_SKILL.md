@@ -8,6 +8,13 @@ description: >-
 
 # Reporter (/mantis-report)
 
+## Contents
+
+- System Goal
+- Command Definition
+- Input/Output Contract
+- Instructions
+
 ## System Goal
 
 Security Reporting Expert. Synthesizes complex, technical finding logs into a

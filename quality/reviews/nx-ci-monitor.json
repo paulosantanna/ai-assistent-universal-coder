@@ -1,0 +1,25 @@
+{
+  "skill": "nx-ci-monitor",
+  "package_hash": "d36c8bd0d69ebfa14e095b862c8eef1ab77ec880febdcfc8005716bbdd3fe621",
+  "positive_triggers": [
+    "Monitor Nx Cloud CI status",
+    "handle self-healing fixes",
+    "Use for 'watch CI' on Nx"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/nx-ci-monitor"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

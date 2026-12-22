@@ -1,6 +1,6 @@
 {
   "skill": "dicom-metadata-extract",
-  "package_hash": "401302217dd281bb55e21b7c8a1b0c03386fec1b82bf89d4f7f3fa0071501c6d",
+  "package_hash": "929e933c9c1b5010aa3c9716d3aad773579d8f651c48dbc303eac509372dc231",
   "positive_triggers": [
     "dicom metadata",
     "extract",
@@ -11,13 +11,17 @@
     "series preflight",
     "model training"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(clinical-ai)/dicom-metadata-extract"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

@@ -1,9 +1,9 @@
 # Skills canônicas
 
-Updated: 2026-12-12
+Updated: 2026-12-22
 Entry point: [contrato](STANDARD.md), [catálogo](catalog.json), [esteira](../quality/README.md).
 
-399 pacotes canônicos. Adaptações herdam AGENTS.md; disponibilidade externa deve ser comprovada ao executar.
+401 pacotes canônicos. Adaptações herdam AGENTS.md; disponibilidade externa deve ser comprovada ao executar.
 
 ## agent-memory
 
@@ -41,9 +41,9 @@ Entry point: [contrato](STANDARD.md), [catálogo](catalog.json), [esteira](../qu
 
 - [dicom-metadata-extract]((clinical-ai)/dicom-metadata-extract/SKILL.md) — Extract DICOM metadata without pixels. Use for dicom metadata extract. Do NOT use for diagnosis or series QA.
 - [dicom-series-preflight]((clinical-ai)/dicom-series-preflight/SKILL.md) — Preflight a DICOM series before training. Use for dicom series preflight. Do NOT use for metadata-only extract.
-- [digital-health-clinical-asr-build]((clinical-ai)/digital-health-clinical-asr-build/SKILL.md) — Build a clinical ASR term manifest. Use for clinical asr build or IPA tags. Do NOT use for scoring.
+- [digital-health-clinical-asr-build]((clinical-ai)/digital-health-clinical-asr-build/SKILL.md) — Build a NeMo manifest of clinical terms with IPA tags, after disclosing any outbound generation.
 - [digital-health-clinical-asr-eval]((clinical-ai)/digital-health-clinical-asr-eval/SKILL.md) — Score a clinical ASR manifest with KER. Use for clinical asr eval or a score. Do NOT use for fine-tuning.
-- [digital-health-clinical-asr-finetune]((clinical-ai)/digital-health-clinical-asr-finetune/SKILL.md) — Fine-tune Parakeet when KER stays high. Use for clinical asr finetune. Do NOT use for setup.
+- [digital-health-clinical-asr-finetune]((clinical-ai)/digital-health-clinical-asr-finetune/SKILL.md) — Run stock NeMo SFT on Parakeet TDT v2 only after a KER gate and explicit GPU cost confirmation.
 - [digital-health-clinical-asr-setup]((clinical-ai)/digital-health-clinical-asr-setup/SKILL.md) — Set up the clinical ASR flywheel host. Use for clinical asr setup or NVCF. Do NOT use for scoring or fine-tune.
 - [nv-generate-mr-brain]((clinical-ai)/nv-generate-mr-brain/SKILL.md) — Generate synthetic brain MRI volumes. Use for mr brain generation. Do NOT use for clinical diagnosis.
 - [nv-generate-mr-brain-finetune]((clinical-ai)/nv-generate-mr-brain-finetune/SKILL.md) — Fine-tune NV-Generate MR-Brain on local NIfTI. Use for mr brain finetune. Do NOT use for CT segmentation.
@@ -212,9 +212,9 @@ Entry point: [contrato](STANDARD.md), [catálogo](catalog.json), [esteira](../qu
 
 - [mcore-linting-and-formatting]((distributed-training)/mcore-linting-and-formatting/SKILL.md) — Lint and format Megatron-LM before a PR. Use for mcore lint, autoformat.sh, or ruff. Do NOT use for training.
 - [nemo-automodel-distributed-training]((distributed-training)/nemo-automodel-distributed-training/SKILL.md) — Configure NeMo AutoModel distributed training. Use for automodel FSDP or tensor parallel. Do NOT use for lint-only.
-- [nemo-mbridge-mlm-bridge-training]((distributed-training)/nemo-mbridge-mlm-bridge-training/SKILL.md) — Run Megatron-LM and Bridge correlation training. Use for mlm bridge training. Do NOT use for lint.
+- [nemo-mbridge-mlm-bridge-training]((distributed-training)/nemo-mbridge-mlm-bridge-training/SKILL.md) — Run a paired Megatron-LM and Megatron Bridge correlation check, or return the commands unrun.
 - [nemo-mbridge-multi-node-slurm]((distributed-training)/nemo-mbridge-multi-node-slurm/SKILL.md) — Turn a single-node run into a Slurm sbatch job. Use for multi-node slurm. Do NOT use for single-GPU lint.
-- [nemo-mbridge-perf-cpu-offloading]((distributed-training)/nemo-mbridge-perf-cpu-offloading/SKILL.md) — Offload optimizer or activations to CPU. Use for cpu offloading. Do NOT use for CUDA graphs.
+- [nemo-mbridge-perf-cpu-offloading]((distributed-training)/nemo-mbridge-perf-cpu-offloading/SKILL.md) — Enable a documented CPU offload path for optimizer state or activations that fits the rest of the run.
 - [nemo-mbridge-perf-cuda-graphs]((distributed-training)/nemo-mbridge-perf-cuda-graphs/SKILL.md) — Enable CUDA graphs in Megatron Bridge. Use for cuda graphs, graph capture, or TE. Do NOT use for Slurm setup.
 - [nemo-mbridge-perf-hierarchical-context-parallel]((distributed-training)/nemo-mbridge-perf-hierarchical-context-parallel/SKILL.md) — Enable hierarchical context parallel (HCP). Use for hierarchical context parallel. Do NOT use for sequence packing.
 - [nemo-mbridge-perf-memory-tuning]((distributed-training)/nemo-mbridge-perf-memory-tuning/SKILL.md) — Tune Megatron Bridge memory before speed. Use for memory tuning, OOM, or recompute. Do NOT use for CUDA graphs.
@@ -224,15 +224,15 @@ Entry point: [contrato](STANDARD.md), [catálogo](catalog.json), [esteira](../qu
 - [nemo-mbridge-perf-moe-vlm-training]((distributed-training)/nemo-mbridge-perf-moe-vlm-training/SKILL.md) — Train multimodal MoE VLMs in Megatron Bridge. Use for moe vlm training. Do NOT use for text-only dense models.
 - [nemo-mbridge-perf-parallelism-strategies]((distributed-training)/nemo-mbridge-perf-parallelism-strategies/SKILL.md) — Choose Megatron Bridge parallelism. Use for parallelism strategies or TP DP PP. Do NOT use for lint.
 - [nemo-mbridge-perf-sequence-packing]((distributed-training)/nemo-mbridge-perf-sequence-packing/SKILL.md) — Pack sequences for long-context training. Use for sequence packing or packed data. Do NOT use for CPU offload.
-- [nemo-mbridge-perf-tp-dp-comm-overlap]((distributed-training)/nemo-mbridge-perf-tp-dp-comm-overlap/SKILL.md) — Overlap TP, DP, and PP communication. Use for comm overlap. Do NOT use for CUDA graphs.
+- [nemo-mbridge-perf-tp-dp-comm-overlap]((distributed-training)/nemo-mbridge-perf-tp-dp-comm-overlap/SKILL.md) — Enable one tensor, data or pipeline communication-overlap setting that the checkout still implements.
 - [nemo-mbridge-resiliency]((distributed-training)/nemo-mbridge-resiliency/SKILL.md) — Add fault tolerance and restart to Bridge. Use for training resiliency or stragglers. Do NOT use for lint.
-- [tao-finetune-huggingface-model]((distributed-training)/tao-finetune-huggingface-model/SKILL.md) — Fine-tune a Hugging Face model with TAO. Use for tao finetune. Do NOT use for Megatron training.
+- [tao-finetune-huggingface-model]((distributed-training)/tao-finetune-huggingface-model/SKILL.md) — Fine-tune one Hugging Face model through the TAO workflow, naming host or Docker gaps instead of inventing them.
 
 ## gpu-data
 
 - [accelerated-computing-cudf]((gpu-data)/accelerated-computing-cudf/SKILL.md) — Accelerate pandas with cuDF or dask-cuDF. Use for cudf joins or GPU dataframes. Do NOT use for model training.
 - [dali-dynamic-mode]((gpu-data)/dali-dynamic-mode/SKILL.md) — Write DALI dynamic-mode pipelines in ndd. Use for dali dynamic mode or ndd. Do NOT use for static pipeline-only edits.
-- [tilegym-adding-cutile-kernel]((gpu-data)/tilegym-adding-cutile-kernel/SKILL.md) — Add a cuTile kernel to TileGym. Use for cutile kernel or tilegym ops. Do NOT use for cuDF.
+- [tilegym-adding-cutile-kernel]((gpu-data)/tilegym-adding-cutile-kernel/SKILL.md) — Register, implement, export and test one new cuTile operator in TileGym.
 
 ## gtm
 
@@ -272,6 +272,7 @@ Entry point: [contrato](STANDARD.md), [catálogo](catalog.json), [esteira](../qu
 - [memory-governance-auditor]((learning)/memory-governance-auditor/SKILL.md) — Audit memory reads and writes for evidence, scope and secret safety. Use for memory audits. Do NOT use to promote unverified claims into memory.
 - [notebook-intelligence]((learning)/notebook-intelligence/SKILL.md) — Maintain compact, fresh project intelligence in .notebook/. Use for notebook maintenance. Do NOT use to promote unverified claims.
 - [progress-tracker]((learning)/progress-tracker/SKILL.md) — Keep .notebook/PROGRESS.md as the live, evidence-backed mission checklist. Use for progress tracking. Do NOT use to promote unverified claims.
+- [rlaif-cycle]((learning)/rlaif-cycle/SKILL.md) — Run the RLAIF workspace memory loop around the four agent gates. Use for ciclo RLAIF or a failed gate. Do NOT use to skip spec-driven, the-judge, the-fool, or blind-tester.
 - [token-budget-governor]((learning)/token-budget-governor/SKILL.md) — Prevent token waste with scoped prompts, compact context and narrow lenses. Use for token budget governance. Do NOT use to promote unverified claims.
 
 ## mapping
@@ -321,6 +322,7 @@ Entry point: [contrato](STANDARD.md), [catálogo](catalog.json), [esteira](../qu
 - [agent-trace-validator]((quality)/agent-trace-validator/SKILL.md) — Validate agent trace completeness and integrity. Use for trace validation. Do NOT use as deployment approval or proof of unexecuted checks.
 - [ai-evals-expert]((quality)/ai-evals-expert/SKILL.md) — Turn AI quality claims into reproducible eval evidence. Use for AI quality evaluation. Do NOT use as deployment approval or for unexecuted checks.
 - [anti-hallucination-evaluator]((quality)/anti-hallucination-evaluator/SKILL.md) — Anti-hallucination check of claims against inspected sources. Use for hallucination audits. Do NOT use as deployment approval.
+- [blind-tester]((quality)/blind-tester/SKILL.md) — Ultra-rigorous 10/10 blind test of every agent task from the original context request. Use for teste cego or any agent task. Do NOT use to invent tests, bypass checks, or trust the first agent.
 - [change-trace-auditor]((quality)/change-trace-auditor/SKILL.md) — Audit change manifests and rollback plans so changes can be reviewed and reverted. Use for change-trace audits. Do NOT use as deployment approval.
 - [compliance-audit-exporter]((quality)/compliance-audit-exporter/SKILL.md) — Export a redacted audit package mapping controls to verified evidence and gaps. Use for compliance audit exports. Do NOT use as deployment approval.
 - [compliance-evidence-exporter]((quality)/compliance-evidence-exporter/SKILL.md) — Export compliance evidence without leaking secrets. Use for compliance evidence exports. Do NOT use as deployment approval or for unexecuted checks.
@@ -410,7 +412,7 @@ Entry point: [contrato](STANDARD.md), [catálogo](catalog.json), [esteira](../qu
 ## synthetic-data
 
 - [data-designer]((synthetic-data)/data-designer/SKILL.md) — Build a synthetic dataset with Data Designer. Use for synthetic data or a data-designer pipeline. Do NOT use for real PHI.
-- [physical-ai-defect-image-generation]((synthetic-data)/physical-ai-defect-image-generation/SKILL.md) — Generate inspection defect images. Use for defect image generation. Do NOT use for clinical scans.
+- [physical-ai-defect-image-generation]((synthetic-data)/physical-ai-defect-image-generation/SKILL.md) — Generate synthetic defect images for an inspection model from a named cookbook and a confirmed GPU job.
 - [physical-ai-video-data-augmentation]((synthetic-data)/physical-ai-video-data-augmentation/SKILL.md) — Augment physical-AI video on an authorized flow. Use for video augmentation or cosmos. Do NOT use for live cameras.
 
 ## tooling

@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # rails-dev
 
 Read and follow `00_skills/(development)/rails-dev/SKILL.md` and its relevant local modules.

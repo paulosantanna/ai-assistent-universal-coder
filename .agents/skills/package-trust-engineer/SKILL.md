@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # package-trust-engineer
 
 Read and follow `00_skills/(security)/package-trust-engineer/SKILL.md` and its relevant local modules.

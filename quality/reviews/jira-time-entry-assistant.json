@@ -1,0 +1,25 @@
+{
+  "skill": "jira-time-entry-assistant",
+  "package_hash": "b92fc5cb3d4dae0f32e39d073de919870aecd37bf708471a312305ae38ec8d04",
+  "positive_triggers": [
+    "Prepare auditable Jira worklog proposals from actual task evidence",
+    "Use for Jira time entries",
+    "Prepare"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/jira-time-entry-assistant"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

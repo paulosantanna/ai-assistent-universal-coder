@@ -1,0 +1,25 @@
+{
+  "skill": "documentary-subject-expert",
+  "package_hash": "60bd2aa0fad925bbc38a4a015978e1fb0c7b9698c50bea2c1dc1817bc3839fa3",
+  "positive_triggers": [
+    "Subject expert for documentaries",
+    "sourced facts",
+    "chapter arc"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/documentary-subject-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

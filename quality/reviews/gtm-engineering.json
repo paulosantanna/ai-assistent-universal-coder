@@ -1,0 +1,25 @@
+{
+  "skill": "gtm-engineering",
+  "package_hash": "95c87293e1b1f9997fcc3368a4061fdc02e3ffbbf99b0b11679191f9277d5658",
+  "positive_triggers": [
+    "Build GTM automation",
+    "workflow architecture",
+    "AI agents"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/gtm-engineering"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

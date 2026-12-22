@@ -1,0 +1,25 @@
+{
+  "skill": "gh-fix-ci",
+  "package_hash": "68c1c7e138234dafbf8b480442a268a05b963333ae1c21578cddfce5378ac157",
+  "positive_triggers": [
+    "Debug failing GitHub Actions PR checks",
+    "apply fixes only after approval",
+    "Use for failing checks"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/gh-fix-ci"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

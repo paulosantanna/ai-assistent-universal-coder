@@ -1,0 +1,25 @@
+{
+  "skill": "create-rfc",
+  "package_hash": "76f5d0c6085ee22af11632ed75e6975bc7d46124b80b65f791519b526347c096",
+  "positive_triggers": [
+    "Create RFCs to propose",
+    "decide significant changes with stakeholders",
+    "Use for 'write an RFC'"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(creation)/create-rfc"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

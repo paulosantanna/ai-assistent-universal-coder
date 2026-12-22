@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # physical-ai-neural-reconstruction
 
 Read and follow `00_skills/(physical-ai)/physical-ai-neural-reconstruction/SKILL.md` and its relevant local modules.

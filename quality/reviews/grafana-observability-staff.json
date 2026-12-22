@@ -1,0 +1,25 @@
+{
+  "skill": "grafana-observability-staff",
+  "package_hash": "491867c5120c74587344670748b3de497bc77ce819ceddb9f67beb1884f8ac46",
+  "positive_triggers": [
+    "Grafana analysis",
+    "dashboards",
+    "Prometheus"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(monitoring)/grafana-observability-staff"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

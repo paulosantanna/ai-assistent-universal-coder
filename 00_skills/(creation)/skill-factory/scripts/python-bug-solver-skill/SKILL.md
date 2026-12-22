@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Retained skill example
 
 This entry is excluded from the active catalog. Read [retained contract](references/retained-contract.md) only when inspecting the original scaffold.

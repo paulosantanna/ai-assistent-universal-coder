@@ -1,0 +1,25 @@
+{
+  "skill": "blind-tester",
+  "package_hash": "df9807938ba251496f700351106348bfc8819acf03877d3ed947c1c8869579c9",
+  "positive_triggers": [
+    "teste cego",
+    "any agent task",
+    "10/10"
+  ],
+  "negative_scope": [
+    "invent tests",
+    "bypass checks",
+    "trust the first agent"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(quality)/blind-tester"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

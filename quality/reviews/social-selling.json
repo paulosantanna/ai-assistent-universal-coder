@@ -1,0 +1,25 @@
+{
+  "skill": "social-selling",
+  "package_hash": "3b46e2ff3981fb3ae085dcc3b17c5051293ad765c5690ce123f08aeee3bf1f79",
+  "positive_triggers": [
+    "LinkedIn social selling",
+    "profile optimization",
+    "DM sequences"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/social-selling"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

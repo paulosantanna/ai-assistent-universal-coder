@@ -1,0 +1,25 @@
+{
+  "skill": "mantis-chain",
+  "package_hash": "ae8090908d604728e75c1eba3b1da5df02ce0ad6c2aaf8453ecd852f3adf8d2c",
+  "positive_triggers": [
+    "Combine validated findings into exploit chains that raise impact",
+    "Use after validation",
+    "Combine"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(security)/mantis-chain"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

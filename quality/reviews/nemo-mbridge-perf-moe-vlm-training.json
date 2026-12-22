@@ -1,6 +1,6 @@
 {
   "skill": "nemo-mbridge-perf-moe-vlm-training",
-  "package_hash": "dd2e0d740cc5244fe345bb72136f9b73ff2aa74a0553db113f24249dbfdb53af",
+  "package_hash": "8b5c081eb9c77f249dbb7a3e26ea3c2285a5beddd844003abe2a7416fb3409cb",
   "positive_triggers": [
     "moe vlm",
     "VLM",
@@ -11,13 +11,17 @@
     "lint",
     "clinical imaging"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(distributed-training)/nemo-mbridge-perf-moe-vlm-training"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

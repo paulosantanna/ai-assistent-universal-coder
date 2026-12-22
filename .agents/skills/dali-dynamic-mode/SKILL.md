@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # dali-dynamic-mode
 
 Read and follow `00_skills/(gpu-data)/dali-dynamic-mode/SKILL.md` and its relevant local modules.

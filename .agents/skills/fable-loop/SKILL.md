@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # fable-loop
 
 Read and follow `00_skills/(development)/fable-loop/SKILL.md` and its relevant local modules.

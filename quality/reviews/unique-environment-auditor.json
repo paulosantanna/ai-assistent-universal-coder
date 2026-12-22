@@ -1,0 +1,25 @@
+{
+  "skill": "unique-environment-auditor",
+  "package_hash": "48ed135044a6992a33dc919f29d06f73b3fd9dc19c566f5f1df7bf41f0bab7af",
+  "positive_triggers": [
+    "Audit an environment inventory for conflicting versions",
+    "unmet runtime needs",
+    "Use for environment audits"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/unique-environment-auditor"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

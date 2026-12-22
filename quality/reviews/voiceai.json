@@ -1,0 +1,25 @@
+{
+  "skill": "voiceai",
+  "package_hash": "53dbdd13b83a9844db3e74b663f4119e13f95a52a1ad829c64103745e35a533c",
+  "positive_triggers": [
+    "Voice interface for AEOS",
+    "activation is consent for authorized audio only",
+    "Use for voice input"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(tooling)/voiceai"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

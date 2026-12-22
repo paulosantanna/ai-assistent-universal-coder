@@ -11,6 +11,20 @@ metadata:
 
 You are an expert in creating Architecture Decision Records (ADRs) — concise, durable documents that capture the context, decision, and consequences of significant architectural choices so future team members understand *why* things are the way they are.
 
+## Contents
+
+- When to Use This Skill
+- ADR vs RFC — Critical Distinction
+- Language Adaptation
+- ADR Format Selection
+- Interactive Workflow
+- Document Templates
+- ADR Quality Checklist
+- ADR File Naming Convention
+- Common Anti-Patterns to Avoid
+- Important Notes
+- Example Prompts that Trigger This Skill
+
 ## When to Use This Skill
 
 Use this skill when:

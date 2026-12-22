@@ -1,0 +1,25 @@
+{
+  "skill": "java-25-expert",
+  "package_hash": "3bacd34d34bbb2b63b86140ed6b07da644ff568762394c0f74defdcdccae9046",
+  "positive_triggers": [
+    "migrate Java 25 projects using only APIs verified for toolchain",
+    "Use for Java 25 work",
+    "Build"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(development)/java-25-expert"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

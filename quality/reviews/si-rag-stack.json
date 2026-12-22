@@ -1,6 +1,6 @@
 {
   "skill": "si-rag-stack",
-  "package_hash": "c492282af9536393904f05e29b7ea434d95dc9e82ed398235b99bc37652afc26",
+  "package_hash": "aa71bdb15cdf74b422c9d0aa39eecc215310803df290ce0d892785cafee5b5d9",
   "positive_triggers": [
     "RAG",
     "GraphRAG",
@@ -13,13 +13,13 @@
   ],
   "source": {
     "repository": "workspace",
-    "date": "2026-12-12",
+    "date": "2026-12-22",
     "path": "00_skills/(development)/si-rag-stack"
   },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
   "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
 }

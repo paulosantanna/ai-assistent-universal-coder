@@ -1,0 +1,25 @@
+{
+  "skill": "gtm-metrics",
+  "package_hash": "ddedfa4b635b4bbf02f45d423f1b52cf9a54368c8e9bd8b31d2e16f1d9c87f39",
+  "positive_triggers": [
+    "Define GTM metrics",
+    "dashboards",
+    "pipeline velocity"
+  ],
+  "negative_scope": [
+    "deployment without explicit authorization",
+    "requests outside the stated outcome",
+    "inventing evidence or results"
+  ],
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(gtm)/gtm-metrics"
+  },
+  "verification": {
+    "kind": "structural-and-syntax",
+    "runtime_evaluated": false,
+    "routing": "Static wording assessment; no measured trigger accuracy."
+  },
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance"
+}

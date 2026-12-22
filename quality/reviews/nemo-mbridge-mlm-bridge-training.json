@@ -1,23 +1,27 @@
 {
   "skill": "nemo-mbridge-mlm-bridge-training",
-  "package_hash": "23d39208e9dc1db66877aa22444317fa0e7e2c4ccb23acb483db14874563f2fd",
+  "package_hash": "03bc65278394b4206727dc3b9527f278c5f0f6649d02b6fd317cf58004400a23",
   "positive_triggers": [
-    "mlm bridge",
-    "correlation",
-    "Megatron-LM"
+    "Run a paired Megatron-LM",
+    "Megatron Bridge correlation check",
+    "return the commands unrun"
   ],
   "negative_scope": [
     "lint and format",
     "TAO fine-tune",
     "inference serving"
   ],
-  "source": "NVIDIA/skills@e34173c2efbe TLC adaptation",
+  "source": {
+    "repository": "workspace",
+    "date": "2026-12-22",
+    "path": "00_skills/(distributed-training)/nemo-mbridge-mlm-bridge-training"
+  },
   "verification": {
     "kind": "structural-and-syntax",
     "runtime_evaluated": false,
-    "routing": "Static wording assessment; no measured trigger accuracy"
+    "routing": "Static wording assessment; no measured trigger accuracy."
   },
-  "effectiveness": "Not measured. Structural acceptance does not establish GPU, cluster, or clinical performance.",
+  "effectiveness": "Not measured; structural acceptance does not establish enterprise performance",
   "rubric": {
     "source": "00_skills/(creation)/skill-architect/references/quality-checklist.md",
     "weights": {

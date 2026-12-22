@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [incident-response-assistant](../../00_skills/(monitoring)/incident-response-assistant/SKILL.md).

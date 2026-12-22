@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [openshift-observability-staff](../../00_skills/(monitoring)/openshift-observability-staff/SKILL.md).

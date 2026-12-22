@@ -8,6 +8,8 @@ metadata:
   owner_agent: codenavi-agent
 ---
 
+RLAIF workspace memory loop: read the digest first.
+
 # Compatibility entry
 
 Canonical contract: [kinghost-site-publish-ftp-expert](../../00_skills/(cloud)/kinghost-site-publish-ftp-expert/SKILL.md).
