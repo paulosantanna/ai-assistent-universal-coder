@@ -1,4 +1,6 @@
 """Contract of the Graphiti adapter against the installed library signatures (no live Neo4j)."""
+import sys
+from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import AsyncMock, create_autospec
 
@@ -6,6 +8,7 @@ from graphiti_core import Graphiti
 from graphiti_core.driver.operations import episode_node_ops
 from graphiti_core.errors import NodeNotFoundError
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from app.providers import Graph
 
 CHUNK = "0123456789abcdef0123456789abcdef"
