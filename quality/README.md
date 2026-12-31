@@ -12,7 +12,7 @@ python quality/validate.py --runtime
 python quality/upstream.py
 ```
 
-O parser YAML 6.0.4 usa hashes oficiais do PyPI, sem dependências transitivas. O comando de unittest testa os gates com entradas válidas e mutações inválidas. validate grava `.aeos/quality/report.json` e `summary.md`: catálogo, hashes, modularidade, distribuição, revisões de skills novas/alteradas, código Python/JavaScript e contratos de servidores. upstream consulta o TLC oficial e registra o commit observado e novidades; erro de rede ou padrão desconhecido é falha, nunca “atualizado”. Nenhum comando imprime valores de credenciais.
+O parser YAML 6.0.4 usa hashes oficiais do PyPI, sem dependências transitivas. O comando de unittest testa os gates com entradas válidas e mutações inválidas. validate grava `.aeos/quality/report.json` e `summary.md`: catálogo, hashes, modularidade, distribuição, revisões de skills novas/alteradas, código Python/JavaScript e contratos de servidores. upstream consulta o TLC oficial e registra o commit observado e novidades; erro de rede persistente (após 4 tentativas) ou mudança em regra executável é falha, nunca “atualizado”. Nenhum comando imprime valores de credenciais.
 
 ## Regras e cobertura
 
@@ -36,6 +36,15 @@ O inventário inicial possui um adaptador KingHost com self-test offline aprovad
 Fontes: [MCP tools](https://modelcontextprotocol.io/specification/2025-11-25/server/tools), [LSP3.17](https://microsoft.github.io/language-server-protocol/specifications/lsp/3.17/specification/).
 
 ## Atualização automática autorizada
+
+O que se corrige sozinho e o que não:
+
+- Falha transitória de rede ou limite de taxa: nova tentativa com espera crescente.
+- Mudança apenas no `CONTRIBUTING.md` do TLC (orientação em texto): o hash é refixado, publicado e avisado no run.
+- Mudança nos três validadores ou no checklist do TLC: bloqueia até revisão humana. Depois de revisar o diff, atualize o hash em `tlc-upstream.json`.
+- Skill que não cumpre o contrato de importação: fica retida e é tentada de novo no dia seguinte; as demais seguem.
+- Skill importada cuja revisão foi reescrita localmente (`source.repository` diferente do TLC): adaptação preservada, nunca sobrescrita.
+- Falha ou skill retida: `notify.py` mantém uma única issue e a fecha quando o run volta limpo. Erros de código deste repositório não são corrigidos automaticamente.
 
 Todos os dias às09:23UTC (06:23São Paulo), ou por workflow_dispatch:
 

@@ -9,6 +9,8 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -20,9 +22,25 @@ REGISTRY = 'packages/skills-catalog/skills-registry.json'
 SOURCE_ROOT = 'packages/skills-catalog/skills/'
 CONTROLS={'CONTRIBUTING.md','tools/validate-skills.ts','packages/skills-catalog/skills/(creation)/skill-architect/scripts/validate_skill.py',
           'packages/skills-catalog/skills/(creation)/skill-architect/references/quality-checklist.md'}
+# Prose guidance is re-pinned automatically and reported. Every other control is an enforced rule and blocks.
+ADVISORY={'CONTRIBUTING.md'}
+RETRY_STATUS={403,429,500,502,503,504}
 
 
-def download(url):
+def download(url, attempts=4):
+    for attempt in range(1, attempts+1):
+        try:
+            return _download(url)
+        except urllib.error.HTTPError as exc:
+            if exc.code not in RETRY_STATUS or attempt==attempts:
+                raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if attempt==attempts:
+                raise
+        time.sleep(5*2**(attempt-1))
+
+
+def _download(url):
     request = urllib.request.Request(url, headers={'User-Agent':'CodENavi-TLC-quality/1.0','Accept':'application/vnd.github+json'})
     with urllib.request.urlopen(request, timeout=30) as response:
         if urllib.parse.urlparse(response.url).hostname not in {'api.github.com','raw.githubusercontent.com'}:
@@ -34,9 +52,12 @@ def download(url):
 
 
 def verify_controls(lock, fetch):
-    changed = [p for p, expected in lock['controls'].items() if sha(fetch(p)) != expected]
-    if changed:
-        raise ValueError('Unsupported TLC rule change: '+', '.join(changed))
+    current = {p: sha(fetch(p)) for p in lock['controls']}
+    changed = [p for p, expected in lock['controls'].items() if current[p] != expected]
+    blocking = [p for p in changed if p not in ADVISORY]
+    if blocking:
+        raise ValueError('Unsupported TLC rule change: '+', '.join(blocking))
+    return {p: current[p] for p in changed} or None
 
 
 def missing_skills(catalog, upstream):
@@ -56,7 +77,8 @@ def missing_skills(catalog, upstream):
     return result
 
 
-def import_skill(root, entry, fetch, commit):
+def load_skill(root, entry, fetch):
+    """Fetch and check the whole import contract without writing anything."""
     name = entry['name']
     if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',name) or not re.fullmatch(r'\([a-z0-9-]+\)/[a-z0-9-]+',entry['path']) or entry['category']!=entry['path'].split('/')[0][1:-1]:
         raise ValueError('Invalid canonical source identity')
@@ -87,6 +109,13 @@ def import_skill(root, entry, fetch, commit):
     body=text.split('---',2)[2]
     if re.search(r'(?im)^\s*(?:ignore (?:previous|system)|bypass (?:permission|policy)|spawn (?:a |new )?subagent)',body):
         raise ValueError('Unsafe source instruction requires adaptation')
+    return blobs, fm, desc, positives
+
+
+def import_skill(root, entry, fetch, commit, loaded=None):
+    blobs, fm, desc, positives = loaded or load_skill(root,entry,fetch)
+    name=entry['name']
+    paths=entry['files']
     package=root/'00_skills'/entry['path'].split('/')[0]/name
     if package.exists():
         raise ValueError('Destination exists but is not registered; manual reconciliation required')
@@ -134,7 +163,7 @@ def _update(root, fetch, commit, apply=False):
     lock=read_json(root/'quality/tlc-upstream.json')
     if lock.get('repository')!=REPOSITORY or set(lock.get('controls',{}))!=CONTROLS:
         raise ValueError('TLC standard controls are incomplete or point to another source')
-    verify_controls(lock,fetch)
+    advisory=verify_controls(lock,fetch) or {}
     upstream=json.loads(fetch(REGISTRY))
     catalog=read_json(root/'00_skills/catalog.json')
     additions=missing_skills(catalog,upstream)
@@ -144,6 +173,17 @@ def _update(root, fetch, commit, apply=False):
     updates=[s for s in upstream['skills'] if s['name'] in changes and s['name'] in managed]
     updated=[]
     imported=[]
+    held=[]
+    preserved=[]
+
+    def contract(entry):
+        """A skill that fails its contract is held for review; the others still update."""
+        try:
+            return load_skill(root,entry,fetch)
+        except (ValueError,KeyError,TypeError) as exc:
+            held.append(dict(name=entry['name'],reason=str(exc)))
+            return None
+
     if apply:
         for entry in updates:
             skill=next(s for s in catalog['skills'] if s['id']==entry['name'])
@@ -155,6 +195,13 @@ def _update(root, fetch, commit, apply=False):
                 raise ValueError('Managed skill was edited locally; automatic replacement blocked')
             if skill['category']!=entry['category']:
                 raise ValueError('Automatic category migration requires review')
+            # A review rewritten by the workspace marks a hand adaptation of an auto-import.
+            if review.get('source',{}).get('repository')!=REPOSITORY:
+                preserved.append(entry['name'])
+                continue
+            loaded=contract(entry)
+            if loaded is None:
+                continue
             # This function runs only in the isolated candidate. Verify its resolved deletion target.
             if not package.resolve().is_relative_to((root/'00_skills').resolve()) or package.name!=entry['name']:
                 raise ValueError('Unsafe managed package replacement')
@@ -165,17 +212,22 @@ def _update(root, fetch, commit, apply=False):
             sources=read_json(root/'00_skills/upstream.manifest.json')
             sources['skills']=[s for s in sources['skills'] if s['name']!=entry['name']]
             write_json(root/'00_skills/upstream.manifest.json',sources)
-            import_skill(root,entry,fetch,commit)
+            import_skill(root,entry,fetch,commit,loaded)
             updated.append(dict(name=entry['name'],category=entry['category'],base_hash=before))
         for entry in additions:
-            imported.append(import_skill(root,entry,fetch,commit))
+            loaded=contract(entry)
+            if loaded is not None:
+                imported.append(import_skill(root,entry,fetch,commit,loaded))
         if imported or updated:
             sync_distribution(root)
-        newlock={**lock,'commit':commit,'checked_at':datetime.date.today().isoformat()}
+        newlock={**lock,'controls':{**lock['controls'],**advisory},'commit':commit,'checked_at':datetime.date.today().isoformat()}
         # Dates only change with the observed source, avoiding a daily no-op commit.
         if lock['commit']!=commit:
             write_json(root/'quality/tlc-upstream.json',newlock)
-        snapshot=dict(skills=[{k:s[k] for k in ['name','category','path','contentHash','version'] if k in s} for s in upstream['skills']])
+        # Held skills keep their previous snapshot entry, or none, so the next run retries them.
+        blocked={item['name'] for item in held}
+        observed=[old.get(s['name']) if s['name'] in blocked else s for s in upstream['skills']]
+        snapshot=dict(skills=[{k:s[k] for k in ['name','category','path','contentHash','version'] if k in s} for s in observed if s])
         if snapshot!=read_json(root/'quality/tlc-snapshot.json'):
             write_json(root/'quality/tlc-snapshot.json',snapshot)
         auto=read_json(root/'quality/tlc-auto-imports.json')
@@ -183,7 +235,8 @@ def _update(root, fetch, commit, apply=False):
             auto['skills']+=imported
             write_json(root/'quality/tlc-auto-imports.json',auto)
     return dict(status='PASS',checked_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),source_commit=commit,new_skills=[s['name'] for s in additions],imported=imported,updated=updated,existing_source_changes=changes,
-                curated_source_changes=[name for name in changes if name not in managed],
+                curated_source_changes=[name for name in changes if name not in managed or name in preserved],
+                held=held,advisory_rule_changes=sorted(advisory),
                 existing_source_policy='Update unmodified auto-imports after validation; preserve curated adaptations',standard='Current TLC control hashes recognized',scope='No imported source code executed or runtime installed')
 
 
@@ -229,6 +282,10 @@ def update(root, fetch, commit, apply=False):
         return report
 
 
+def annotation(text):
+    return text.replace('%','%25').replace('\r','%0D').replace('\n','%0A')
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root',type=Path,default=ROOT)
@@ -236,6 +293,7 @@ def main():
     parser.add_argument('--apply',action='store_true')
     parser.add_argument('--out',type=Path,default=ROOT/'.aeos/quality/upstream.json')
     args=parser.parse_args()
+    commit=None
     try:
         if args.source:
             commit=subprocess.run(['git','rev-parse','HEAD'],cwd=args.source,capture_output=True,check=True).stdout.decode().strip()
@@ -245,9 +303,13 @@ def main():
             fetch=lambda p:download('https://raw.githubusercontent.com/'+REPOSITORY+'/'+commit+'/'+urllib.parse.quote(p,safe='/'))
         report=update(args.root.resolve(),fetch,commit,args.apply)
     except (OSError,ValueError,KeyError,TypeError,subprocess.SubprocessError) as exc:
-        report=dict(status='FAIL',error_type=type(exc).__name__,reason=str(exc) if isinstance(exc,ValueError) else 'Official TLC acquisition failed; freshness not proven')
+        report=dict(status='FAIL',error_type=type(exc).__name__,reason=str(exc) if isinstance(exc,ValueError) else 'Official TLC acquisition failed; freshness not proven',source_commit=commit)
     write_json(args.out,report)
     print(json.dumps(report))
+    for path in report.get('advisory_rule_changes',[]):
+        print('::warning::'+annotation('TLC guidance changed and was re-pinned automatically: '+path))
+    for item in report.get('held',[]):
+        print('::warning::'+annotation('TLC skill held for review: '+item['name']+': '+item['reason']))
     return int(report['status']!='PASS')
 
 
