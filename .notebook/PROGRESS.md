@@ -88,3 +88,8 @@ Updated: 2026-12-18. Entry point: `07_mapeamentos/deepseek-v41-2026-12-18/README
 - [x] continuous-training-mcp baseline re-pinned after the parser change; still quarantined.
 - [!] Graphiti 1.0 adapter is covered by signature-bound mocks only; run it against a live Neo4j before relying on graph writes.
 - [!] rag stdio test assumes port 8765 is free; set RGL_SERVICE_URL when an editor holds it.
+
+## 2026-12-31 — TLC maintenance self-healing
+- [x] Root cause fixed; quality tests 53/53; `validate.py --runtime` PASS (Python 3.13 locally, CI uses 3.15.3); publish rehearsal on a throwaway remote.
+- [ ] Merge the PR, then run `TLC daily capability maintenance` once by workflow_dispatch.
+- [!] prepush reports outdated libraries unrelated to this change.
