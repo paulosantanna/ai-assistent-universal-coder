@@ -45,7 +45,7 @@
       "protocol": "incomplete",
       "owner": "codenavi-agent",
       "reason": "Manifest refers to missing Python server and project metadata",
-      "baseline_hash": "2f517bbfb37e7b5b54d9b60cff1a78a8afebd2f54649be195aeaa1d29361f76a",
+      "baseline_hash": "c77d02faf4b1b97c9899d4e8f8a6cacbbe1b32f1e316844934f91eb2031b9256",
       "secret_policy": "runtime-references-only",
       "smoke": null
     },

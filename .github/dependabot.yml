@@ -1,0 +1,27 @@
+# Opens update pull requests; CI verifies them. Nothing is merged automatically.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: daily
+    groups:
+      actions:
+        patterns: ['*']
+  - package-ecosystem: uv
+    directory: /rag-graph-laya-mcp
+    schedule:
+      interval: daily
+    groups:
+      python:
+        patterns: ['*']
+  - package-ecosystem: npm
+    directories:
+      - /10_projetos_estruturantes/ai-engineer-rpg
+      - /10_projetos_estruturantes/otel-telemetry-java/otel-telemetry-devtools/dashboard
+      - /continuous-training-mcp/ts-scraper
+    schedule:
+      interval: daily
+    groups:
+      javascript:
+        patterns: ['*']
