@@ -962,3 +962,9 @@ Updated: 2026-10-29. Entry point: `science-studio/audio_mix.py`, `science-studio
 - Trigger: edits that raised the TrustScore produced 430 gate errors.
 - Root cause: optimizing a non-blocking score without reading `quality/README.md` (100-line limit, hash reviews, protected upstream files).
 - Prevention: run `python quality/validate.py --runtime` on a baseline before editing any skill, and after the first batch.
+
+## 2026-12-31 — a hash pin on prose stopped the daily TLC update
+- Trigger: `Unsupported TLC rule change: CONTRIBUTING.md` every day from 2026-12-25.
+- Root cause: prose guidance blocked like an enforced rule, and nothing notified anyone. Behind it, hand-adapted auto-imports would have been overwritten.
+- Prevention: block only on enforced controls; hold single skills; preserve rewritten reviews; keep an issue open on failure.
+- Evidence: quality/tests/test_maintenance.py; local rehearsal against upstream `5f4930b`.

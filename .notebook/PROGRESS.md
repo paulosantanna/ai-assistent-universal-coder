@@ -88,3 +88,10 @@ Updated: 2026-12-18. Entry point: `07_mapeamentos/deepseek-v41-2026-12-18/README
 - [x] continuous-training-mcp baseline re-pinned after the parser change; still quarantined.
 - [!] Graphiti 1.0 adapter is covered by signature-bound mocks only; run it against a live Neo4j before relying on graph writes.
 - [!] rag stdio test assumes port 8765 is free; set RGL_SERVICE_URL when an editor holds it.
+
+## 2026-12-31 — TLC maintenance self-healing
+- [x] Root cause fixed; quality tests 53/53; `validate.py --runtime` PASS (Python 3.13 locally, CI uses 3.15.3); publish rehearsal on a throwaway remote.
+- [ ] Merge the PR, then run `TLC daily capability maintenance` once by workflow_dispatch.
+- [x] pre-existing prepush findings fixed: pyarrow 27.0.0 (GHSA-9v8h-qqgm-4m35), mcp/fastapi/laya/trl/vite/tsx; SAST aligned to 58d30412 (upstream diff: one Renovate rule); rag 24 tests PASS on 3.15.3.
+- [!] training extras (laya 0.7.1, trl 1.21.0, pyarrow) not exercised: no training run.
+- [!] requirements-*.lock are uv exports: regenerate them on uv Dependabot PRs; a ts-scraper bump also needs the quarantine baseline re-pinned.

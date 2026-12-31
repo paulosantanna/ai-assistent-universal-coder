@@ -4,8 +4,8 @@ version = "0.1.0"
 description = "Local-first, source-backed GraphRAG and Laya MCP of codenavi-agent"
 requires-python = ">=3.15"
 dependencies = [
-  "mcp==2.4.0",
-  "fastapi==0.168.4",
+  "mcp==2.4.1",
+  "fastapi==0.170.9",
   "uvicorn==0.58.0",
   "httpx==0.29.0",
   "beautifulsoup4==4.15.0",
@@ -15,10 +15,10 @@ dependencies = [
 
 [project.optional-dependencies]
 training = [
-  "laya==0.6.0",
+  "laya==0.7.1",
   "torch==2.16.0",
   "transformers==5.27.1",
-  "trl==1.20.0",
+  "trl==1.21.0",
   "peft==0.22.0",
   "bitsandbytes==0.51.0",
   "datasets==5.2.0",
@@ -34,6 +34,7 @@ test = [
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
 testpaths = ["tests"]
 
 [tool.ruff]

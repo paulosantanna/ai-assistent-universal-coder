@@ -1,9 +1,9 @@
 {
   "repository": "tech-leads-club/agent-skills",
-  "commit": "790fa0e270b08398d381de1d759c1883d7daf810",
-  "checked_at": "2026-12-12",
+  "commit": "5f4930b79f6b9f2e7df76d4dc21376a88e95b5e0",
+  "checked_at": "2026-12-31",
   "controls": {
-    "CONTRIBUTING.md": "2721a01b4bb20557f8e9ad7d88e6d2e6f13186490b8e0450c1a0a826c07bb97d",
+    "CONTRIBUTING.md": "15c8cc892455c4b7027690ca89475fd44613078c572d19febb2d62bd90c3a76f",
     "tools/validate-skills.ts": "f3a2a8751e2923aa2017fd72fbda32af2a963d8b4d1a7213837f57f81c3aa5e6",
     "packages/skills-catalog/skills/(creation)/skill-architect/scripts/validate_skill.py": "56fa253b7de06b6c8d30d4cb5011c8961ddb7b87af49d686dbeaad5e0b454910",
     "packages/skills-catalog/skills/(creation)/skill-architect/references/quality-checklist.md": "72b32a685fea899f5627bd2d6be89ecc9e54f2a837605c2e4653e902cacd3c5c"
